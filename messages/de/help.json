@@ -1,0 +1,43 @@
+{
+  "aria": {
+    "menu": "Hilfemenü",
+    "unseen_updates": "ungelesene Neuigkeiten",
+    "unseen_updates_count": "{count, plural, one {# ungelesene Neuigkeit} other {# ungelesene Neuigkeiten}}"
+  },
+  "sections": {
+    "updates": "Updates",
+    "essentials": "Wichtiges",
+    "support": "Support"
+  },
+  "items": {
+    "help": "Hilfe",
+    "whats_new": "Neuigkeiten",
+    "install_app": "App installieren",
+    "app_installed": "App installiert",
+    "shortcuts": "Kurzbefehle",
+    "restart_tour": "Tour neu starten",
+    "language": "Sprache",
+    "whatsapp": "Auf WhatsApp sprechen",
+    "help_center": "Hilfecenter"
+  },
+  "locale_modal": {
+    "title": "Sprache",
+    "close": "Schließen",
+    "units_label": "Einheiten",
+    "current": "Aktuell",
+    "applying": "Wechsel zu {language}",
+    "metric": "Metrisch (kg, cm)",
+    "imperial": "Imperial (lb, ft)"
+  },
+  "whats_new_modal": {
+    "title": "Neuigkeiten",
+    "subtitle": "Ein schneller Überblick über wichtige Apexy-Änderungen: was neu ist, wen es betrifft und wo Sie handeln können.",
+    "close": "Schließen",
+    "empty": "Noch nichts vorhanden — schauen Sie bald wieder vorbei.",
+    "featured": "Update-Highlight",
+    "timeline": "Zeitachse",
+    "count": "{count, plural, one {# Neuigkeit} other {# Neuigkeiten}}",
+    "latest": "Neueste",
+    "impact": "Auswirkung"
+  }
+}

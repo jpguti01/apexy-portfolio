@@ -1,0 +1,118 @@
+{
+  "page_title": "Mi Cuenta",
+  "subtitle": "Administra tu perfil, preferencias y plan.",
+  "help_section": "Ayuda",
+  "avatar": {
+    "default_name": "Tu Nombre",
+    "uploading": "Subiendo foto…",
+    "upload_failed": "No se pudo subir la foto. Inténtalo de nuevo.",
+    "upload_save_failed": "Foto subida, pero no se pudo guardar en tu perfil.",
+    "alt": "Avatar"
+  },
+  "plan_label": {
+    "free": "PLAN FREE",
+    "pro": "PRO",
+    "master": "MASTER"
+  },
+  "personal": {
+    "section": "Información Personal",
+    "name_label": "Nombre completo",
+    "name_placeholder": "Tu nombre",
+    "email_label": "Correo",
+    "phone_label": "Teléfono",
+    "phone_placeholder": "(11) 99999-9999",
+    "birth_label": "Fecha de nacimiento",
+    "goal_label": "Objetivo",
+    "goal_placeholder": "Ej: Hipertrofia"
+  },
+  "plans": {
+    "section": "Plan y Suscripción",
+    "current": "PLAN ACTUAL",
+    "included_in_master": "INCLUIDO EN MASTER",
+    "upgrade_cta": "Mejorar plan",
+    "free": {
+      "title": "Free",
+      "tagline": "Registro diario, dieta y entrenamiento básicos. Crea tus propios planes.",
+      "perks": {
+        "checkin": "Registro diario",
+        "diet_auto": "Plan de dieta generado automáticamente",
+        "workout_auto": "Plan de entrenamiento generado automáticamente",
+        "chat_ai": "Chat con Apex IA"
+      }
+    },
+    "pro": {
+      "title": "Pro",
+      "tagline": "Plan armado por un especialista con seguimiento profesional.",
+      "perks": {
+        "all_free": "Todo lo de Free",
+        "diet_pro": "Plan de nutrición profesional",
+        "workout_pro": "Plan de entrenamiento profesional",
+        "export_html": "Exportar el plan en HTML",
+        "priority_support": "Soporte prioritario"
+      }
+    },
+    "master": {
+      "title": "Master",
+      "tagline": "Atención humana directa y consultoría presencial.",
+      "perks": {
+        "all_pro": "Todo lo de Pro",
+        "in_person": "Consultoría presencial",
+        "whatsapp_group": "Grupo de WhatsApp exclusivo",
+        "direct_specialist": "Atención directa con el especialista",
+        "chat_unlimited": "Chat con Apex IA ilimitado"
+      }
+    }
+  },
+  "notifications": {
+    "section": "Notificaciones y Comunicación",
+    "push_title": "Notificaciones push",
+    "push_subtitle": "Recordatorios de registro diario y entrenamiento en tu navegador",
+    "email_title": "Correo",
+    "email_subtitle": "Resumen semanal de progreso y novedades",
+    "whatsapp_title": "WhatsApp (Apex)",
+    "whatsapp_subtitle": "Recibe registros diarios y respuestas por WhatsApp"
+  },
+  "haptics": {
+    "section": "Sonidos y Respuesta Háptica",
+    "sound_title": "Sonidos de logros",
+    "sound_subtitle": "Reproducir un sonido al desbloquear logros",
+    "vibration_title": "Vibración",
+    "vibration_subtitle": "Vibrar al desbloquear logros"
+  },
+  "privacy": {
+    "section": "Privacidad y Seguridad",
+    "policy_title": "Política de privacidad",
+    "policy_subtitle": "Cómo tratamos tus datos (LGPD)",
+    "memory_title": "Memoria de Apex",
+    "memory_subtitle": "Mira y borra lo que Apex sabe sobre ti",
+    "consents_title": "Privacidad y Consentimientos",
+    "consents_subtitle": "Administra y revoca tus consentimientos (LGPD)",
+    "export_title": "Exportar mis datos",
+    "export_subtitle": "Descarga un archivo con todo tu historial (LGPD)",
+    "export_failed": "No se pudo generar la exportación. Inténtalo de nuevo.",
+    "export_error": "Error de conexión. Inténtalo de nuevo.",
+    "delete_title": "Eliminar mi cuenta",
+    "delete_subtitle": "Se elimina permanentemente después de 30 días (LGPD)"
+  },
+  "delete_modal": {
+    "title": "Eliminar cuenta",
+    "body": "Tu cuenta entrará en un <strong>período de espera de 30 días</strong> antes de la eliminación permanente. Durante este tiempo no podrás iniciar sesión y tus datos personales (nombre, teléfono, CPF) se anonimizarán de inmediato.",
+    "active_subscription_title": "Tienes un plan {tier} activo",
+    "active_subscription_body": "Tu suscripción sigue válida hasta el {date}. No hay reembolso si eliminas tu cuenta ahora.",
+    "revert_hint": "Para revertir dentro de los 30 días, contacta a <a>privacidade@apexy.app</a>.",
+    "confirm_label": "Escribe <b>ELIMINAR</b> para confirmar:",
+    "confirm_keyword": "ELIMINAR",
+    "cancel": "Cancelar",
+    "confirm": "Eliminar definitivamente",
+    "deleting": "Eliminando…",
+    "default_error": "No se pudo eliminar la cuenta.",
+    "connection_error": "Error de conexión. Inténtalo de nuevo."
+  },
+  "actions": {
+    "save": "Guardar cambios",
+    "saving": "Guardando...",
+    "saved": "¡Guardado!",
+    "save_error": "Error al guardar. Inténtalo de nuevo.",
+    "logout": "Cerrar sesión"
+  }
+}

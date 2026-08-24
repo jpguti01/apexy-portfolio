@@ -1,0 +1,22 @@
+{
+  "modes": {
+    "header": "Mode de l'agent",
+    "patient": {
+      "label": "Patient",
+      "description": "Plan alimentaire, entraînement, anamnèse, composition corporelle"
+    },
+    "lead": {
+      "label": "Lead",
+      "description": "Acquisition, qualification, prospection WhatsApp"
+    },
+    "cfo": {
+      "label": "Finances",
+      "description": "Facturation, résumé des revenus, suggestion de remboursement"
+    },
+    "autofill": {
+      "label": "Saisie rapide",
+      "description": "Créer un patient ou une consultation à partir de texte brut"
+    }
+  },
+  "coming_soon": "Bientôt disponible"
+}

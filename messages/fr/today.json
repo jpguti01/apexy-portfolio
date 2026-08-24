@@ -1,0 +1,46 @@
+{
+  "welcome": {
+    "greetings": {
+      "early_morning": "Bonne nuit",
+      "morning": "Bonjour",
+      "afternoon": "Bon après-midi",
+      "evening": "Bonsoir"
+    },
+    "fallback_name": "Bonjour",
+    "goal_label": "Objectif",
+    "motivational_0": "C'est la régularité qui transforme.",
+    "motivational_1": "Petits pas, grands résultats.",
+    "motivational_2": "Aujourd'hui est un bon jour pour suivre le plan.",
+    "motivational_3": "Un choix à la fois.",
+    "motivational_4": "Un progrès reste un progrès, aussi petit soit-il."
+  },
+  "streak": {
+    "current_label": "Série actuelle",
+    "day_singular": "jour",
+    "day_plural": "jours",
+    "record_badge": "Record",
+    "record_label": "Record : {count} {unit}",
+    "msg_zero": "Faites votre check-in du jour pour démarrer une nouvelle série.",
+    "msg_record": "Nouveau record. Continuez à repousser la limite.",
+    "msg_one_to_record": "Plus qu'1 jour pour battre votre meilleure série.",
+    "msg_few_to_record": "Plus que {diff} jours pour battre votre meilleure série.",
+    "msg_streak_singular": "Vous suivez votre plan depuis 1 jour.",
+    "msg_streak_plural": "Vous suivez votre plan depuis {count} jours."
+  },
+  "hydration": {
+    "label": "Hydratation",
+    "goal_reached": "Objectif",
+    "saved": "Enregistré",
+    "undo_title": "Annuler +{ml} ml"
+  },
+  "daily_progress": {
+    "label": "Progrès du jour",
+    "subtitle": "Entraînement, alimentation, eau et check-in",
+    "rows": {
+      "workoutPct": "Entraînement",
+      "mealsPct": "Alimentation",
+      "waterPct": "Eau",
+      "checkinPct": "Check-in"
+    }
+  }
+}

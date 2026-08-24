@@ -1,0 +1,118 @@
+{
+  "page_title": "Mein Konto",
+  "subtitle": "Verwalten Sie Profil, Einstellungen und Plan.",
+  "help_section": "Hilfe",
+  "avatar": {
+    "default_name": "Ihr Name",
+    "uploading": "Foto wird hochgeladen...",
+    "upload_failed": "Foto konnte nicht hochgeladen werden. Versuchen Sie es erneut.",
+    "upload_save_failed": "Foto wurde hochgeladen, konnte aber nicht im Profil gespeichert werden.",
+    "alt": "Avatar"
+  },
+  "plan_label": {
+    "free": "KOSTENLOSER PLAN",
+    "pro": "PRO",
+    "master": "MASTER"
+  },
+  "personal": {
+    "section": "Persönliche Informationen",
+    "name_label": "Vollständiger Name",
+    "name_placeholder": "Ihr Name",
+    "email_label": "E-Mail",
+    "phone_label": "Telefon",
+    "phone_placeholder": "(11) 99999-9999",
+    "birth_label": "Geburtsdatum",
+    "goal_label": "Ziel",
+    "goal_placeholder": "z. B. Hypertrophie"
+  },
+  "plans": {
+    "section": "Plan & Abonnement",
+    "current": "AKTUELLER PLAN",
+    "included_in_master": "IN MASTER ENTHALTEN",
+    "upgrade_cta": "Upgrade",
+    "free": {
+      "title": "Kostenlos",
+      "tagline": "Basis-Check-in, Ernährung und Training. Erstellen Sie eigene Pläne.",
+      "perks": {
+        "checkin": "Täglicher Check-in",
+        "diet_auto": "Automatisch generierter Ernährungsplan",
+        "workout_auto": "Automatisch generierter Trainingsplan",
+        "chat_ai": "Apex KI-Chat"
+      }
+    },
+    "pro": {
+      "title": "Pro",
+      "tagline": "Von Fachleuten erstellter Plan mit professioneller Begleitung.",
+      "perks": {
+        "all_free": "Alles aus Kostenlos",
+        "diet_pro": "Professioneller Ernährungsplan",
+        "workout_pro": "Professioneller Trainingsplan",
+        "export_html": "Plan als HTML exportieren",
+        "priority_support": "Priorisierter Support"
+      }
+    },
+    "master": {
+      "title": "Master",
+      "tagline": "Direkte menschliche Betreuung und persönliche Beratung.",
+      "perks": {
+        "all_pro": "Alles aus Pro",
+        "in_person": "Persönliche Beratung",
+        "whatsapp_group": "Exklusive WhatsApp-Gruppe",
+        "direct_specialist": "Direkter Fachsupport",
+        "chat_unlimited": "Unbegrenzter Apex KI-Chat"
+      }
+    }
+  },
+  "notifications": {
+    "section": "Benachrichtigungen & Kommunikation",
+    "push_title": "Push-Benachrichtigungen",
+    "push_subtitle": "Check-in- und Trainingserinnerungen im Browser",
+    "email_title": "E-Mail",
+    "email_subtitle": "Wöchentliche Fortschrittsübersicht und Updates",
+    "whatsapp_title": "WhatsApp (Apex)",
+    "whatsapp_subtitle": "Check-ins und Antworten per WhatsApp erhalten"
+  },
+  "haptics": {
+    "section": "Töne & haptisches Feedback",
+    "sound_title": "Erfolgstöne",
+    "sound_subtitle": "Ton abspielen, wenn Sie Erfolge freischalten",
+    "vibration_title": "Vibration",
+    "vibration_subtitle": "Vibrieren, wenn Sie Erfolge freischalten"
+  },
+  "privacy": {
+    "section": "Datenschutz & Sicherheit",
+    "policy_title": "Datenschutzerklärung",
+    "policy_subtitle": "Wie wir Ihre Daten verarbeiten (LGPD)",
+    "memory_title": "Apex Memory",
+    "memory_subtitle": "Ansehen und löschen, was Apex über Sie weiß",
+    "consents_title": "Datenschutz & Einwilligungen",
+    "consents_subtitle": "Einwilligungen verwalten und widerrufen (LGPD)",
+    "export_title": "Meine Daten exportieren",
+    "export_subtitle": "Datei mit Ihrer vollständigen Historie herunterladen (LGPD)",
+    "export_failed": "Export konnte nicht erstellt werden. Versuchen Sie es erneut.",
+    "export_error": "Verbindungsfehler. Versuchen Sie es erneut.",
+    "delete_title": "Mein Konto löschen",
+    "delete_subtitle": "Nach 30 Tagen dauerhaft entfernt (LGPD)"
+  },
+  "delete_modal": {
+    "title": "Konto löschen",
+    "body": "Ihr Konto geht in eine <strong>30-tägige Wartefrist</strong>, bevor es dauerhaft entfernt wird. In dieser Zeit können Sie sich nicht anmelden und Ihre personenbezogenen Daten (Name, Telefon, CPF) werden sofort anonymisiert.",
+    "active_subscription_title": "Sie haben einen aktiven {tier}-Plan",
+    "active_subscription_body": "Ihr Abonnement bleibt bis {date} gültig. Wenn Sie Ihr Konto jetzt löschen, erfolgt keine Rückerstattung.",
+    "revert_hint": "Um die Löschung innerhalb von 30 Tagen rückgängig zu machen, kontaktieren Sie <a>privacidade@apexy.app</a>.",
+    "confirm_label": "Geben Sie <b>LÖSCHEN</b> zur Bestätigung ein:",
+    "confirm_keyword": "LÖSCHEN",
+    "cancel": "Abbrechen",
+    "confirm": "Dauerhaft löschen",
+    "deleting": "Wird gelöscht...",
+    "default_error": "Konto konnte nicht gelöscht werden.",
+    "connection_error": "Verbindungsfehler. Versuchen Sie es erneut."
+  },
+  "actions": {
+    "save": "Änderungen speichern",
+    "saving": "Speichern...",
+    "saved": "Gespeichert!",
+    "save_error": "Fehler beim Speichern. Versuchen Sie es erneut.",
+    "logout": "Abmelden"
+  }
+}

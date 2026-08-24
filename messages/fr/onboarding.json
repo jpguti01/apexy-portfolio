@@ -1,0 +1,447 @@
+{
+  "shell": {
+    "back_aria": "Retour"
+  },
+  "consent": {
+    "title": "Avant de commencer",
+    "subtitle": "Nous avons besoin de votre consentement pour collecter des données de santé",
+    "intro": "Pour générer votre plan alimentaire personnalisé, nous allons collecter :",
+    "items": {
+      "physical": "Données physiques : sexe, poids, taille, âge",
+      "activity": "Niveau d'activité et objectif",
+      "restrictions": "Restrictions alimentaires"
+    },
+    "lgpd_notice": "Vos données sont protégées par la loi brésilienne LGPD et uniquement utilisées pour personnaliser votre expérience.",
+    "agree_prefix": "J'ai lu et j'accepte la",
+    "privacy_link": "politique de confidentialité",
+    "submit": "Accepter et continuer",
+    "saving": "Enregistrement du consentement...",
+    "save_error": "Nous n'avons pas pu enregistrer votre consentement. Réessayez."
+  },
+  "nickname": {
+    "title": "Comment souhaitez-vous qu'on vous appelle ?",
+    "subtitle": "Nous voulons rendre votre expérience plus personnelle.",
+    "placeholder": "Votre surnom",
+    "submit": "Continuer",
+    "skip": "Ignorer"
+  },
+  "age": {
+    "title": "Quel âge avez-vous ?",
+    "submit": "Continuer",
+    "suffix": "ans",
+    "picker_label": "Sélectionner l'âge",
+    "tooltip_trigger": "Comment nous utilisons votre âge",
+    "tooltip_title": "Pourquoi votre âge compte",
+    "tooltip_body": "L'âge influence les besoins en calories et en protéines. Le métabolisme de base baisse d'environ 2 % par décennie après 30 ans. Votre nutritionniste s'en sert pour ajuster les recommandations à votre étape de vie.",
+    "tooltip_close": "Fermer"
+  },
+  "weight": {
+    "title": "Quel est votre poids actuel ?",
+    "submit": "Continuer",
+    "picker_label": "Sélectionner le poids actuel",
+    "bmi_label": "Votre IMC"
+  },
+  "height": {
+    "title": "Quelle est votre taille ?",
+    "submit": "Continuer",
+    "picker_label": "Sélectionner la taille en centimètres"
+  },
+  "sex": {
+    "title": "Quel est votre sexe biologique ?",
+    "subtitle": "Nous l'utilisons pour calculer vos besoins énergétiques.",
+    "male": "Masculin",
+    "female": "Féminin",
+    "tooltip_trigger": "Pourquoi en avons-nous besoin ?",
+    "tooltip_title": "À propos de ce champ",
+    "tooltip_body": "Le sexe biologique sert à calculer plus précisément vos besoins caloriques. Le métabolisme de base présente en moyenne 10 % d'écart entre les hommes et les femmes adultes de même taille, poids et âge. Vous pourrez le modifier plus tard dans Mon Compte → Profil. Apex respecte l'identité de genre — ce champ ne sert qu'au calcul métabolique.",
+    "tooltip_close": "Fermer"
+  },
+  "goal": {
+    "title": "Votre objectif principal",
+    "subtitle": "Nous pourrons l'affiner plus tard si besoin",
+    "submit": "Continuer",
+    "motivation_label": "Qu'est-ce qui vous motive ? (facultatif)",
+    "motivation_placeholder": "Ex : Je veux rentrer dans ma robe de mariée",
+    "options": {
+      "cutting": {
+        "label": "Perdre de la graisse",
+        "tagline": "Sèche",
+        "description": "Réduire le taux de masse grasse tout en préservant la masse musculaire, avec un déficit calorique contrôlé."
+      },
+      "bulking": {
+        "label": "Prendre de la masse musculaire",
+        "tagline": "Prise de masse",
+        "description": "Construire du muscle avec un surplus calorique, en mettant l'accent sur les protéines et un entraînement régulier."
+      },
+      "maintenance": {
+        "label": "Maintenir le poids",
+        "tagline": "Maintien",
+        "description": "Stabiliser le poids actuel et améliorer la composition corporelle et la santé globale."
+      },
+      "recomposition": {
+        "label": "Recomposition corporelle",
+        "tagline": "Recomposition",
+        "description": "Perdre de la graisse et gagner du muscle en même temps, avec un léger déficit et un apport élevé en protéines."
+      },
+      "food_reeducation": {
+        "label": "Rééducation alimentaire",
+        "tagline": "Habitudes",
+        "description": "Construire une routine alimentaire durable, améliorer les choix et les portions, sans restriction extrême."
+      }
+    }
+  },
+  "activity": {
+    "title": "À quoi ressemble votre routine d'activité ?",
+    "subtitle": "Cela aide à calibrer vos objectifs quotidiens",
+    "submit": "Continuer",
+    "options": {
+      "sedentary": {
+        "label": "Sédentaire",
+        "context": "Assis la majeure partie de la journée (ex : développeur, guichetier, caissier)"
+      },
+      "light": {
+        "label": "Léger",
+        "context": "Debout une bonne partie de la journée (ex : enseignant, vendeur, dentiste)"
+      },
+      "moderate": {
+        "label": "Modéré",
+        "context": "Mouvement physique fréquent (ex : serveur, livreur, infirmier)"
+      },
+      "intense": {
+        "label": "Intense",
+        "context": "Travail manuel lourd (ex : bâtiment, jardinage)"
+      },
+      "athlete": {
+        "label": "Athlète",
+        "context": "Entraînement quotidien sérieux (athlète amateur/professionnel)"
+      }
+    }
+  },
+  "restrictions": {
+    "title": "Presque terminé",
+    "subtitle": "Derniers détails pour construire votre plan",
+    "submit": "Continuer",
+    "info": "Sélectionnez autant d'options que vous voulez. Plus c'est complet, mieux l'IA ajuste votre alimentation et votre entraînement, et plus votre spécialiste a de contexte pour revoir votre plan. Vous pourrez tout modifier plus tard.",
+    "search_placeholder": "Rechercher une condition, une allergie ou une préférence",
+    "summary_label": "Votre profil de santé",
+    "items_selected_singular": "élément sélectionné",
+    "items_selected_plural": "éléments sélectionnés",
+    "phone_label": "Téléphone (WhatsApp)",
+    "phone_placeholder": "(11) 98765-4321",
+    "phone_hint": "Utilisé pour les check-ins par WhatsApp et les alertes importantes. Facultatif.",
+    "whatsapp_opt_in": "Envoyer mes deux programmes sur WhatsApp",
+    "whatsapp_opt_in_hint": "Vous recevrez un message et deux PDF Apexy. Vous pourrez désactiver les communications ensuite."
+  },
+  "starter_profile": {
+    "title": "Calibrez votre premier mois",
+    "subtitle": "Choisissez votre expérience réelle, vos jours disponibles et votre lieu d'entraînement.",
+    "submit": "Continuer",
+    "training_label": "Expérience d'entraînement",
+    "nutrition_label": "Expérience en planification alimentaire",
+    "days_label": "Jours d'entraînement par semaine",
+    "days_suffix": "jours par semaine",
+    "days_decrease": "Réduire les jours",
+    "days_increase": "Augmenter les jours",
+    "environment_label": "Environnement d'entraînement",
+    "environments": {
+      "bodyweight": "Maison, sans matériel",
+      "home_basic": "Maison, matériel de base",
+      "gym": "Salle de sport"
+    },
+    "training": {
+      "level_1": {
+        "name": "Fondamentaux",
+        "description": "Je débute ou je reprends."
+      },
+      "level_2": {
+        "name": "Base",
+        "description": "Je m'entraîne depuis quelques mois."
+      },
+      "level_3": {
+        "name": "Progression",
+        "description": "J'ai une routine régulière."
+      },
+      "level_4": {
+        "name": "Performance",
+        "description": "Je contrôle charge et effort."
+      },
+      "level_5": {
+        "name": "Avancé",
+        "description": "J'ai plusieurs années d'expérience."
+      }
+    },
+    "nutrition": {
+      "level_1": {
+        "name": "Essentiel",
+        "description": "Je dois organiser les bases."
+      },
+      "level_2": {
+        "name": "Structure",
+        "description": "Je suis parfois des horaires."
+      },
+      "level_3": {
+        "name": "Régularité",
+        "description": "Je planifie la plupart de ma semaine."
+      },
+      "level_4": {
+        "name": "Stratégie",
+        "description": "Je comprends portions et macros."
+      },
+      "level_5": {
+        "name": "Précision",
+        "description": "Je suis déjà mes données et ajustements."
+      }
+    }
+  },
+  "target": {
+    "title": "Quel est votre objectif chiffré ?",
+    "subtitle": "Nous établirons une prévision réaliste basée sur votre objectif.",
+    "submit": "Continuer",
+    "weight_label": "Poids cible",
+    "weight_picker_label": "Sélectionner le poids cible",
+    "in_label": "En",
+    "weeks_picker_label": "Sélectionner le délai en semaines",
+    "weeks_suffix": "sem"
+  },
+  "generating": {
+    "eyebrow": "Création de votre premier plan",
+    "title": "Transformer vos réponses en départ concret.",
+    "subtitle": "Nous croisons vos réponses avec des objectifs réalistes d'entraînement et de nutrition.",
+    "signal_label": "Signaux du plan",
+    "progress_label": "Plan en cours d'assemblage",
+    "stages": {
+      "stage_0": "Analyse de la composition corporelle",
+      "stage_1": "Calibrage de l'objectif et du rythme sûr",
+      "stage_2": "Construction du plan alimentaire",
+      "stage_3": "Préparation de votre expérience"
+    },
+    "error_title": "Oups, une erreur s'est produite",
+    "error_body": "Nous n'avons pas pu finaliser les programmes maintenant. Votre acces peut etre ouvert et la generation sera enregistree pour reessayer dans l'app.",
+    "access_error": "Nous n'avons pas pu ouvrir l'acces maintenant. Reessayez dans quelques secondes.",
+    "continue_app": "Entrer dans l'app et generer plus tard",
+    "continuing_app": "Ouverture de l'acces...",
+    "retry": "Réessayer"
+  },
+  "body_focus": {
+    "title": "Par où commencer ?",
+    "subtitle": "Quel muscle voulez-vous travailler ? Touchez une région du corps ou choisissez le corps entier.",
+    "submit": "Continuer"
+  },
+  "somatotype": {
+    "title": "Quel est votre morphotype ?",
+    "subtitle": "Choisissez celui qui vous ressemble le plus. Ce n'est pas un diagnostic — cela aide juste à calibrer le plan.",
+    "submit": "Continuer",
+    "options": {
+      "ectomorph": {
+        "label": "Ectomorphe",
+        "tagline": "Élancé",
+        "description": "Naturellement mince, ossature fine et métabolisme rapide. La définition vient facilement, le volume est le défi.",
+        "trait_0": "Épaules étroites",
+        "trait_1": "Taille fine",
+        "trait_2": "Difficile de prendre du poids"
+      },
+      "mesomorph": {
+        "label": "Mésomorphe",
+        "tagline": "Athlétique",
+        "description": "Silhouette en V, prend du muscle facilement. Répond rapidement à l'entraînement et aux ajustements alimentaires.",
+        "trait_0": "Épaules larges",
+        "trait_1": "Taille étroite",
+        "trait_2": "Prend du muscle facilement"
+      },
+      "endomorph": {
+        "label": "Endomorphe",
+        "tagline": "Corpulent",
+        "description": "Silhouette plus large et arrondie. Gagne en force rapidement, doit surveiller son taux de masse grasse.",
+        "trait_0": "Torse plus large",
+        "trait_1": "Hanches larges",
+        "trait_2": "Stocke la graisse plus facilement"
+      }
+    }
+  },
+  "yes_no": {
+    "yes": "Oui",
+    "no": "Non"
+  },
+  "disclaimer": {
+    "title": "Un avis important",
+    "submit": "Compris, générer mon plan",
+    "heading": "Le plan généré est une suggestion basée sur l'IA",
+    "body_1": "Cet outil ne remplace pas le suivi d'un nutritionniste ou d'un médecin. Si vous avez des conditions de santé spécifiques (diabète, hypertension, troubles alimentaires, grossesse, allaitement) ou des objectifs sportifs de compétition, consultez un professionnel qualifié.",
+    "body_2_prefix": "Avec le plan",
+    "body_2_pro": "Pro",
+    "body_2_suffix": "vous bénéficiez d'un plan élaboré par un spécialiste humain.",
+    "agree": "Je comprends qu'il s'agit d'une suggestion automatisée qui ne remplace pas un professionnel."
+  },
+  "clinical_redirect": {
+    "title": "Faisons les choses comme il faut, {name}.",
+    "fallback_name": "vous",
+    "subtitle": "Nous avons identifié un élément qui nécessite un suivi professionnel.",
+    "cta_pro": "Découvrir le Pro",
+    "continue_app": "Entrer avec revision en attente",
+    "continuing_app": "Ouverture de l'acces...",
+    "review_back": "Revoir mes sélections",
+    "info_singular": "Vous avez indiqué un élément qui nécessite le suivi d'un nutritionniste — pas quelque chose que l'IA devrait élaborer seule.",
+    "info_plural": "Vous avez indiqué des éléments qui nécessitent le suivi d'un nutritionniste — pas quelque chose que l'IA devrait élaborer seule.",
+    "detected_label": "Ce que nous avons détecté",
+    "pro_pitch_prefix": "Avec",
+    "pro_pitch_pro": "Pro",
+    "pro_pitch_suffix": ", un nutritionniste de notre réseau élabore votre plan alimentaire en tenant compte de ces points et vous suit mois après mois. Plus sûr qu'une IA généraliste pour ce profil."
+  },
+  "reveal_free": {
+    "header_with_name": "Votre plan est prêt, {name}.",
+    "header_without_name": "Votre plan est prêt.",
+    "badge": "Plan débloqué",
+    "intro": "Votre alimentation et votre entraînement initiaux sont complets et organisés pour le premier mois.",
+    "visual_active": "Programme initial actif",
+    "visual_title": "Alimentation et entraînement disponibles pendant 30 jours",
+    "visual_breakfast": "Plan alimentaire complet",
+    "visual_snack": "Entraînement personnalisé",
+    "visual_no_charge": "Une génération incluse",
+    "free_section_label": "Votre programme initial",
+    "free_meals": {
+      "breakfast_title": "Alimentation sur 30 jours",
+      "breakfast_meals": "Cinq repas, alternatives et objectifs quotidiens",
+      "afternoon_title": "Entraînement sur 30 jours",
+      "afternoon_meals": "Répartition selon votre niveau, vos jours et votre environnement"
+    },
+    "divider": "avec Pro, votre plan devient complet",
+    "pro_section_label": "Avec accompagnement souscrit",
+    "pro_meals": {
+      "lunch_title": "Révision professionnelle",
+      "lunch_promise": "Nutritionniste et coach analysent vos données",
+      "dinner_title": "Ajustements continus",
+      "dinner_promise": "Les plans évoluent avec photos, vidéos et mesures"
+    },
+    "pro_meal_aria": "{title} disponible avec le plan Pro. Touchez pour en savoir plus.",
+    "upgrade_label": "Upgrade intelligent",
+    "decision_label": "Choisir comment continuer",
+    "decision_title": "Utilisez le premier mois et décidez avec des données réelles.",
+    "decision_body": "Le programme initial est complet et unique. L'accompagnement payant ajoute professionnels, révisions et progression continue.",
+    "benefits": {
+      "personal": "Correction technique par photo et vidéo",
+      "apex_unlimited": "Ajustements alimentaires par spécialiste",
+      "consultations": "Photos, mesures et progression centralisées"
+    },
+    "unlock_pro": "Je veux un accompagnement professionnel",
+    "continue_free": "Ouvrir mon programme de 30 jours",
+    "continue_free_note": "Une génération initiale. Aucun renouvellement automatique.",
+    "valid_until": "Programme valable jusqu'au {date}",
+    "whatsapp_sent": "Deux PDF envoyés par WhatsApp",
+    "whatsapp_partial": "Un PDF a été envoyé ; l'autre reste disponible dans l'application",
+    "whatsapp_skipped": "Vos plans restent disponibles dans l'application",
+    "whatsapp_failed": "L'envoi a échoué, mais les plans sont enregistrés dans l'application",
+    "expired_title": "Votre programme initial de 30 jours est terminé",
+    "expired_body": "Votre historique reste enregistré. Choisissez un accompagnement professionnel pour les ajustements, nouveaux cycles et analyses de photos, vidéos et mesures.",
+    "expired_cta": "Découvrir l'accompagnement",
+    "explore_free": "Découvrir mon Free d'abord →"
+  },
+  "plans": {
+    "title": "Choisissez votre plan",
+    "subtitle": "Free crée votre base initiale; Pro connecte 1 spécialiste; Master Duo intègre 2 spécialistes.",
+    "submit_free": "Continuer avec Free",
+    "submit_paid": "Continuer avec {plan}",
+    "free_label": "Gratuit",
+    "per_month": "/mois",
+    "billed_annual": "{amount} facturés à l'année",
+    "billed_semestral": "{amount} facturés tous les 6 mois",
+    "cycles": {
+      "monthly": "Mensuel",
+      "semestral": "6 mois",
+      "annual": "Annuel"
+    },
+    "annual_discount_badge": "-17%",
+    "badges": {
+      "most_chosen": "Le plus choisi",
+      "one_to_one": "2 spécialistes"
+    },
+    "perks": {
+      "free_0": "L'IA choisit 1 régime de base et 1 entraînement de base via l'onboarding",
+      "free_1": "Check-ins quotidiens, hydratation et progression connectés",
+      "free_2": "Chat Apex IA limité pour les questions rapides",
+      "pro_0": "Tout ce qui est inclus dans Free",
+      "pro_1": "Suivi avec 1 spécialiste choisi par vous",
+      "pro_2": "Plan principal révisé par ce spécialiste",
+      "pro_3": "Ajustements périodiques selon objectif, routine et évolution",
+      "pro_4": "Agenda, chat et support prioritaire",
+      "master_0": "Tout ce qui est inclus dans Pro",
+      "master_1": "Nutritionniste + coach personnel dédiés dans un seul plan",
+      "master_2": "Consultation mensuelle incluse et revues intégrées",
+      "master_3": "Historique du plan et progression partagés par l'équipe",
+      "master_4": "Chat Apex IA illimité et haute priorité"
+    },
+    "agree": "Je comprends que le plan alimentaire généré est une suggestion et ne remplace pas le suivi d'un nutritionniste ou d'un médecin dans des cas cliniques spécifiques."
+  },
+  "reveal_promaster": {
+    "fallback_name": "vous",
+    "title": "Bienvenue, {name} !",
+    "subtitle": "Votre spécialiste prépare votre plan personnalisé.",
+    "info": "Vous recevrez une notification sous 48 heures. En attendant, explorez l'application.",
+    "start_tour": "Commencer la visite de l'application",
+    "skip_tour": "Ignorer et aller directement"
+  },
+  "motivations": {
+    "title": "Qu'est-ce qui compte le plus pour vous ?",
+    "subtitle": "Choisissez jusqu'à 3 priorités qui pèsent dans votre vie en ce moment.",
+    "submit": "Continuer",
+    "selected_status": "Sélectionnés : {count} / {max}",
+    "cap_toast": "Choisissez seulement 3 — les plus importants en ce moment.",
+    "options": {
+      "fat_loss": "Réduire la masse grasse",
+      "muscle_gain": "Prendre de la masse musculaire",
+      "maintain_weight": "Maintenir le poids actuel",
+      "reduce_stress": "Réduire le stress",
+      "better_sleep": "Mieux dormir",
+      "sports_performance": "Performance sportive",
+      "injury_recovery": "Récupérer d'une blessure",
+      "adopt_healthy_diet": "Adopter une alimentation saine",
+      "womens_health": "Santé féminine (grossesse/ménopause)",
+      "mental_health": "Santé mentale + nutrition"
+    }
+  },
+  "real_talk": {
+    "intro": "Soyons honnêtes :",
+    "headline_cutting": "Perdre du poids n'est jamais une ligne droite.",
+    "headline_bulking": "Prendre du muscle demande de la patience — des mois, pas des semaines.",
+    "headline_maintenance": "Maintenir son poids paraît simple, mais demande une attention constante.",
+    "headline_recomposition": "La recomposition est un jeu de longue haleine — perdre de la graisse et gagner du muscle en même temps.",
+    "headline_food_reeducation": "La rééducation alimentaire se construit avec de la régularité, pas avec des règles impossibles.",
+    "subtitle": "Il y aura des semaines difficiles. Des jours où vous voudrez abandonner. C'est normal.",
+    "envelope_label": "Fourchette réaliste",
+    "trajectory_label": "Trajectoire attendue",
+    "support_headline": "Mais vous ne serez pas seul.",
+    "support_specialist": "Un vrai nutritionniste suivra vos progrès.",
+    "support_personal": "Un vrai coach personnel ajustera votre entraînement au fil du temps.",
+    "support_apex": "L'IA Apex se souviendra de tout votre historique — pour qu'ils n'aient pas à redemander.",
+    "ps": "Vous avez déjà fait le plus dur : commencer 🥹",
+    "submit": "On continue"
+  },
+  "body_regions": {
+    "peito": "Pectoraux",
+    "costas": "Dos",
+    "abdomen": "Abdominaux",
+    "bracos": "Bras",
+    "biceps": "Biceps",
+    "triceps": "Triceps",
+    "antebraco": "Avant-bras",
+    "pernas": "Quadriceps",
+    "posteriores": "Ischio-jambiers",
+    "gluteos": "Fessiers",
+    "ombros": "Épaules",
+    "panturrilha": "Mollets",
+    "trapezio": "Trapèzes",
+    "core": "Sangle abdominale",
+    "corpo_todo": "Corps entier"
+  },
+  "body_selector": {
+    "front": "Avant",
+    "back": "Arrière",
+    "active_label": "Sélection active",
+    "region_singular": "région",
+    "region_plural": "régions",
+    "hint_empty": "Touchez un muscle ou un libellé pour sélectionner.",
+    "hint_all": "Corps entier sélectionné pour le plan.",
+    "hint_some": "Chaque sélection correspond à un muscle que vous voulez travailler.",
+    "clear_all_aria": "Effacer toute la sélection",
+    "remove_aria": "Retirer {region}"
+  }
+}

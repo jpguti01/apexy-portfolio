@@ -1,0 +1,46 @@
+{
+  "welcome": {
+    "greetings": {
+      "early_morning": "Buena madrugada",
+      "morning": "Buenos días",
+      "afternoon": "Buenas tardes",
+      "evening": "Buenas noches"
+    },
+    "fallback_name": "Hola",
+    "goal_label": "Objetivo",
+    "motivational_0": "La constancia es lo que transforma.",
+    "motivational_1": "Pequeños pasos, grandes resultados.",
+    "motivational_2": "Hoy es un buen día para mantenerte en el plan.",
+    "motivational_3": "Una elección a la vez.",
+    "motivational_4": "El progreso es progreso, por pequeño que sea."
+  },
+  "streak": {
+    "current_label": "Racha actual",
+    "day_singular": "día",
+    "day_plural": "días",
+    "record_badge": "Récord",
+    "record_label": "Récord: {count} {unit}",
+    "msg_zero": "Haz tu registro diario de hoy para empezar una nueva racha.",
+    "msg_record": "Nuevo récord. Sigue superando tus límites.",
+    "msg_one_to_record": "Te falta 1 día para superar tu mejor racha.",
+    "msg_few_to_record": "Te faltan {diff} días para superar tu mejor racha.",
+    "msg_streak_singular": "Llevas 1 día siguiendo tu plan.",
+    "msg_streak_plural": "Llevas {count} días siguiendo tu plan."
+  },
+  "hydration": {
+    "label": "Hidratación",
+    "goal_reached": "Meta",
+    "saved": "Guardado",
+    "undo_title": "Deshacer +{ml}ml"
+  },
+  "daily_progress": {
+    "label": "Progreso de hoy",
+    "subtitle": "Entrenamiento, dieta, agua y registro diario",
+    "rows": {
+      "workoutPct": "Entrenamiento",
+      "mealsPct": "Dieta",
+      "waterPct": "Agua",
+      "checkinPct": "Registro diario"
+    }
+  }
+}

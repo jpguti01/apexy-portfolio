@@ -1,0 +1,15 @@
+{
+  "tabs": {
+    "summary": "Resumen",
+    "diet": "Dieta",
+    "workout": "Entrenamiento"
+  },
+  "diet": {
+    "empty_title": "Tu plan de alimentación aún no se ha configurado",
+    "empty_hint": "Espera a que el nutricionista arme tu plan después de la próxima consulta."
+  },
+  "workout": {
+    "empty_title": "Aún no tienes un plan de entrenamiento",
+    "empty_hint": "Tu entrenador personal o médico registrará aquí la rutina semanal."
+  }
+}

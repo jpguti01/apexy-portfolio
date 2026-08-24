@@ -1,0 +1,44 @@
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="APEXY">
+  <defs>
+    <linearGradient id="apexy-stroke" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#e6ff8a"/>
+      <stop offset="55%" stop-color="#d4f56a"/>
+      <stop offset="100%" stop-color="#9cc84a"/>
+    </linearGradient>
+    <radialGradient id="apexy-halo" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#d4f56a" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#d4f56a" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#d4f56a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="apexy-soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- radial depth -->
+  <circle cx="100" cy="105" r="86" fill="url(#apexy-halo)"/>
+
+  <g filter="url(#apexy-soft-glow)">
+    <!-- outer rounded triangle -->
+    <path
+      d="M100 28 L168 158 C172 168 166 174 157 174 L43 174 C34 174 28 168 32 158 Z"
+      stroke="url(#apexy-stroke)"
+      stroke-width="10"
+      stroke-linejoin="round"
+      stroke-linecap="round"
+    />
+
+    <!-- inner leaf / A form -->
+    <path
+      d="M92 68 C122 94 136 128 124 162 C102 169 82 159 73 141 C69 114 79 90 92 68 Z"
+      stroke="url(#apexy-stroke)"
+      stroke-width="9"
+      stroke-linejoin="round"
+      stroke-linecap="round"
+    />
+  </g>
+</svg>

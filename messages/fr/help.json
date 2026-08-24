@@ -1,0 +1,43 @@
+{
+  "aria": {
+    "menu": "Menu d'aide",
+    "unseen_updates": "nouveautés non consultées",
+    "unseen_updates_count": "{count, plural, one {# nouveauté non consultée} other {# nouveautés non consultées}}"
+  },
+  "sections": {
+    "updates": "Mises à jour",
+    "essentials": "Essentiels",
+    "support": "Support"
+  },
+  "items": {
+    "help": "Aide",
+    "whats_new": "Nouveautés",
+    "install_app": "Installer l'app",
+    "app_installed": "App installée",
+    "shortcuts": "Raccourcis",
+    "restart_tour": "Recommencer la visite",
+    "language": "Langue",
+    "whatsapp": "Parler sur WhatsApp",
+    "help_center": "Centre d'aide"
+  },
+  "locale_modal": {
+    "title": "Langue",
+    "close": "Fermer",
+    "units_label": "Unités",
+    "current": "Actuel",
+    "applying": "Passage à {language}",
+    "metric": "Métrique (kg, cm)",
+    "imperial": "Impérial (lb, ft)"
+  },
+  "whats_new_modal": {
+    "title": "Nouveautés",
+    "subtitle": "Un radar rapide des changements importants d'Apexy : ce qui change, qui est concerné et où agir.",
+    "close": "Fermer",
+    "empty": "Rien ici pour le moment — revenez bientôt.",
+    "featured": "Mise à jour à la une",
+    "timeline": "Chronologie",
+    "count": "{count, plural, one {# nouveauté} other {# nouveautés}}",
+    "latest": "Plus récent",
+    "impact": "Impact"
+  }
+}

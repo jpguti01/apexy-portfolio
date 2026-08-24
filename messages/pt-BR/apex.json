@@ -1,0 +1,22 @@
+{
+  "modes": {
+    "header": "Modo do agente",
+    "patient": {
+      "label": "Paciente",
+      "description": "Plano nutricional, treino, anamnese, composição"
+    },
+    "lead": {
+      "label": "Lead",
+      "description": "Captação, qualificação, outreach WhatsApp"
+    },
+    "cfo": {
+      "label": "Financeiro",
+      "description": "Cobrança, resumo de receita, sugestão de refund"
+    },
+    "autofill": {
+      "label": "Cadastro rápido",
+      "description": "Criar paciente ou consulta a partir de texto"
+    }
+  },
+  "coming_soon": "Roadmap"
+}

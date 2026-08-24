@@ -1,0 +1,48 @@
+{
+  "list": {
+    "new_patient_btn": "Neuer Patient",
+    "chip_drafts": "Entwürfe",
+    "badge_draft": "Entwurf",
+    "badge_draft_expired": "Entwurf ⚠",
+    "card_invite_sent": "Einladung gesendet",
+    "card_invite_expired": "Einladung abgelaufen"
+  },
+  "modal_create": {
+    "title": "Neuer Patient",
+    "section_required": "Pflichtangaben",
+    "section_invite": "Wie möchten Sie einladen?",
+    "section_optional": "Details (optional)",
+    "name_label": "Vollständiger Name",
+    "cpf_label": "CPF",
+    "cpf_invalid": "Ungültige CPF",
+    "phone_label": "WhatsApp (empfohlen)",
+    "email_label": "E-Mail",
+    "rg_label": "RG",
+    "birth_date_label": "Geburtsdatum",
+    "goal_label": "Ziel",
+    "observations_label": "Notizen",
+    "submit": "Patient erstellen",
+    "cancel": "Abbrechen",
+    "error_need_invite_channel": "WhatsApp oder E-Mail ausfüllen, um die Einladung zu senden",
+    "error_cpf_already_active": "Diese CPF hat bereits ein aktives Konto. Bitten Sie die Person, Sie über die App einzuladen.",
+    "error_cpf_drafted_by_other": "Dieser Patient wurde von einer anderen Fachperson vorregistriert.",
+    "error_quota_exceeded": "Sie haben das Limit von {limit} Entwürfen pro Tag erreicht."
+  },
+  "banner": {
+    "title_active": "Entwurf — Einladung gesendet",
+    "title_expired": "Entwurf — Einladung abgelaufen",
+    "title_claimed": "Konto am {date} aktiviert",
+    "btn_copy": "Kopieren",
+    "btn_whatsapp": "WhatsApp",
+    "btn_email": "E-Mail",
+    "btn_regenerate": "Neuen Link erstellen",
+    "copied": "Link kopiert"
+  },
+  "delete": {
+    "menu_label": "Entwurf löschen",
+    "confirm_title": "{name} löschen?",
+    "confirm_body": "Alle Daten (Anamnese, Plan, Training) werden entfernt. Diese Aktion kann nicht rückgängig gemacht werden.",
+    "confirm_btn": "Löschen",
+    "cancel_btn": "Abbrechen"
+  }
+}

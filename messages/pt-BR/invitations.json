@@ -1,0 +1,42 @@
+{
+  "landing": {
+    "ready_title": "{name}, seu plano tá pronto.",
+    "empty_title": "{name}, sua jornada começa aqui.",
+    "feature_nutrition": "Plano nutricional · {days} dias",
+    "feature_workout": "Plano de treino · {freq}x/semana",
+    "feature_anamnese": "Anamnese registrada",
+    "primary_cta": "Criar minha senha em 30s",
+    "google_cta": "Continuar com Google",
+    "terms_notice": "Ao continuar, você concorda com os Termos e a Política de Privacidade.",
+    "form_email": "Email",
+    "form_password": "Senha",
+    "form_submit": "Ativar conta",
+    "form_password_short": "Senha precisa ter pelo menos 12 caracteres"
+  },
+  "invalid": {
+    "title": "Convite expirado",
+    "subtitle": "Esse convite expirou ou já foi usado. Peça um novo link ao seu profissional.",
+    "login_link": "Já tenho conta — fazer login"
+  },
+  "claim": {
+    "email_exists_title": "Email já cadastrado",
+    "email_exists_body": "Esse email já tem conta Apexy. Faça login pra vincular ao convite.",
+    "email_exists_btn": "Fazer login",
+    "user_already_linked": "Sua conta já tá vinculada a outro perfil. Use outro email ou contate suporte."
+  },
+  "whatsapp_template": "Oi {patient_name}! Aqui é o(a) {doctor_name} ({specialty}). Já preparei seu plano no Apexy 🎯 Crie sua conta em 30 segundos pelo link: {url}",
+  "email_template": {
+    "subject": "{doctor_name} preparou seu plano no Apexy",
+    "preheader": "Crie sua conta em 30 segundos e acesse seu plano personalizado",
+    "heading": "Olá {patient_name},",
+    "body": "{doctor_name} ({specialty}) preparou seu plano nutricional e de treino no Apexy. Pra acessar, é só criar sua conta:",
+    "cta": "Ativar minha conta",
+    "footer": "Se você não esperava esse email, ignore."
+  },
+  "post_claim": {
+    "welcome_title": "Seu plano tá pronto",
+    "welcome_body": "{doctor_name} preparou seu plano nutricional e de treino.",
+    "welcome_cta": "Ver meu plano",
+    "welcome_dismiss": "Dispensar"
+  }
+}

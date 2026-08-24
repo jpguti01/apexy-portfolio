@@ -1,0 +1,48 @@
+{
+  "list": {
+    "new_patient_btn": "New patient",
+    "chip_drafts": "Drafts",
+    "badge_draft": "Draft",
+    "badge_draft_expired": "Draft ⚠",
+    "card_invite_sent": "Invitation sent",
+    "card_invite_expired": "Invitation expired"
+  },
+  "modal_create": {
+    "title": "New patient",
+    "section_required": "Required",
+    "section_invite": "How will you invite?",
+    "section_optional": "Details (optional)",
+    "name_label": "Full name",
+    "cpf_label": "CPF",
+    "cpf_invalid": "Invalid CPF",
+    "phone_label": "WhatsApp (recommended)",
+    "email_label": "Email",
+    "rg_label": "RG",
+    "birth_date_label": "Date of birth",
+    "goal_label": "Goal",
+    "observations_label": "Notes",
+    "submit": "Create patient",
+    "cancel": "Cancel",
+    "error_need_invite_channel": "Fill in WhatsApp or email to send the invitation",
+    "error_cpf_already_active": "This CPF already has an active account. Ask them to invite you via app.",
+    "error_cpf_drafted_by_other": "This patient was pre-registered by another professional.",
+    "error_quota_exceeded": "You've reached the limit of {limit} drafts per day."
+  },
+  "banner": {
+    "title_active": "Draft — invitation sent",
+    "title_expired": "Draft — invitation expired",
+    "title_claimed": "Account activated on {date}",
+    "btn_copy": "Copy",
+    "btn_whatsapp": "WhatsApp",
+    "btn_email": "Email",
+    "btn_regenerate": "Generate new link",
+    "copied": "Link copied"
+  },
+  "delete": {
+    "menu_label": "Delete draft",
+    "confirm_title": "Delete {name}?",
+    "confirm_body": "All data (anamnese, plan, workout) will be removed. This action cannot be undone.",
+    "confirm_btn": "Delete",
+    "cancel_btn": "Cancel"
+  }
+}

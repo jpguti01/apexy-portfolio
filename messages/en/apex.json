@@ -1,0 +1,22 @@
+{
+  "modes": {
+    "header": "Agent mode",
+    "patient": {
+      "label": "Patient",
+      "description": "Nutrition plan, workout, anamnesis, body composition"
+    },
+    "lead": {
+      "label": "Lead",
+      "description": "Acquisition, qualification, WhatsApp outreach"
+    },
+    "cfo": {
+      "label": "Finance",
+      "description": "Billing, revenue summary, refund suggestion"
+    },
+    "autofill": {
+      "label": "Quick intake",
+      "description": "Create patient or appointment from raw text"
+    }
+  },
+  "coming_soon": "Roadmap"
+}

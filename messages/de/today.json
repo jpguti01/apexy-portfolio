@@ -1,0 +1,46 @@
+{
+  "welcome": {
+    "greetings": {
+      "early_morning": "Guten frühen Morgen",
+      "morning": "Guten Morgen",
+      "afternoon": "Guten Tag",
+      "evening": "Guten Abend"
+    },
+    "fallback_name": "Hallo",
+    "goal_label": "Ziel",
+    "motivational_0": "Konstanz verändert alles.",
+    "motivational_1": "Kleine Schritte, große Ergebnisse.",
+    "motivational_2": "Heute ist ein guter Tag, um am Plan dranzubleiben.",
+    "motivational_3": "Eine Entscheidung nach der anderen.",
+    "motivational_4": "Fortschritt bleibt Fortschritt, auch wenn er klein ist."
+  },
+  "streak": {
+    "current_label": "Aktuelle Serie",
+    "day_singular": "Tag",
+    "day_plural": "Tage",
+    "record_badge": "Rekord",
+    "record_label": "Bestwert: {count} {unit}",
+    "msg_zero": "Machen Sie heute den Check-in, um eine neue Serie zu starten.",
+    "msg_record": "Neuer Rekord. Bleiben Sie dran.",
+    "msg_one_to_record": "Noch 1 Tag bis zu Ihrer besten Serie.",
+    "msg_few_to_record": "Noch {diff} Tage bis zu Ihrer besten Serie.",
+    "msg_streak_singular": "Sie sind seit 1 Tag im Plan.",
+    "msg_streak_plural": "Sie sind seit {count} Tagen im Plan."
+  },
+  "hydration": {
+    "label": "Hydration",
+    "goal_reached": "Ziel",
+    "saved": "Gespeichert",
+    "undo_title": "+{ml}ml rückgängig machen"
+  },
+  "daily_progress": {
+    "label": "Heutiger Fortschritt",
+    "subtitle": "Training, Ernährung, Wasser und Check-in",
+    "rows": {
+      "workoutPct": "Training",
+      "mealsPct": "Ernährung",
+      "waterPct": "Wasser",
+      "checkinPct": "Check-in"
+    }
+  }
+}

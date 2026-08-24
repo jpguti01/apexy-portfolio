@@ -1,0 +1,88 @@
+{
+  "plans": {
+    "page_title": "Meu plano",
+    "page_intro": "Compare os planos, calcule seu valor e descubra o programa de fidelidade Apex Rewards.",
+    "current_plan": "Plano atual",
+    "current_plan_admin": "Plano atual (admin)",
+    "since": "Desde {date}",
+    "valid_until": "Valido ate {date}",
+    "history": "Historico",
+    "monthly": "Mensal",
+    "yearly": "Anual",
+    "free_months": "2 meses gratis",
+    "guarantee": "7 dias de garantia",
+    "cancel_anytime": "Cancele em 1 clique, sem multa",
+    "rewards_all_plans": "Apex Rewards em todos os planos",
+    "payment_note": "Pagamento via PIX, boleto ou cartao. Cancele a qualquer momento, sem fidelidade.",
+    "current_badge": "Plano atual",
+    "per_month": "/mes",
+    "forever": "para sempre",
+    "billed_yearly": "{price} cobrado anualmente",
+    "billed_monthly": "cobrado mensalmente",
+    "saving_yearly": "Economia de {amount}/ano vs. mensal",
+    "checkout_brazil": "Checkout Brasil: {price}",
+    "per_seat": "+ {price}/mes por {label} acima de {included}",
+    "open": "abrir",
+    "you_are_here": "Voce esta aqui",
+    "upgrade": "Fazer upgrade",
+    "included": "Ja incluido",
+    "catalog": {
+      "free": {
+        "tagline": "Comece sem custos",
+        "description": "Atenda seus primeiros pacientes sem mensalidade. Tudo o que precisa para comecar.",
+        "features": {
+          "patients": "Ate 5 pacientes ativos",
+          "appointments": "Ate 20 consultas por mes",
+          "schedule": "Agenda basica",
+          "prescriptions": "Prescricoes nutricionais e de treino",
+          "taco": "Biblioteca TACO (alimentos genericos)",
+          "apex": "Apex Clinico (acesso basico)",
+          "payment": "Pagamento via PIX manual",
+          "rewards": "Apex Rewards: 1x pontos"
+        },
+        "actions": { "patients": "ver pacientes", "appointments": "abrir agenda", "rewards": "abrir recompensas" },
+        "limitations": {
+          "brands": "Sem catalogo de marcas brasileiras",
+          "csv": "Sem importacao CSV em lote",
+          "branding": "Sem identidade visual personalizada",
+          "team": "Sem multiplos profissionais"
+        }
+      },
+      "pro": {
+        "tagline": "Para nutricionista solo",
+        "description": "Tudo do Free com escala e produtividade. Se paga em 1-2 atendimentos extras por mes.",
+        "badge": "Mais escolhido",
+        "features": {
+          "patients": "Pacientes ilimitados",
+          "appointments": "Consultas ilimitadas",
+          "schedule": "Agenda com bloqueios e regras",
+          "brands": "Catalogo de marcas brasileiras",
+          "own_brands": "Cadastrar marcas proprias ilimitadas",
+          "csv": "Importacao CSV (ate 500 alimentos por vez)",
+          "apex": "Apex Clinico (acesso ampliado)",
+          "reports": "Relatorios de evolucao do paciente",
+          "payment": "Pagamento integrado AbacatePay (PIX automatico)",
+          "rewards": "Apex Rewards: 1,5x pontos"
+        },
+        "actions": { "reports": "ver evolucao", "rewards": "abrir recompensas" }
+      },
+      "master": {
+        "tagline": "Para clinicas e equipes",
+        "description": "Tudo do Pro com automacao completa, identidade visual e multiplos profissionais.",
+        "seat_label": "profissional adicional",
+        "features": {
+          "professionals": "Ate 3 profissionais inclusos",
+          "branding": "Identidade visual personalizada nos planos",
+          "apex": "Apex Clinico (acesso completo)",
+          "whatsapp": "WhatsApp dedicado (Evolution API)",
+          "crm": "CRM completo e modo Apex CRM",
+          "support": "Suporte prioritario (ate 4h)",
+          "webhooks": "Webhooks para integracoes personalizadas",
+          "onboarding": "Onboarding assistido",
+          "rewards": "Apex Rewards: 2x pontos e beneficios Platina"
+        },
+        "actions": { "branding": "editar marca", "whatsapp": "configurar", "webhooks": "abrir webhooks", "rewards": "abrir recompensas" }
+      }
+    }
+  }
+}

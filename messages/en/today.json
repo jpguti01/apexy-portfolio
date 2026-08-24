@@ -1,0 +1,46 @@
+{
+  "welcome": {
+    "greetings": {
+      "early_morning": "Good early morning",
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening"
+    },
+    "fallback_name": "Hello",
+    "goal_label": "Goal",
+    "motivational_0": "Consistency is what transforms.",
+    "motivational_1": "Small steps, big results.",
+    "motivational_2": "Today is a good day to stick to the plan.",
+    "motivational_3": "One choice at a time.",
+    "motivational_4": "Progress is progress, no matter how small."
+  },
+  "streak": {
+    "current_label": "Current streak",
+    "day_singular": "day",
+    "day_plural": "days",
+    "record_badge": "Record",
+    "record_label": "Best: {count} {unit}",
+    "msg_zero": "Do today's check-in to start a new streak.",
+    "msg_record": "New record. Keep pushing the limit.",
+    "msg_one_to_record": "1 day away from beating your best streak.",
+    "msg_few_to_record": "{diff} days away from beating your best streak.",
+    "msg_streak_singular": "You've been on plan for 1 day.",
+    "msg_streak_plural": "You've been on plan for {count} days."
+  },
+  "hydration": {
+    "label": "Hydration",
+    "goal_reached": "Goal",
+    "saved": "Saved",
+    "undo_title": "Undo +{ml}ml"
+  },
+  "daily_progress": {
+    "label": "Today's progress",
+    "subtitle": "Workout, diet, water, and check-in",
+    "rows": {
+      "workoutPct": "Workout",
+      "mealsPct": "Diet",
+      "waterPct": "Water",
+      "checkinPct": "Check-in"
+    }
+  }
+}

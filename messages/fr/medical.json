@@ -1,0 +1,269 @@
+{
+  "page": {
+    "title": "Espace médical",
+    "subtitle": "Consultation assistée, sécurité clinique, plan de soins et interopérabilité dans un flux révisable.",
+    "patient_records": "Ouvrir les dossiers"
+  },
+  "access": {
+    "title": "Espace médical",
+    "subtitle": "Module réservé aux médecins et administrateurs autorisés.",
+    "card_title": "Accès clinique protégé",
+    "card_body": "Ce module organise des données de santé sensibles et l'aide à la décision clinique. Pour le déverrouiller, validez le profil professionnel et conservez la spécialité Médecin.",
+    "cta": "Revoir le profil professionnel"
+  },
+  "empty": {
+    "title": "Aucun patient lié",
+    "body": "Le centre médical apparaît dès que des patients sont liés au médecin. Ajoutez ou invitez un patient pour démarrer la consultation assistée, la timeline et le plan de soins.",
+    "cta": "Aller aux patients"
+  },
+  "fallback": {
+    "patient": "Patient"
+  },
+  "patients": {
+    "search": "Rechercher un patient...",
+    "no_goal": "Aucun objectif enregistré",
+    "completeness": "{value}% complet",
+    "alerts": "{count, plural, one {# alerte} other {# alertes}}"
+  },
+  "cohort": {
+    "title": "Cohorte clinique",
+    "patients": "Patients",
+    "high_risk": "Risque élevé",
+    "completeness": "Complétude",
+    "reconciliation": "Réconciliation"
+  },
+  "patient_meta": {
+    "age": "{value} ans",
+    "sex": "Sexe : {value}",
+    "last_activity": "Dernière activité : {date}",
+    "sex_values": {
+      "male": "Masculin",
+      "female": "Féminin",
+      "other": "Autre"
+    }
+  },
+  "actions": {
+    "copied": "Copié",
+    "copy_packet": "Copier le paquet clinique",
+    "open_record": "Ouvrir le dossier"
+  },
+  "tabs": {
+    "encounter": "Consultation",
+    "timeline": "Timeline",
+    "safety": "Sécurité",
+    "carePlan": "CarePlan",
+    "interoperability": "FHIR/RNDS",
+    "outcomes": "Résultats"
+  },
+  "encounter": {
+    "kicker": "Consultation assistée",
+    "title": "Brouillon de consultation révisable",
+    "body": "L'IA soutient la documentation. Rien n'entre au dossier sans revue et approbation professionnelle.",
+    "consent": {
+      "title": "Consentement enregistré",
+      "body": "Patient informé de l'usage assistentiel, des données sensibles et de la revue humaine."
+    },
+    "minimum": {
+      "title": "Minimum nécessaire",
+      "body": "Seules les données utiles à cette consultation entrent dans le paquet clinique."
+    },
+    "free_note_label": "Note libre de consultation",
+    "free_note_placeholder": "Collez observations, transcription résumée ou points à considérer..."
+  },
+  "soap": {
+    "sections": {
+      "subjective": "Subjectif",
+      "objective": "Objectif",
+      "assessment": "Évaluation",
+      "plan": "Plan"
+    },
+    "reviewed": "Révisé",
+    "generated": {
+      "goal": "Objectif déclaré : {goal}",
+      "no_goal": "Objectif non enregistré.",
+      "free_note": "Note de consultation : {note}",
+      "no_free_note": "Aucune note libre ajoutée.",
+      "weight": "Poids récent : {value} kg.",
+      "no_weight": "Poids récent absent.",
+      "height": "Taille enregistrée : {value} cm.",
+      "no_height": "Taille absente.",
+      "latest_exam": "Dernier examen le {date}, avec {count, plural, one {# marqueur} other {# marqueurs}}.",
+      "no_exam": "Aucun examen enregistré.",
+      "alerts": "{count, plural, one {# alerte clinique nécessite} other {# alertes cliniques nécessitent}} une revue avant signature.",
+      "no_alerts": "Aucune alerte déterministe générée avec les données disponibles.",
+      "completeness_low": "Complétude clinique à {value}%; confirmer les lacunes avant clôture.",
+      "completeness_ok": "Complétude clinique à {value}%; maintenir la revue professionnelle.",
+      "plan_reconcile": "Confirmer médicaments, allergies, symptômes récents et origine des données.",
+      "plan_alerts": "Approuver ou rejeter chaque alerte avec justification clinique.",
+      "plan_care": "Mettre à jour le plan partagé avec responsables, échéances et instructions visibles au patient.",
+      "plan_summary": "Exporter uniquement le résumé minimum nécessaire en cas d'interopérabilité."
+    }
+  },
+  "signoff": {
+    "title": "Pré-signature",
+    "consent": "Consentement et finalité vérifiés",
+    "minimum": "Minimisation des données vérifiée",
+    "review": "SOAP entièrement révisé",
+    "alerts": "Alertes évaluées",
+    "password_label": "Mot de passe actuel",
+    "password_placeholder": "Saisissez votre mot de passe pour signer",
+    "ready_button": "Signer et enregistrer",
+    "signing": "Signature...",
+    "ready_state": "Rencontre signée. Dossier #{id} · hash {hash}.",
+    "errors": {
+      "invalid_password": "Le mot de passe actuel est incorrect. La signature n'a pas été enregistrée.",
+      "medical_specialty_required": "Seuls les profils médicaux peuvent signer les rencontres cliniques.",
+      "patient_not_found": "Patient introuvable ou non lié à ce médecin.",
+      "invalid_body": "Revoyez le consentement, le SOAP et le mot de passe avant de signer.",
+      "sign_failed": "Impossible de signer maintenant. Réessayez."
+    }
+  },
+  "signed_history": {
+    "title": "Signatures cliniques",
+    "empty": "Aucune rencontre signée pour l'instant.",
+    "status": {
+      "signed": "Signé",
+      "other": "Autre"
+    }
+  },
+  "guardrails": {
+    "title": "Garde-fous cliniques",
+    "human_review": "Aucune sortie IA ne devient dossier sans approbation professionnelle explicite.",
+    "no_training": "Les données identifiables ne sont pas utilisées pour l'entraînement par défaut.",
+    "provenance": "Entrées, règles, version et origine sont conservées pour audit.",
+    "reauth": "Signature, export et accès massif doivent exiger une nouvelle authentification."
+  },
+  "severity": {
+    "critical": "Critique",
+    "high": "Élevé",
+    "medium": "Moyen",
+    "low": "Faible"
+  },
+  "timeline": {
+    "title": "Chronologie clinique",
+    "body": "Événements avec origine, vérification et revue séparées pour ne pas mélanger donnée patient et fait professionnel.",
+    "types": {
+      "encounter": "Consultation",
+      "lab": "Examen",
+      "measurement": "Mesure",
+      "hormone": "Hormonal",
+      "safety": "Sécurité"
+    },
+    "sources": {
+      "professional": "Professionnel",
+      "patient": "Patient",
+      "device": "Dispositif",
+      "system": "Système"
+    },
+    "verified": "Vérifié",
+    "needs_review": "À revoir",
+    "titles": {
+      "anamnese": "Anamnèse",
+      "lab_exam": "Examen de laboratoire",
+      "checkin": "Check-in",
+      "signed_encounter": "Rencontre clinique signée",
+      "no_hormone_use": "Aucun usage hormonal déclaré",
+      "trt_prescribed": "TRT prescrite",
+      "aas_harm_reduction": "Usage déclaré d'anabolisants",
+      "missingMedicationReconciliation": "Réconciliation médicamenteuse en attente",
+      "missingAllergyReview": "Revue des allergies en attente",
+      "hormoneMonitoringOverdue": "Suivi hormonal en retard",
+      "labUnitReview": "Unités de laboratoire à revoir",
+      "rapidWeightShift": "Variation rapide du poids",
+      "elevatedRestingHeartRate": "Fréquence cardiaque élevée",
+      "lowSleepPattern": "Sommeil insuffisant récurrent"
+    }
+  },
+  "safety": {
+    "title": "Réconciliation et sécurité",
+    "body": "Les alertes déterministes exposent entrées, version de règle et motif de revue. Ce ne sont ni diagnostics ni prescriptions.",
+    "empty": "Aucune alerte active pour les données disponibles. Confirmez tout de même médicaments, allergies et contexte clinique.",
+    "inputs": "Entrées utilisées"
+  },
+  "alerts": {
+    "missingMedicationReconciliation": {
+      "title": "Médicaments non réconciliés",
+      "body": "La liste des médicaments est absente ou incomplète. Confirmez usage actif, indication, prescripteur, début, observance et événements indésirables."
+    },
+    "missingAllergyReview": {
+      "title": "Allergies non revues",
+      "body": "Les informations d'allergie sont absentes. Confirmez allergies, intolérances et réactions pertinentes avant toute conduite."
+    },
+    "hormoneMonitoringOverdue": {
+      "title": "Suivi hormonal en attente",
+      "body": "Un suivi hormonal est déclaré sans examens suffisamment récents au dossier. Révisez sécurité, symptômes et besoin d'évaluation médicale."
+    },
+    "labUnitReview": {
+      "title": "Unités ou références incomplètes",
+      "body": "Un ou plusieurs marqueurs n'ont pas d'unité ou de plage de référence. Corrigez avant d'interpréter les tendances."
+    },
+    "rapidWeightShift": {
+      "title": "Variation rapide du poids",
+      "body": "Le poids a changé de façon pertinente récemment. Vérifiez hydratation, observance, symptômes et contexte."
+    },
+    "elevatedRestingHeartRate": {
+      "title": "FC de repos élevée",
+      "body": "Le dernier check-in indique une fréquence cardiaque de repos élevée. Confirmez mesure, symptômes et besoin d'évaluation."
+    },
+    "lowSleepPattern": {
+      "title": "Sommeil faible récurrent",
+      "body": "La moyenne récente de sommeil est basse. Révisez récupération, stress, observance et impact clinique."
+    }
+  },
+  "carePlan": {
+    "title": "Plan de soins partagé",
+    "body": "Modèle brouillon inspiré de FHIR CarePlan, avec portée explicite par professionnel.",
+    "tasks": {
+      "clinical-review": "Revue médicale",
+      "nutrition-scope": "Portée nutritionnelle",
+      "training-scope": "Portée entraînement",
+      "patient-summary": "Résumé patient"
+    },
+    "taskBodies": {
+      "clinical-review": "Vérifier alertes, données critiques, médicaments, allergies et besoin d'orientation.",
+      "nutrition-scope": "Définir ce que le nutritionniste peut voir et ajuster sans exposer de données inutiles.",
+      "training-scope": "Limiter l'entraînement selon contre-indications, symptômes et consignes cliniques approuvées.",
+      "patient-summary": "Envoyer une version compréhensible sans termes internes ni données inutiles."
+    },
+    "owners": {
+      "physician": "Médecin",
+      "nutritionist": "Nutritionniste",
+      "trainer": "Entraîneur",
+      "patient": "Patient",
+      "team": "Équipe"
+    },
+    "status": {
+      "draft": "Brouillon",
+      "planned": "Planifié",
+      "active": "Actif",
+      "blocked": "Bloqué"
+    },
+    "goals": {
+      "no_goal": "Objectif clinique non enregistré",
+      "provenance": "Maintenir un dossier longitudinal avec origine des données.",
+      "scope": "Coordonner l'équipe avec accès minimum nécessaire."
+    }
+  },
+  "fhir": {
+    "title": "CarePlan Apexy - {name}",
+    "title_short": "Aperçu FHIR",
+    "body": "Aperçu interne pour export futur. Le connecteur RNDS doit valider profils, consentement, provenance et homologation avant envoi réel."
+  },
+  "rnds": {
+    "title": "Liste RNDS",
+    "items": {
+      "fhir_boundary": "Frontière FHIR interne avant intégration externe",
+      "provenance": "Provenance et auteur conservés",
+      "minimum": "Résumé minimum nécessaire",
+      "homologation": "Homologation RNDS en attente"
+    }
+  },
+  "outcomes": {
+    "title": "Résultats et qualité",
+    "body": "Indicateurs agrégés pour gestion clinique, avec minimisation des données et sans détails individuels.",
+    "patients": "Patients suivis",
+    "high_risk": "Cas à risque élevé",
+    "avg_completeness": "Complétude moyenne",
+    "hormone_monitoring": "Suivi hormonal"
+  }
+}

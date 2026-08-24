@@ -1,0 +1,28 @@
+{
+  "actions": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "continue": "Continuar",
+    "confirm": "Confirmar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "close": "Cerrar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "loading": "Cargando..."
+  },
+  "errors": {
+    "generic": "Algo salió mal. Inténtalo de nuevo.",
+    "network": "Sin conexión. Revisa tu internet.",
+    "session_expired": "Tu sesión expiró. Inicia sesión de nuevo.",
+    "validation_required": "Campo obligatorio.",
+    "validation_email": "Correo inválido."
+  },
+  "cookie_consent": {
+    "aria_label": "Preferencias de cookies",
+    "title": "Cookies bajo tu control",
+    "description": "Usamos cookies necesarias para el acceso y las preferencias. Las analíticas opcionales solo se activan con tu permiso.",
+    "necessary_only": "Solo necesarias",
+    "allow_analytics": "Permitir analíticas"
+  }
+}

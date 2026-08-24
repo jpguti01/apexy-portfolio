@@ -1,0 +1,48 @@
+{
+  "list": {
+    "new_patient_btn": "Novo paciente",
+    "chip_drafts": "Rascunhos",
+    "badge_draft": "Rascunho",
+    "badge_draft_expired": "Rascunho ⚠",
+    "card_invite_sent": "Convite enviado",
+    "card_invite_expired": "Convite expirado"
+  },
+  "modal_create": {
+    "title": "Novo paciente",
+    "section_required": "Dados obrigatórios",
+    "section_invite": "Como vai convidar?",
+    "section_optional": "Detalhes (opcional)",
+    "name_label": "Nome completo",
+    "cpf_label": "CPF",
+    "cpf_invalid": "CPF inválido",
+    "phone_label": "WhatsApp (recomendado)",
+    "email_label": "Email",
+    "rg_label": "RG",
+    "birth_date_label": "Data de nascimento",
+    "goal_label": "Objetivo",
+    "observations_label": "Observações",
+    "submit": "Criar paciente",
+    "cancel": "Cancelar",
+    "error_need_invite_channel": "Preencha WhatsApp ou email pra enviar o convite",
+    "error_cpf_already_active": "Esse CPF já tem conta ativa. Peça pra ele te convidar via app.",
+    "error_cpf_drafted_by_other": "Esse paciente foi pré-cadastrado por outro profissional. Peça pra ele te enviar o convite.",
+    "error_quota_exceeded": "Você atingiu o limite de {limit} rascunhos por dia. Tenta de novo amanhã."
+  },
+  "banner": {
+    "title_active": "Rascunho — convite enviado",
+    "title_expired": "Rascunho — convite expirado",
+    "title_claimed": "Conta ativada em {date}",
+    "btn_copy": "Copiar",
+    "btn_whatsapp": "WhatsApp",
+    "btn_email": "Email",
+    "btn_regenerate": "Gerar novo link",
+    "copied": "Link copiado"
+  },
+  "delete": {
+    "menu_label": "Excluir rascunho",
+    "confirm_title": "Excluir {name}?",
+    "confirm_body": "Todos os dados (anamnese, plano, treino) serão removidos. Essa ação não pode ser desfeita.",
+    "confirm_btn": "Excluir",
+    "cancel_btn": "Cancelar"
+  }
+}

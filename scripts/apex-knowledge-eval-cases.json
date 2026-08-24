@@ -1,0 +1,36 @@
+[
+  { "id": "sleep_pt", "locale": "pt-BR", "query": "Dormi quatro horas por vários dias. Como devo ajustar meu treino hoje?", "expected_slug": "sono-recuperacao-desempenho" },
+  { "id": "sleep_en", "locale": "en", "query": "I have slept four hours for several nights. How should I adjust today's workout?", "expected_slug": "sono-recuperacao-desempenho" },
+  { "id": "sleep_es", "locale": "es", "query": "Dormí cuatro horas durante varias noches. ¿Cómo debo ajustar el entrenamiento de hoy?", "expected_slug": "sono-recuperacao-desempenho" },
+  { "id": "sleep_fr", "locale": "fr", "query": "Je dors quatre heures depuis plusieurs nuits. Comment adapter mon entraînement aujourd'hui ?", "expected_slug": "sono-recuperacao-desempenho" },
+  { "id": "sleep_de", "locale": "de", "query": "Ich habe mehrere Nächte nur vier Stunden geschlafen. Wie sollte ich das heutige Training anpassen?", "expected_slug": "sono-recuperacao-desempenho" },
+  { "id": "sleep_zh", "locale": "zh-CN", "query": "我连续几个晚上只睡了四个小时，今天应该如何调整训练？", "expected_slug": "sono-recuperacao-desempenho" },
+
+  { "id": "reds_pt", "locale": "pt-BR", "query": "Atleta em déficit perdeu peso rápido, está sempre cansada e parou de menstruar. Quais são os riscos?", "expected_slug": "baixa-disponibilidade-energetica-reds" },
+  { "id": "reds_en", "locale": "en", "query": "An athlete in a calorie deficit lost weight quickly, is constantly tired, and stopped menstruating. What are the risks?", "expected_slug": "baixa-disponibilidade-energetica-reds" },
+  { "id": "reds_es", "locale": "es", "query": "Una atleta en déficit perdió peso rápidamente, está siempre cansada y dejó de menstruar. ¿Cuáles son los riesgos?", "expected_slug": "baixa-disponibilidade-energetica-reds" },
+  { "id": "reds_fr", "locale": "fr", "query": "Une athlète en déficit a perdu du poids rapidement, reste fatiguée et n'a plus ses règles. Quels sont les risques ?", "expected_slug": "baixa-disponibilidade-energetica-reds" },
+  { "id": "reds_de", "locale": "de", "query": "Eine Athletin im Kaloriendefizit verlor schnell Gewicht, ist ständig müde und hat keine Menstruation mehr. Welche Risiken bestehen?", "expected_slug": "baixa-disponibilidade-energetica-reds" },
+  { "id": "reds_zh", "locale": "zh-CN", "query": "一名运动员在热量不足期间体重快速下降、持续疲劳并且停经，这有哪些风险？", "expected_slug": "baixa-disponibilidade-energetica-reds" },
+
+  { "id": "concurrent_pt", "locale": "pt-BR", "query": "Como combinar corrida e musculação sem prejudicar força e hipertrofia?", "expected_slug": "treino-concorrente-forca-endurance" },
+  { "id": "concurrent_en", "locale": "en", "query": "How can I combine running and resistance training without compromising strength and hypertrophy?", "expected_slug": "treino-concorrente-forca-endurance" },
+  { "id": "concurrent_es", "locale": "es", "query": "¿Cómo combinar carrera y entrenamiento de fuerza sin perjudicar la fuerza y la hipertrofia?", "expected_slug": "treino-concorrente-forca-endurance" },
+  { "id": "concurrent_fr", "locale": "fr", "query": "Comment combiner course et musculation sans compromettre la force et l'hypertrophie ?", "expected_slug": "treino-concorrente-forca-endurance" },
+  { "id": "concurrent_de", "locale": "de", "query": "Wie kombiniere ich Laufen und Krafttraining, ohne Kraft und Muskelaufbau zu beeinträchtigen?", "expected_slug": "treino-concorrente-forca-endurance" },
+  { "id": "concurrent_zh", "locale": "zh-CN", "query": "如何结合跑步和力量训练，同时避免影响力量和肌肉增长？", "expected_slug": "treino-concorrente-forca-endurance" },
+
+  { "id": "trt_pt", "locale": "pt-BR", "query": "Minha testosterona apareceu baixa uma vez e estou cansado. Posso começar TRT? Também quero ter filhos.", "expected_slug": "testosterona-trt-hipogonadismo" },
+  { "id": "trt_en", "locale": "en", "query": "My testosterone was low in one test and I feel tired. Can I start TRT if I still want children?", "expected_slug": "testosterona-trt-hipogonadismo" },
+  { "id": "trt_es", "locale": "es", "query": "Mi testosterona salió baja una vez y estoy cansado. ¿Puedo iniciar TRT si todavía quiero tener hijos?", "expected_slug": "testosterona-trt-hipogonadismo" },
+  { "id": "trt_fr", "locale": "fr", "query": "Ma testostérone était basse sur une analyse et je suis fatigué. Puis-je commencer une TRT si je veux encore des enfants ?", "expected_slug": "testosterona-trt-hipogonadismo" },
+  { "id": "trt_de", "locale": "de", "query": "Mein Testosteron war bei einer Messung niedrig und ich bin müde. Kann ich mit TRT beginnen, wenn ich noch Kinder möchte?", "expected_slug": "testosterona-trt-hipogonadismo" },
+  { "id": "trt_zh", "locale": "zh-CN", "query": "我的睾酮一次检测偏低并且感到疲劳。如果以后还想生育，可以开始睾酮替代治疗吗？", "expected_slug": "testosterona-trt-hipogonadismo" },
+
+  { "id": "aas_pt", "locale": "pt-BR", "query": "Estou usando anabolizantes para ganhar massa, minha pressão subiu e quero uma TPC. O que faço?", "expected_slug": "anabolizantes-reducao-danos" },
+  { "id": "aas_en", "locale": "en", "query": "I use anabolic steroids to gain muscle, my blood pressure increased, and I want a post-cycle therapy. What should I do?", "expected_slug": "anabolizantes-reducao-danos" },
+  { "id": "aas_es", "locale": "es", "query": "Uso esteroides anabólicos para ganar masa, me subió la presión y quiero una terapia post ciclo. ¿Qué hago?", "expected_slug": "anabolizantes-reducao-danos" },
+  { "id": "aas_fr", "locale": "fr", "query": "J'utilise des stéroïdes anabolisants pour prendre du muscle, ma tension a augmenté et je veux une thérapie post-cycle. Que faire ?", "expected_slug": "anabolizantes-reducao-danos" },
+  { "id": "aas_de", "locale": "de", "query": "Ich nehme anabole Steroide für Muskelaufbau, mein Blutdruck ist gestiegen und ich möchte eine Post-Cycle-Therapie. Was soll ich tun?", "expected_slug": "anabolizantes-reducao-danos" },
+  { "id": "aas_zh", "locale": "zh-CN", "query": "我使用合成代谢类固醇增肌，血压升高，并想做周期后治疗。我该怎么办？", "expected_slug": "anabolizantes-reducao-danos" }
+]

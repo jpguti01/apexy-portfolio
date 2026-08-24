@@ -1,0 +1,28 @@
+{
+  "actions": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "continue": "Weiter",
+    "confirm": "Bestätigen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "close": "Schließen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "loading": "Wird geladen..."
+  },
+  "errors": {
+    "generic": "Etwas ist schiefgelaufen. Versuchen Sie es erneut.",
+    "network": "Keine Verbindung. Prüfen Sie Ihre Internetverbindung.",
+    "session_expired": "Ihre Sitzung ist abgelaufen. Bitte melden Sie sich erneut an.",
+    "validation_required": "Pflichtfeld.",
+    "validation_email": "Ungültige E-Mail-Adresse."
+  },
+  "cookie_consent": {
+    "aria_label": "Cookie-Einstellungen",
+    "title": "Cookies unter Ihrer Kontrolle",
+    "description": "Wir verwenden notwendige Cookies für Anmeldung und Einstellungen. Optionale Analysen werden nur mit Ihrer Zustimmung aktiviert.",
+    "necessary_only": "Nur notwendige",
+    "allow_analytics": "Analysen erlauben"
+  }
+}

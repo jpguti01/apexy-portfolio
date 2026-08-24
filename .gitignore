@@ -1,0 +1,83 @@
+# Env vars — NUNCA commitar valores reais. Use .env.example como template.
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+.env.*.local
+.env.*
+!.env.example
+node_modules/
+.next/
+out/
+.DS_Store
+*.pem
+npm-debug.log*
+dev.log
+
+.vercel
+
+.worktrees/
+
+# Auto-generated, dirty constantly during dev — bloqueia checkouts à toa.
+# next-env.d.ts continua versionado (Next.js doc recomenda) mas ignoramos modifs locais via assume-unchanged se necessário.
+tsconfig.tsbuildinfo
+supabase/.temp/
+
+# Build artifact — gerado por scripts/build-changelog.mjs em predev/prebuild
+src/lib/changelog/_generated.ts
+
+# Build artifact — gerado por scripts/build-brand-logos-manifest.mjs em predev/prebuild
+src/lib/food-library/_brand-logos-generated.ts
+
+# PWA build artifacts — gerados por scripts/build-pwa-assets.mjs em predev/prebuild
+public/icons/
+public/splash/
+src/lib/pwa/_splash-tags.ts
+
+# Claude Code internal state — não pertence ao repo
+.claude/
+
+# Local scratch/log dir (logs de scripts, dumps temporários)
+.tmp/
+
+# Design 2.0 prototype — referência local, não pertence ao repo (pasta untracked com JSX/specs)
+Design 2.0 Apexy/
+
+# Playwright MCP snapshots — gerados durante dev/debug, não pertencem ao repo
+.playwright-mcp/
+playwright-report/
+test-results/
+coverage/
+
+# Logs do scheduled task de enrich (Windows Task Scheduler)
+scripts/_enrich-logs/
+
+# Cygwin/MSYS bash crash dumps (Windows-only)
+*.stackdump
+
+# Mixamo animation FBX (licença não permite redistribuição)
+assets/mixamo/
+
+# Render outputs temporários
+tmp/
+supabase/migrations/_chunks/
+
+# Blender assets locais (gerados/baixados)
+assets/blender/apex-character.blend
+assets/blender/apex-character.blend1
+assets/blender/ybot.fbx
+assets/mixamo/*.fbx
+tmp/
+
+# Playwright tour screenshots
+tour-*.png
+modal-*.png
+prod-modal-*.png
+
+# Codex local state and temporary visual audits
+.codex/
+AGENTS.md
+scripts/__pycache__/
+tmp-apex-os-*.png
+tmp-landing-apex-os.png

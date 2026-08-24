@@ -1,0 +1,1396 @@
+{
+  "shell": {
+    "roles": {
+      "general": "Apexy · Fachperson",
+      "nutricionista": "Apexy · Ernährungsberater",
+      "personal_trainer": "Apexy · Trainer",
+      "medico": "Apexy · Arzt",
+      "psicologo": "Apexy · Psychologe",
+      "fisioterapeuta": "Apexy · Physiotherapeut"
+    },
+    "apps": {
+      "general": "Fachbereich",
+      "nutricionista": "Klinische Ernährung",
+      "personal_trainer": "Training & Performance",
+      "medico": "Medizinische Betreuung",
+      "psicologo": "Psychologie & Verhalten",
+      "fisioterapeuta": "Physiotherapie & Bewegung"
+    }
+  },
+  "topbar": {
+    "open_command_palette": "Befehlspalette öffnen",
+    "search_placeholder": "Suchen oder ausführen...",
+    "search": "Suchen",
+    "notifications": "Benachrichtigungen",
+    "notifications_soon": "Benachrichtigungen",
+    "profile_menu": "Profilmenü"
+  },
+  "profile_menu": {
+    "my_profile": "Mein Profil",
+    "public_profile": "Öffentliches Profil",
+    "marketplace_setup": "Schaufenster aktivieren",
+    "settings": "Einstellungen",
+    "sign_out": "Abmelden"
+  },
+  "mobile": {
+    "nav_aria": "Navigation für Fachpersonen",
+    "quick_aria": "Schnellzugriffe"
+  },
+  "command": {
+    "placeholder": "Seiten und Aktionen suchen...",
+    "empty": "Keine Ergebnisse für „{query}“",
+    "sections": {
+      "navigate": "Gehe zu",
+      "quick_actions": "Schnellaktionen"
+    },
+    "actions": {
+      "add_slot": "Zeit hinzufügen",
+      "view_patients": "Patienten ansehen"
+    },
+    "descriptions": {
+      "add_slot": "Neue verfügbare Zeit in der Agenda",
+      "new_nutrition_plan": "Ernährungsplan erstellen",
+      "new_workout_plan": "Trainingsplan erstellen",
+      "view_patients": "Liste mit Filtern und Suche"
+    },
+    "footer": {
+      "navigate": "navigieren",
+      "select": "auswählen",
+      "chord": "+ Taste zum Navigieren"
+    }
+  },
+  "nav": {
+    "groups": {
+      "operacao": "Betrieb",
+      "clinico": "Klinik",
+      "crescimento": "Wachstum"
+    },
+    "badges": {
+      "ia": "KI",
+      "novo": "NEU",
+      "live": "LIVE",
+      "beta": "BETA"
+    },
+    "items": {
+      "dashboard": "Dashboard",
+      "patients": "Patienten",
+      "schedule": "Agenda",
+      "prescriptions": "Verordnungen",
+      "foods": "Lebensmittel",
+      "exercises": "Übungen",
+      "medical": "Medizinbereich",
+      "apex": "Apex",
+      "pulse": "Pulse Live",
+      "earnings": "Einnahmen",
+      "plan": "Plan",
+      "rewards": "Belohnungen",
+      "marketplace": "Marketplace",
+      "agent_store": "Agenten-Store",
+      "studio": "Apex Studio"
+    },
+    "descriptions": {
+      "dashboard": "Praxisübersicht und Planer",
+      "patients": "Patientenbasis und Akten",
+      "schedule": "Zeiten, Termine und Sperren",
+      "prescriptions": "Ernährungs- und Trainingspläne",
+      "foods": "Lebensmittelbibliothek",
+      "exercises": "Übungsbibliothek",
+      "medical": "Assistierte Begegnung, klinische Sicherheit und Behandlungsplan",
+      "apex": "KI-Assistent mit menschlicher Prüfung",
+      "pulse": "Live-Biometriestream der Patienten",
+      "earnings": "Umsatz, Provision und detaillierter Auszug",
+      "plan": "Ihr Abonnement — Free, Pro oder Master",
+      "rewards": "Punkte, Stufen und Empfehlungen",
+      "marketplace": "Ihr Schaufenster, Inhalte und Analytics",
+      "agent_store": "Proaktive Agenten für wiederkehrende Aufgaben",
+      "studio": "30s aufnehmen und fertige Inhalte erzeugen"
+    }
+  },
+  "settings": {
+    "sidebar": {
+      "groups": {
+        "profile": "PROFIL",
+        "business": "GESCHÄFT",
+        "platform": "PLATTFORM",
+        "account": "KONTO"
+      },
+      "items": {
+        "identity": "Identität & öffentliches Profil",
+        "marketplace": "Marketplace",
+        "areas": "Tätigkeitsbereiche",
+        "prices": "Preise",
+        "payouts": "Auszahlungen",
+        "plan": "Plan",
+        "notifications": "Benachrichtigungen",
+        "appearance": "Darstellung",
+        "integrations": "Integrationen",
+        "connect": "Apexy Connect",
+        "security": "Sicherheit",
+        "privacy": "Datenschutz"
+      },
+      "badges": {
+        "coming_soon": "Roadmap"
+      },
+      "navigate_section": "Zu Abschnitt navigieren",
+      "logout": {
+        "title": "Abmelden?",
+        "body": "Sie müssen sich erneut anmelden, um Zugriff zu erhalten.",
+        "confirm": "Abmelden",
+        "cancel": "Abbrechen"
+      }
+    },
+    "save": {
+      "saving": "Speichern...",
+      "saved_at": "Gespeichert um {time}",
+      "error": "Fehler",
+      "retry": "erneut versuchen"
+    },
+    "hero": {
+      "fallback_name": "Fachperson",
+      "edit_identity": "Identität bearbeiten",
+      "years_experience": "{count, plural, one {# Jahr} other {# Jahre}}",
+      "errors": {
+        "copy_link": "Link konnte nicht kopiert werden",
+        "upload_failed": "Upload fehlgeschlagen",
+        "save_position": "Position konnte nicht gespeichert werden"
+      },
+      "cover": {
+        "view_aria": "Cover anzeigen (oder Bild zum Ersetzen ziehen)",
+        "add_aria": "Cover hinzufügen (klicken oder Bild ziehen)",
+        "expand": "Vergrößern",
+        "drop_to_replace": "Loslassen, um das Cover zu ersetzen",
+        "change": "Cover ändern",
+        "add": "Cover hinzufügen",
+        "alt": "Cover von {name}"
+      },
+      "photo": {
+        "view_aria": "Profilfoto anzeigen (oder Bild zum Ersetzen ziehen)",
+        "add_aria": "Profilfoto hinzufügen (klicken oder Bild ziehen)"
+      },
+      "copy": {
+        "title": "Öffentlichen Link kopieren",
+        "aria": "Öffentlichen Link kopieren",
+        "label": "Link kopieren",
+        "copied": "Kopiert",
+        "copied_title": "Link kopiert!",
+        "copied_aria": "Link kopiert"
+      },
+      "public_profile": {
+        "view": "Öffentliches Profil ansehen",
+        "disabled_title": "Aktivieren Sie Ihr öffentliches Profil im Marketplace"
+      }
+    },
+    "integrations": {
+      "page": {
+        "title": "Integrationen",
+        "subtitle_short": "Verbinden Sie Apexy mit Ihrem Ökosystem",
+        "subtitle": "Verbinden Sie Apexy mit Ihrem Ökosystem — Kalender, Automationen, Marketing, Dev"
+      },
+      "admin": {
+        "title": "Administrativer Zugriff",
+        "body": "Integrationen sind spezifisch für jede Fachperson. Ihr Admin-Konto hat kein verknüpftes Spezialistenprofil — melden Sie sich als doctor an, um Tokens, Webhooks, Pixel und iCal-Feed zu verwalten."
+      },
+      "hero": {
+        "title": "Alles verbinden",
+        "badge": "Hub",
+        "body": "Fünf native Integrationen plus wachsender Katalog. Je mehr Sie verbinden, desto weniger Zeit verbringen Sie mit manueller Arbeit."
+      },
+      "stats": {
+        "connected": "Verbunden",
+        "available": "Verfügbar",
+        "catalog": "Im Katalog"
+      },
+      "search_placeholder": "Integration suchen...",
+      "empty": "Keine Integration entspricht dem Filter.",
+      "categories": {
+        "all": "Alle",
+        "calendario": "Kalender",
+        "comunicacao": "Kommunikation",
+        "marketing": "Marketing",
+        "automacao": "Automation",
+        "dev": "Entwickler",
+        "wearables": "Wearables"
+      },
+      "card": {
+        "statuses": {
+          "connected": "Verbunden",
+          "available": "Verfügbar",
+          "waitlist": "Roadmap",
+          "requires_marketplace": "Öffentliches Profil erforderlich"
+        },
+        "ctas": {
+          "manage": "Verwalten",
+          "configure": "Konfigurieren",
+          "notify_me": "In die Warteliste",
+          "activate_marketplace": "Marketplace aktivieren"
+        }
+      },
+      "items": {
+        "ical": {
+          "description": "Abonnieren Sie Ihre Agenda in Google Calendar, Apple Calendar oder Outlook ohne Login."
+        },
+        "embed": {
+          "name": "Buchungsbutton",
+          "description": "Platzieren Sie einen Buchungsbutton auf Website, Blog oder Bio. Kunden buchen, ohne die Seite zu verlassen."
+        },
+        "pixels": {
+          "name": "Marketing-Pixel",
+          "description": "Meta Pixel, GA4 und TikTok Pixel werden bei Marketplace-Ereignissen ausgelöst."
+        },
+        "webhooks": {
+          "description": "Empfangen Sie Apexy-Ereignisse an jeder URL — n8n, Make, Zapier oder Ihr Backend."
+        },
+        "tokens": {
+          "description": "Persönliche Zugriffstokens für individuelle Integrationen. Unterstützt Lese- und Schreib-Scopes."
+        },
+        "google_calendar": {
+          "description": "Zwei-Wege-Synchronisierung — Apexy-Ereignisse erscheinen in Google und umgekehrt."
+        },
+        "outlook": {
+          "description": "Synchronisierung mit Outlook / Microsoft 365 Kalender."
+        },
+        "zoom": {
+          "description": "Zoom-Meetings automatisch für jeden bestätigten Termin erstellen."
+        },
+        "meet": {
+          "description": "Meet-Link wird automatisch für jeden Termin erstellt."
+        },
+        "whatsapp_business": {
+          "description": "Offizielle WhatsApp API für Kampagnen und genehmigte Templates."
+        },
+        "slack": {
+          "description": "Benachrichtigungen zu neuen Patienten, Terminen und Zahlungen im Slack-Kanal."
+        },
+        "mailchimp": {
+          "description": "Synchronisieren Sie Ihre Patientenliste mit Mailchimp für E-Mail-Kampagnen."
+        },
+        "brevo": {
+          "description": "Brevo-Integration für E-Mail- und WhatsApp-Automationen."
+        },
+        "zapier": {
+          "description": "Verbinden Sie Apexy über Zapier mit 5000+ Apps."
+        },
+        "make": {
+          "description": "Visuelle Szenarien, die Apexy mit Hunderten Apps verbinden."
+        },
+        "junction": {
+          "description": "Importieren Sie Daten von Apple Watch, Garmin, Whoop, Oura und 300+ Geräten."
+        },
+        "notion": {
+          "description": "Exportieren Sie Pläne und Patientennotizen in Notion-Datenbanken."
+        }
+      },
+      "suggest": {
+        "title": "Nicht gefunden, was Sie brauchen?",
+        "body": "Senden Sie einen Vorschlag und wir prüfen ihn. Aufwändige OAuth-Integrationen kommen in eine Warteschlange — Master-Kunden haben Priorität.",
+        "cta": "Integration vorschlagen"
+      }
+    }
+  },
+  "dashboard": {
+    "fallback": {
+      "patient": "Patient"
+    },
+    "hero": {
+      "greetings": {
+        "morning": "Guten Morgen",
+        "afternoon": "Guten Tag",
+        "evening": "Guten Abend"
+      },
+      "doctor_prefix_male": "Dr.",
+      "doctor_prefix_female": "Dr.",
+      "headline": "{greeting}, {prefix} {name}",
+      "consultations_today": "{count, plural, one {# Termin heute} other {# Termine heute}}",
+      "attention": "{count, plural, one {# Patient braucht Aufmerksamkeit. Apex Clinical hat das Briefing vorbereitet.} other {# Patienten brauchen Aufmerksamkeit. Apex Clinical hat die Briefings vorbereitet.}}",
+      "all_clear": "Alles ist aktuell",
+      "day_briefing": "Tagesbriefing",
+      "full_agenda": "Gesamte Agenda",
+      "weekly_adherence": "Wöchentliche Adhärenz"
+    },
+    "next_consultation": {
+      "empty": "Keine weiteren Termine heute",
+      "title": "— Nächster Termin",
+      "focus_label": "Fokus des Termins",
+      "no_goal": "— Kein Ziel definiert",
+      "open_profile": "Akte öffnen",
+      "types": {
+        "primeira_consulta": "Ersttermin",
+        "retorno": "Nachtermin",
+        "reagendamento": "Neu geplant"
+      },
+      "statuses": {
+        "confirmed": "BEST.",
+        "aguardando_pagamento": "ZAHLUNG",
+        "pre_reservado": "VORRES.",
+        "cancelled": "STORNIERT"
+      }
+    },
+    "briefing": {
+      "title": "Tagesbriefing",
+      "summary": "{count, plural, one {# Patient braucht Aufmerksamkeit} other {# Patienten brauchen Aufmerksamkeit}}",
+      "close": "Schließen",
+      "apex_clinical": "Apex Clinical",
+      "profile": "Akte",
+      "reasons": {
+        "no_checkin": "Kein Check-in",
+        "stale_checkin": "Überfälliger Check-in",
+        "plan_expiring": "Plan läuft ab",
+        "overdue_payment": "Zahlung überfällig"
+      },
+      "details": {
+        "no_checkin": "Hat noch nie eingecheckt",
+        "stale_checkin": "{days, plural, one {# Tag ohne Check-in} other {# Tage ohne Check-in}}",
+        "plan_expiring": "Plan läuft am {date} ab"
+      }
+    },
+    "today_agenda": {
+      "title": "Heutige Agenda",
+      "count": "{count, plural, one {# Termin} other {# Termine}}",
+      "view_full": "Gesamte Agenda ansehen",
+      "empty": "Für heute sind keine Termine geplant.",
+      "release_slots": "Zeiten freigeben →",
+      "types": {
+        "primeira_consulta": "Ersttermin",
+        "retorno": "Nachtermin",
+        "reagendamento": "Neu geplant"
+      },
+      "statuses": {
+        "pre_reservado": "Vorreserviert",
+        "aguardando_pagamento": "Zahlung ausstehend",
+        "confirmed": "Bestätigt",
+        "cancelled": "Storniert"
+      }
+    },
+    "alerts": {
+      "title": "Klinische Hinweise",
+      "item_count": "{count, plural, one {# Eintrag} other {# Einträge}}",
+      "empty": "Keine Hinweise. Alles ist aktuell",
+      "stale_title": "Seit 5+ Tagen kein Check-in",
+      "all_active": "Alle aktiv",
+      "never": "nie",
+      "days_short": "{days}T",
+      "expiring_title": "Pläne laufen in 7T ab",
+      "no_expiring": "Keine baldigen Abläufe",
+      "today": "heute",
+      "tomorrow": "morgen",
+      "in_days_short": "in {days}T"
+    },
+    "financial": {
+      "title": "Finanzen des Monats",
+      "payment_count": "{count, plural, one {# Abrechnung} other {# Abrechnungen}}",
+      "received": "Erhalten",
+      "pending": "+ R$ {amount} ausstehende Zahlung",
+      "projected": "Prognose (bezahlt + ausstehend)",
+      "platform_commission": "Plattformprovision",
+      "estimate_title": "Schätzung.",
+      "net_received": "Netto erhalten",
+      "view_statement": "Gesamten Auszug ansehen →"
+    },
+    "quick_actions": {
+      "title": "Schnellaktionen",
+      "release_slot": "Zeit freigeben",
+      "new_nutrition_plan": "Neuer Ernährungsplan",
+      "new_workout_plan": "Neuer Trainingsplan",
+      "medical_workspace": "Medizinbereich",
+      "open_apex": "Apex öffnen",
+      "foods": "Lebensmittel",
+      "patients": "Patienten",
+      "exercises": "Übungen"
+    },
+    "reply_form": {
+      "placeholder": "Ihre Antwort...",
+      "delete": "Löschen",
+      "cancel": "Abbrechen",
+      "save": "Speichern",
+      "send": "Senden",
+      "errors": {
+        "empty": "Text ist leer",
+        "send": "Senden fehlgeschlagen",
+        "remove": "Entfernen fehlgeschlagen"
+      }
+    },
+    "recent_reviews": {
+      "title": "Neueste Bewertungen",
+      "empty": "Noch keine Bewertungen. Sobald Patienten Sie bewerten, erscheinen sie hier.",
+      "your_reply": "Ihre Antwort",
+      "reply": "Antworten",
+      "edit_reply": "Antwort bearbeiten",
+      "reply_locked": "Antwort gesendet (außerhalb des Bearbeitungsfensters)"
+    },
+    "marketplace_stats": {
+      "title": "Marketplace",
+      "views": "Aufrufe",
+      "views_7d": "+{count} in den letzten 7 Tagen",
+      "conversion": "Conversion",
+      "confirmed_ratio": "{confirmed} bestätigt / {views}",
+      "reviews": "Bewertungen",
+      "reviews_count": "{count, plural, one {# Bewertung} other {# Bewertungen}}",
+      "first_review": "Ihre erste Bewertung erscheint hier",
+      "completeness": "Vollständigkeit",
+      "profile_complete": "Profil vollständig"
+    },
+    "percentile": {
+      "label": "Ranking in der Fachrichtung",
+      "specialty_fallback": "Ihrer Fachrichtung",
+      "top": "Top {top}% in {specialty}",
+      "details": "{count, plural, one {# Bewertung} other {# Bewertungen}} · Durchschnitt {average}★ · unter {professionals} Fachpersonen"
+    },
+    "stats": {
+      "active_patients": "Aktive Patienten",
+      "month_revenue": "Monatsumsatz",
+      "average_nps": "Durchschnittlicher NPS",
+      "marketplace_views": "Marketplace-Aufrufe",
+      "hints": {
+        "new_patients_week": "+{count} diese Woche",
+        "linked_to_you": "mit Ihnen verknüpft",
+        "pending_revenue": "R$ {amount} ausstehend",
+        "no_previous_comparison": "kein vorheriger Vergleich",
+        "revenue_delta": "{value}% ggü. Vormonat",
+        "reviews": "{count, plural, one {# Bewertung} other {# Bewertungen}}",
+        "no_reviews": "Noch keine Bewertungen",
+        "views_last_7d": "+{count} in den letzten 7T"
+      }
+    },
+    "planner": {
+      "title": "Planer — 7 Tage",
+      "event_count": "{count, plural, one {# Ereignis} other {# Ereignisse}}",
+      "add_task": "+ Aufgabe / Erinnerung hinzufügen",
+      "title_placeholder": "Aufgabentitel",
+      "description_placeholder": "Beschreibung (optional)",
+      "cancel": "Abbrechen",
+      "save": "Speichern",
+      "saving": "Speichern...",
+      "empty": "In den nächsten Tagen gibt es keine Ereignisse. Fügen Sie eine Aufgabe hinzu.",
+      "remove": "Entfernen",
+      "priorities": {
+        "low": "Niedrig",
+        "normal": "Normal",
+        "high": "Hoch",
+        "urgent": "Dringend"
+      },
+      "types": {
+        "task": "Aufgabe",
+        "consultation": "Termin",
+        "followup": "Nachfassen",
+        "reminder": "Erinnerung"
+      },
+      "errors": {
+        "create": "Das Ereignis konnte nicht erstellt werden. Versuchen Sie es erneut.",
+        "update": "Das Ereignis konnte nicht aktualisiert werden.",
+        "remove": "Das Ereignis konnte nicht entfernt werden."
+      }
+    }
+  },
+  "marketplace": {
+    "layout": {
+      "title": "Marketplace",
+      "subtitle": "Ihre öffentliche Präsenz"
+    },
+    "tabs": {
+      "aria": "Marketplace",
+      "storefront": "Mein Schaufenster",
+      "content": "Meine Inhalte",
+      "performance": "Kunden & Leistung"
+    },
+    "kpi": {
+      "loading": "Kennzahlen werden geladen...",
+      "views_30d": "Views 30d",
+      "views_7d": "+{count} letzte 7 T.",
+      "conversion": "Conversion",
+      "nps": "NPS",
+      "reviews_count": "{count, plural, one {# Bewertung} other {# Bewertungen}}",
+      "no_reviews": "Keine Bewertungen",
+      "completeness": "Vollständigkeit",
+      "profile_complete": "Complete profile",
+      "criteria": {
+        "has-photo": "Profile photo",
+        "has-bio": "Bio (≥100 characters)",
+        "has-tagline": "Tagline",
+        "has-price": "Preis des ersten Termins",
+        "has-cover": "Profil-Cover",
+        "has-formation-250": "Ausführliche Ausbildung (≥250 Zeichen)",
+        "has-3-tags": "Mindestens 3 Tätigkeitsbereiche",
+        "has-instagram": "Instagram",
+        "has-experience": "Jahre Erfahrung",
+        "is-listed": "Im Marketplace gelistet",
+        "has-pix": "PIX-Schlüssel registriert",
+        "has-5-reviews": "Mindestens 5 Bewertungen",
+        "has-public-bookings": "Mindestens 3 Marketplace-Buchungen"
+      },
+      "tooltips": {
+        "views_30d": "Views on your public storefront in the last 30 days",
+        "conversion": "Confirmed appointments divided by storefront views over 30 days",
+        "nps": "Average patient review score",
+        "completeness": "How much of your profile is filled in to appear in the marketplace"
+      }
+    },
+    "overview": {
+      "missing_doctor": "Richten Sie Ihr Berufsprofil ein, bevor Sie Ihr Schaufenster veröffentlichen.",
+      "sections": {
+        "content_eyebrow": "Meine Inhalte",
+        "content_title": "Veröffentlichung nach realer Nachfrage"
+      },
+      "suggestions": {
+        "breakfast": {
+          "source": "Trending searches",
+          "title": "Egg-free hypertrophy breakfast",
+          "description": "Patients want practical, protein-rich options without repeating the same breakfast.",
+          "angle": "Recipe with macros, substitutions, and a variation for morning training."
+        },
+        "case": {
+          "source": "Adherence",
+          "title": "Progress case with photos and consistent check-ins",
+          "description": "Turn an engaged patient into social proof with consent.",
+          "angle": "Before/after, context, allowed actions, and next steps without exaggerated promises."
+        },
+        "video": {
+          "source": "Apex Vision",
+          "title": "How to build a lunch plate that hits macros",
+          "description": "Short script based on meal photos received in the platform.",
+          "angle": "Visual hook, plate example, macro estimate, and assessment call-to-action."
+        }
+      },
+      "signals": {
+        "published_profile": {
+          "label": "Published profile",
+          "detail_done": "Public link active",
+          "detail_missing": "Enable public listing"
+        },
+        "positioning": {
+          "label": "Strong bio",
+          "detail": "{count}/200 characters"
+        },
+        "content_engine": {
+          "label": "Active content",
+          "detail": "{count, plural, one {# publication} other {# publications}}"
+        },
+        "social_proof": {
+          "label": "Social proof",
+          "detail": "{count, plural, one {# review} other {# reviews}}"
+        },
+        "checkout_ready": {
+          "label": "Checkout and payout",
+          "detail_done": "Price + PIX ready",
+          "detail_missing": "Finish price and PIX"
+        },
+        "lead_magnet": {
+          "label": "Macro widget",
+          "detail_done": "Captures leads on the public page",
+          "detail_missing": "Available after publishing"
+        }
+      },
+      "presence": {
+        "eyebrow": "Öffentliche Präsenz",
+        "title": "Ihr Schaufenster ist zu {percent}% bereit, Kunden zu gewinnen.",
+        "start": "Starten Sie mit einer von Apex KI geführten Veröffentlichung.",
+        "last_post": "Letzte Veröffentlichung vor {days} Tagen.",
+        "view_profile": "Profil ansehen",
+        "adjust": "Schaufenster anpassen",
+        "next_action": "Nächste beste Aktion:"
+      },
+      "content_counts": {
+        "articles": "Artikel",
+        "cases": "Cases",
+        "recipes": "Rezepte",
+        "workouts": "Trainings",
+        "videos": "Videos"
+      },
+      "snapshot": {
+        "eyebrow": "Mein Schaufenster",
+        "listed_title": "Öffentliches Profil ist live",
+        "ready_title": "Profil bereit zur Veröffentlichung",
+        "content_label": "Inhalte",
+        "reviews_label": "Bewertungen",
+        "open_public": "Öffentliche Seite öffnen",
+        "reviews": "Bewertungen"
+      },
+      "funnel": {
+        "eyebrow": "Kunden & Leistung",
+        "title": "Conversion-Funnel",
+        "views": "Views",
+        "conversion": "Conversion",
+        "bookings": "Buchungen",
+        "paid": "Bezahlt",
+        "open_analysis": "Vollständige Analyse öffnen"
+      },
+      "empty_leads": {
+        "eyebrow": "Leads",
+        "title": "Keine neuen Leads",
+        "body": "Das Makro-Widget und der Try-before-you-buy-Flow füllen diesen Bereich, sobald Besucher interagieren.",
+        "cta": "Lead-Zentrale öffnen"
+      },
+      "growth": {
+        "eyebrow": "Vertriebsmotor",
+        "title": "Roadmap in der richtigen Reihenfolge",
+        "rows": {
+          "checkout": "Öffentliche Terminbuchung mit PIX- und Kartenzahlung im Terminfluss.",
+          "club": "Wiederkehrender Begleitclub verbunden mit Einnahmen.",
+          "content": "Inhalte aus Rezepten, Fällen und Mahlzeitenfotos mit Einwilligung."
+        }
+      }
+    },
+    "publication_assistant": {
+      "create": "Veröffentlichung erstellen",
+      "helper": "Apex KI bereitet den Entwurf vor und öffnet den passenden Editor.",
+      "create_in_2min": "In 2 Min. erstellen",
+      "badge": "Apex AI",
+      "title": "Veröffentlichungsassistent",
+      "close": "Assistent schließen",
+      "steps": {
+        "format": "Format",
+        "draft": "Entwurf",
+        "editor": "Editor"
+      },
+      "topic": "Thema",
+      "angle": "Ansatz",
+      "switch_format": "Format wechseln",
+      "generate_draft": "Entwurf generieren",
+      "draft_ready": "Entwurf bereit für den {format}-Editor.",
+      "draft_ready_body": "Der Editor öffnet mit Thema, Quelle und Ansatz für den nächsten Inhaltsschritt.",
+      "open_editor": "Editor öffnen",
+      "formats": {
+        "article": {
+          "label": "Article",
+          "description": "Search and authority text"
+        },
+        "recipe": {
+          "label": "Recipe",
+          "description": "Macros and preparation published in the catalog"
+        },
+        "video": {
+          "label": "Video",
+          "description": "Short, lesson, or script for a vertical feed"
+        },
+        "case": {
+          "label": "Case",
+          "description": "Progress story with patient consent"
+        },
+        "workout": {
+          "label": "Workout",
+          "description": "Shareable professional session"
+        }
+      },
+      "drafts": {
+        "article": {
+          "title": "How to adjust your eating routine without losing performance",
+          "angle": "Open with a common pain point, explain 3 practical adjustments, and close with an assessment invite."
+        },
+        "case": {
+          "title": "Progress case with gradual adherence",
+          "angle": "Highlight context, behavior change, permitted evidence, and consent before/after."
+        },
+        "recipe": {
+          "title": "High-protein egg-free breakfast",
+          "angle": "Use macros, simple substitutions, and a callout for people who train early."
+        },
+        "workout": {
+          "title": "Base workout to regain consistency",
+          "angle": "Organize warm-up, main block, effort scale, and weekly progression."
+        },
+        "video": {
+          "title": "3 signs your plan needs an adjustment",
+          "angle": "Short script: hook, clinical proof, patient example, and booking CTA."
+        }
+      }
+    },
+    "macro_widget": {
+      "eyebrow": "Öffentliches Widget",
+      "title": "Makros mit {name} berechnen",
+      "badge": "Lead magnet",
+      "fields": {
+        "goal": "Ziel",
+        "activity": "Aktivität",
+        "sex": "Geschlecht",
+        "age": "Alter",
+        "weight": "Gewicht (kg)",
+        "height": "Größe (cm)",
+        "name": "Name",
+        "city": "Stadt",
+        "email": "Email",
+        "whatsapp": "WhatsApp"
+      },
+      "goals": {
+        "fat_loss": "Fettverlust",
+        "hypertrophy": "Hypertrophie",
+        "performance": "Performance",
+        "health": "Allgemeine Gesundheit"
+      },
+      "activities": {
+        "sedentary": "Wenig aktiv",
+        "light": "Leicht",
+        "moderate": "Moderat",
+        "high": "Hoch"
+      },
+      "sex": {
+        "female": "Weiblich",
+        "male": "Männlich"
+      },
+      "placeholders": {
+        "name": "Your name",
+        "city": "New York",
+        "email": "you@email.com",
+        "whatsapp": "+1 555 000 0000"
+      },
+      "estimate": {
+        "kcal": "Kcal",
+        "protein": "Protein",
+        "carbs": "Carbs",
+        "fat": "Fat"
+      },
+      "errors": {
+        "contact": "Name und einen Kontaktkanal eingeben, um die Rückmeldung zu erhalten.",
+        "send": "Senden fehlgeschlagen"
+      },
+      "success": {
+        "preview": "Vorschau bestätigt. Der echte Lead entsteht auf der öffentlichen Seite.",
+        "capture": "Interesse an den Spezialisten gesendet."
+      },
+      "buttons": {
+        "preview": "Widget testen",
+        "capture": "Vollständige Analyse erhalten"
+      },
+      "summary": "Ziel: {goal} | Schätzung: {calories} kcal | Makros: {protein}g Protein, {carbs}g Kohlenhydrate, {fat}g Fett | Basis: {weight} kg, {height} cm, {age} Jahre"
+    },
+    "reviews_shortcuts": {
+      "eyebrow": "Bewertungen",
+      "title": "Schnellantworten",
+      "view_all": "Alle anzeigen",
+      "empty": "Ihre nächsten verifizierten Bewertungen erscheinen hier mit Antwortvorlagen.",
+      "templates": {
+        "thank": {
+          "label": "Danken",
+          "body": "Danke für die Bewertung, {name}. Ich freue mich, Ihre Entwicklung eng zu begleiten."
+        },
+        "next_step": {
+          "label": "Nächsten Schritt stärken",
+          "body": "{name}, wir halten den vereinbarten nächsten Schritt und passen anhand Ihrer Rückmeldungen an."
+        },
+        "celebrate": {
+          "label": "Fortschritt feiern",
+          "body": "Glückwunsch zur Konstanz, {name}. Dieser Fortschritt entsteht durch Ihre tägliche Umsetzung."
+        }
+      }
+    },
+    "recent_leads": {
+      "title": "Neue Leads via Apex KI",
+      "last_30d": "{count} in den letzten 30 T.",
+      "anonymous_named": "{name} (anonym)",
+      "anonymous": "Anonymer Lead",
+      "today": "heute",
+      "yesterday": "gestern",
+      "days_ago": "vor {count} T.",
+      "weeks_ago": "vor {count} Wo."
+    },
+    "leads_page": {
+      "missing_doctor": "Richten Sie Ihr Berufsprofil ein.",
+      "title": "Leads und öffentliche Diagnosen",
+      "subtitle": "Makro-Widget, Matchmaking und Apex-KI-Gespräche kommen hier mit einer Zusammenfassung für schnelle Aktionen an.",
+      "view_conversion": "Conversion ansehen",
+      "review_title": "Gespräche prüfen",
+      "review_subtitle": "Patienten, die vor der Buchung mit Apex KI gesprochen haben. Sie prüfen die Zusammenfassung und entscheiden über Zustimmung oder Ablehnung.",
+      "empty": "Aktuell keine Leads zur Prüfung. Das öffentliche Widget erstellt eine Prüfung, sobald jemand eine vollständige Analyse anfordert.",
+      "anonymous": "Anonymer Lead",
+      "messages_count": "{count, plural, one {# Nachricht} other {# Nachrichten}}",
+      "today": "heute",
+      "yesterday": "gestern",
+      "days_ago": "vor {count} T.",
+      "weeks_ago": "vor {count} Wo."
+    },
+    "reviews_page": {
+      "missing_doctor": "Richten Sie Ihr Berufsprofil ein.",
+      "title": "Bewertungen",
+      "subtitle": "Alle verifizierten Bewertungen von Patienten mit bestätigten Terminen."
+    },
+    "trust_summary": {
+      "reviews_count": "{count, plural, one {# Bewertung} other {# Bewertungen}}",
+      "verified_all": "100% verifiziert"
+    },
+    "report_review": {
+      "title": "Bewertung melden",
+      "close": "Schließen",
+      "description": "Melden Sie Bewertungen, die gegen unsere Richtlinien verstoßen, z. B. Spam, missbräuchliche Inhalte oder Inhalte außerhalb des beruflichen Kontexts. Unser Team prüft und entscheidet innerhalb von 48h.",
+      "placeholder": "Meldegrund (mind. 10 Zeichen)",
+      "cancel": "Abbrechen",
+      "sending": "Wird gesendet...",
+      "submit": "Meldung senden",
+      "errors": {
+        "min_reason": "Der Grund muss mindestens 10 Zeichen haben",
+        "send": "Meldung konnte nicht gesendet werden."
+      }
+    },
+    "public_review_report": {
+      "title": "Bewertung melden",
+      "success": "Meldung gesendet. Wir pr?fen sie.",
+      "description": "W?hlen Sie einen Grund und beschreiben Sie ihn kurz.",
+      "placeholder": "Details (mindestens 10 Zeichen insgesamt)",
+      "cancel": "Abbrechen",
+      "sending": "Wird gesendet...",
+      "submit": "Meldung senden",
+      "errors": {
+        "send": "Melden fehlgeschlagen"
+      },
+      "reasons": {
+        "spam": "Spam oder Werbung",
+        "offensive": "Beleidigende Sprache",
+        "personal_info": "Pers?nliche Informationen (ID/E-Mail/Telefon)",
+        "fake": "Falsch oder betr?gerisch",
+        "other": "Sonstiges"
+      }
+    },
+    "review_card": {
+      "report": "Bewertung melden",
+      "photo_alt": "Bewertungsfoto",
+      "reply_from": "Antwort von {name}"
+    },
+    "session_status": {
+      "active": "Unterhaltung läuft",
+      "review": "In Prüfung durch Fachperson",
+      "approved": "Genehmigt — bereit zur Buchung",
+      "rejected": "Diesmal nicht",
+      "expired": "Sitzung abgelaufen"
+    },
+    "trust_badge": {
+      "label": "Verifiziert",
+      "title": "Bewertung eines Patienten mit bestätigtem Termin"
+    },
+    "reviews_list": {
+      "empty": "Noch keine Bewertungen. Sobald Ihre Patienten bewerten, erscheinen sie hier.",
+      "reported": "Gemeldet",
+      "hidden": "Ausgeblendet",
+      "your_reply": "Ihre Antwort",
+      "placeholder": "Antwort schreiben...",
+      "cancel": "Abbrechen",
+      "sending": "Senden...",
+      "reply": "Antworten",
+      "report": "Melden",
+      "errors": {
+        "empty": "Antwort darf nicht leer sein.",
+        "max": "Antwort überschreitet 1000 Zeichen.",
+        "send": "Senden fehlgeschlagen"
+      }
+    },
+    "lead_review_form": {
+      "title": "Ihre Entscheidung",
+      "approve": "Genehmigen",
+      "reject": "Ablehnen",
+      "approve_placeholder": "Optionale Nachricht an den Patienten (z. B. \"Ich würde Sie gern aufnehmen, welche Zeit passt am besten?\")",
+      "reject_placeholder": "Optionaler Grund (z. B. \"Ich nehme derzeit keine pädiatrischen Fälle an\")",
+      "sending": "Senden...",
+      "submit": "Entscheidung bestätigen",
+      "errors": {
+        "send": "Entscheidung konnte nicht gesendet werden."
+      }
+    },
+    "lead_detail": {
+      "back": "← Zurück zu Leads",
+      "summary": "Apex-KI-Zusammenfassung",
+      "transcript": "{count, plural, one {Transkript (# Nachricht)} other {Transkript (# Nachrichten)}}",
+      "roles": {
+        "patient": "Patient",
+        "apex": "Apex",
+        "system": "System"
+      }
+    },
+    "post_row": {
+      "views_30d": "Einmalige Aufrufe 30T",
+      "saves": "Saves",
+      "conversion": "Zugeordnete Conversion",
+      "status": {
+        "draft": "Entwurf",
+        "published": "Veröffentlicht",
+        "archived": "Archiviert"
+      }
+    },
+    "publish_shortcut": {
+      "new": "Neu",
+      "apex_title": "Apex KI öffnet diesen Editor, sobald der Prüfablauf aktiv ist"
+    },
+    "vitrine_chip": {
+      "define_link": "Öffentlichen Link unter /preferences festlegen",
+      "copy": "Link kopieren",
+      "copy_aria": "Storefront-Link kopieren",
+      "open_new_tab": "In neuem Tab öffnen",
+      "public_title": "Öffentliche Storefront (zum Ausblenden klicken)",
+      "hidden_title": "Ausgeblendete Storefront (zum Veröffentlichen klicken)",
+      "public_aria": "Öffentliche Storefront",
+      "hidden_aria": "Ausgeblendete Storefront"
+    },
+    "content_page": {
+      "tabs_aria": "Inhaltstyp",
+      "tabs": {
+        "portfolio": "Portfolio",
+        "recipes": "Rezepte",
+        "workouts": "Trainings",
+        "videos": "Videos"
+      },
+      "sections": {
+        "portfolio": "Portfolio",
+        "recipes": "Professionelle Rezepte",
+        "workouts": "Professionelle Trainings",
+        "videos": "Professionelle Videos"
+      },
+      "actions": {
+        "new_post": "Neuer Post",
+        "new_case": "Neuer Case",
+        "new_recipe": "Neues Rezept",
+        "new_workout": "Neues Training",
+        "new_video": "Neues Video"
+      },
+      "empty": {
+        "blog": "Noch keine Posts. Erstellen Sie den ersten.",
+        "portfolio": "Fügen Sie echte Cases oder Patiententransformationen mit Einwilligung hinzu.",
+        "recipes": "Noch keine Rezepte veröffentlicht.",
+        "workouts": "Noch keine Trainings veröffentlicht.",
+        "videos": "Noch keine Videos veröffentlicht. Lektionen, Demos oder Tutorials erscheinen hier."
+      },
+      "meta": {
+        "published_views": "Veröffentlicht · {count} Aufrufe"
+      },
+      "status": {
+        "draft": "Entwurf",
+        "archived": "Archiviert"
+      }
+    },
+    "public_page": {
+      "missing_doctor": "Richten Sie zuerst Ihr Profil ein.",
+      "approach": {
+        "title": "Ansatz",
+        "description": "Beschreiben Sie Methodik, Philosophie oder Differenzierung. Dies erscheint auf Ihrer öffentlichen Seite.",
+        "placeholder": "Beispiel: Ich arbeite mit verhaltensorientierter Ernährung und nachhaltigen Gewohnheiten...",
+        "save": "Speichern",
+        "saving": "Speichern...",
+        "saved": "✓ Gespeichert"
+      },
+      "plans": {
+        "title": "Pläne und Pakete",
+        "description": "Gestaffelte Preise werden als Karten auf Ihrer öffentlichen Seite angezeigt.",
+        "new_plan": "Neuer Plan",
+        "featured": "Als „Am häufigsten gewählt“ markieren",
+        "saving": "Speichern...",
+        "save_changes": "Änderungen speichern",
+        "create_plan": "Plan erstellen",
+        "cancel": "Abbrechen",
+        "empty": "Keine Pläne registriert.",
+        "edit": "Bearbeiten",
+        "deactivate": "Deaktivieren",
+        "confirm_deactivate": "Diesen Plan deaktivieren? Patienten sehen ihn dann nicht mehr.",
+        "placeholders": {
+          "title": "Titel (z. B. Ersttermin)",
+          "description": "Beschreibung (optional)",
+          "price": "Preis",
+          "duration": "Dauer (Min.)"
+        },
+        "errors": {
+          "invalid_price": "Ungültiger Preis",
+          "generic": "Fehler",
+          "failure": "Fehler"
+        }
+      },
+      "faqs": {
+        "title": "Häufige Fragen",
+        "description": "Sie erscheinen als Akkordeon auf Ihrer öffentlichen Seite.",
+        "new_question": "Neue Frage",
+        "saving": "Speichern...",
+        "save": "Speichern",
+        "create": "Erstellen",
+        "cancel": "Abbrechen",
+        "edit": "Bearbeiten",
+        "remove": "Entfernen",
+        "confirm_remove": "Diese Frage entfernen?",
+        "placeholders": {
+          "question": "Frage",
+          "answer": "Antwort"
+        },
+        "errors": {
+          "generic": "Fehler"
+        }
+      }
+    },
+    "insights_page": {
+      "missing_doctor": "Richten Sie zuerst Ihr Profil ein, um Insights zu sehen.",
+      "range_aria": "Zeitraum",
+      "all": "Alle",
+      "empty": "In diesem Zeitraum wurden keine Aufrufe registriert. Aufrufe erscheinen, wenn Patienten Ihre Storefront oder Inhalte öffnen.",
+      "funnel": {
+        "title": "Funnel",
+        "storefront": "Storefront",
+        "content": "Inhalte",
+        "bookings": "Buchungen",
+        "confirmed": "Bestätigt"
+      },
+      "heatmap": {
+        "title": "Beste Veröffentlichungszeit (durchschn. Aufrufe)",
+        "days": {
+          "sun": "So",
+          "mon": "Mo",
+          "tue": "Di",
+          "wed": "Mi",
+          "thu": "Do",
+          "fri": "Fr",
+          "sat": "Sa"
+        },
+        "cell_title": "{day} {hour} Uhr: {count} Aufrufe/Tag"
+      },
+      "share_distribution": {
+        "title": "Verteilung (30T)",
+        "empty": "Noch keine Shares. Nutzen Sie den Teilen-Button in Ihren Posts.",
+        "channels": {
+          "instagram": "Instagram",
+          "whatsapp": "WhatsApp",
+          "linkedin": "LinkedIn",
+          "x": "X",
+          "copy_link": "Link",
+          "native": "System",
+          "download_image": "Bild"
+        }
+      }
+    },
+    "share": {
+      "title": "Teilen",
+      "close": "Schließen",
+      "generating": "Link wird erstellt...",
+      "copy": "Kopieren",
+      "copied": "Kopiert",
+      "instagram_copied": "Caption kopiert — auf Instagram einfügen",
+      "download_story": "Bild herunterladen (Story)",
+      "native_share": "Über Gerät teilen"
+    },
+    "og_preview": {
+      "feed": "Feed (1200×630)",
+      "story": "Story (1080×1920)",
+      "alt": "Vorschau des geteilten Bildes"
+    },
+    "ai_draft": {
+      "trigger": "Mit Apex schreiben",
+      "close": "Schließen",
+      "briefing_label": "Sagen Sie Apex, was Sie möchten ({kind}):",
+      "generate": "Entwurf generieren",
+      "writing": "Apex schreibt...",
+      "draft_ready": "Entwurf erstellt",
+      "apply": "Anwenden",
+      "try_again": "Erneut versuchen",
+      "error_title": "Apex hatte ein Problem:",
+      "kinds": {
+        "blog": "Artikel",
+        "recipe": "Rezept",
+        "workout": "Training"
+      },
+      "placeholders": {
+        "recipe": "z. B. Pre-Workout-Rezept mit 30g Protein, einfach, für Cutting",
+        "workout": "z. B. Unterkörper-Hypertrophie 45min, mittel, mit Gewichten",
+        "blog": "z. B. Artikel über nachhaltiges Cutting für ängstliche Patienten"
+      }
+    },
+    "new_content": {
+      "source_line": "Quelle: {source}",
+      "blog": {
+        "default_title": "Marketplace-Entwurf"
+      },
+      "case": {
+        "default_title": "Case mit Einwilligung"
+      },
+      "video": {
+        "title": "Neues professionelles Video",
+        "description": "Kurze Lektionen, Übungsdemos oder Tutorials. Sie erscheinen im öffentlichen Profil und Patientenkatalog.",
+        "studio_package_title": "Paket aus Apex Studio",
+        "studio_package_body": "Skript, Caption, Hashtags und vorgeschlagene Kanäle sind vorbereitet. Laden Sie das finale Video hoch, um es im Marketplace zu veröffentlichen.",
+        "export_ready": "Export vorbereitet: {platforms}"
+      },
+      "recipe": {
+        "title": "Neues professionelles Rezept",
+        "publish_error": "Fehler beim Veröffentlichen"
+      },
+      "workout": {
+        "title": "Neues professionelles Training",
+        "publish_error": "Fehler beim Veröffentlichen"
+      }
+    },
+    "edit_video": {
+      "title": "Videoveröffentlichung bearbeiten",
+      "description": "Um Verlauf, Metriken und Audit zu erhalten, erstellen Sie eine neue Videoversion und archivieren die alte bei Bedarf.",
+      "back": "Zurück zu Videos"
+    },
+    "edit_content": {
+      "description": "Aktualisieren Sie Titel, Beschreibung, Cover oder Status. Original-Slug und Interaktionshistorie bleiben erhalten.",
+      "recipe": {
+        "title": "Rezept bearbeiten"
+      },
+      "workout": {
+        "title": "Training bearbeiten"
+      },
+      "form": {
+        "back": "Zurück",
+        "cancel": "Abbrechen",
+        "saving": "Speichern...",
+        "save_changes": "Änderungen speichern",
+        "updated": "Aktualisiert!",
+        "labels": {
+          "title": "Titel",
+          "description": "Beschreibung",
+          "cover_url": "Cover-URL",
+          "tags": "Tags (kommagetrennt, max. 20)",
+          "status": "Status"
+        },
+        "placeholders": {
+          "title": "Mindestens 3 Zeichen",
+          "description": "Mind. 50 Zeichen für eine professionelle Veröffentlichung"
+        },
+        "status": {
+          "draft": "Entwurf",
+          "published": "Veröffentlicht",
+          "archived": "Archiviert"
+        },
+        "errors": {
+          "generic": "Fehler",
+          "network": "Netzwerkfehler"
+        }
+      }
+    },
+    "catalog_recipe_editor": {
+      "placeholders": {
+        "title": "Titel (z. B. 3-Eier-Fitness-Omelett)",
+        "description": "Kurze Beschreibung (optional)",
+        "steps": "1. Eier verquirlen...\n2. In die Pfanne geben..."
+      },
+      "meal_type": "Mahlzeitentyp",
+      "at_least_one": "(mindestens 1)",
+      "macros": "Makros (pro Portion)",
+      "labels": {
+        "protein": "Protein (g)",
+        "carbs": "Kohlenhydrate (g)",
+        "fat": "Fett (g)"
+      },
+      "ingredients": "Zutaten",
+      "steps": "Zubereitung",
+      "audience_label": "Empfohlen für",
+      "warnings": {
+        "description": "Die Beschreibung muss mindestens 50 Zeichen haben, um professionell veröffentlicht zu werden.",
+        "cover": "Cover ist für eine professionelle Veröffentlichung erforderlich."
+      },
+      "publishing": "Veröffentlichen...",
+      "publish": "Veröffentlichen",
+      "meals": {
+        "cafe": "Frühstück",
+        "almoco": "Mittagessen",
+        "jantar": "Abendessen",
+        "lanche": "Snack",
+        "pre_treino": "Pre-Workout",
+        "pos_treino": "Post-Workout",
+        "sobremesa": "Dessert",
+        "shake": "Shake"
+      },
+      "audience": {
+        "hipertrofia": "Hypertrophie",
+        "cutting": "Cutting",
+        "gestantes": "Schwangerschaft",
+        "diabetes": "Diabetes",
+        "idosos": "Ältere Erwachsene",
+        "post_cirurgico": "Postoperativ"
+      },
+      "ingredient": {
+        "placeholder": "Eier, 2 Stück",
+        "remove": "Zutat entfernen",
+        "add": "Zutat hinzufügen"
+      }
+    },
+    "catalog_workout_editor": {
+      "placeholders": {
+        "title": "Titel (z. B. explosive Brust und Trizeps)",
+        "description": "Kurze Beschreibung (optional)"
+      },
+      "duration": "Dauer (Min.)",
+      "difficulty": "Schwierigkeit",
+      "difficulty_options": {
+        "iniciante": "Anfänger",
+        "intermediario": "Mittel",
+        "avancado": "Fortgeschritten"
+      },
+      "muscle_groups": "Muskelgruppen",
+      "at_least_one": "(mindestens 1)",
+      "exercises": "Übungen",
+      "audience_label": "Empfohlen für",
+      "warnings": {
+        "description": "Die Beschreibung muss mindestens 50 Zeichen haben, um professionell veröffentlicht zu werden.",
+        "cover": "Cover ist für eine professionelle Veröffentlichung erforderlich."
+      },
+      "publishing": "Veröffentlichen...",
+      "publish": "Veröffentlichen",
+      "muscles": {
+        "peito": "Brust",
+        "costas": "Rücken",
+        "ombro": "Schulter",
+        "perna": "Beine",
+        "core": "Core",
+        "braco": "Arme",
+        "triceps": "Trizeps",
+        "biceps": "Bizeps",
+        "gluteos": "Gesäß",
+        "cardio": "Cardio"
+      },
+      "audience": {
+        "hipertrofia": "Hypertrophie",
+        "cutting": "Cutting",
+        "gestantes": "Schwangerschaft",
+        "diabetes": "Diabetes",
+        "idosos": "Ältere Erwachsene",
+        "post_cirurgico": "Postoperativ"
+      },
+      "exercise": {
+        "name_placeholder": "Bankdrücken",
+        "remove": "Übung entfernen",
+        "add": "Übung hinzufügen",
+        "labels": {
+          "sets": "Sätze",
+          "reps": "Wdh.",
+          "rest": "Pause (s)"
+        }
+      }
+    },
+    "video_uploader": {
+      "select_title": "Video auswählen oder hierher ziehen",
+      "select_hint": "MP4, WebM oder MOV bis 500MB",
+      "preparing": "Video wird vorbereitet...",
+      "uploading": "Upload... {progress}%",
+      "thumbnail": "Thumbnail extrahiert",
+      "use_studio_recording": "Apex-Studio-Aufnahme verwenden",
+      "publishing": "Veröffentlichen...",
+      "publish": "Video veröffentlichen",
+      "restart": "Neu starten",
+      "try_again": "Erneut versuchen",
+      "error_label": "Fehler: {error}",
+      "placeholders": {
+        "title": "Videotitel",
+        "description": "Beschreibung (optional)"
+      },
+      "errors": {
+        "invalid_type": "Datei muss ein Video sein (mp4/webm/mov)",
+        "too_large": "Datei größer als 500MB"
+      }
+    }
+  },
+  "apex_os": {
+    "readiness": {
+      "eyebrow": "Finales Spezialisten-Audit",
+      "title": "Bereitschaft der Ernährungsoperation",
+      "subtitle": "Die Checkliste wurde zu einer operativen Karte: was bereits funktioniert, was in Apexy bereit zur Weiterentwicklung ist und was vor Freigabe einen echten externen Anbieter braucht.",
+      "open_module": "{module} öffnen",
+      "dependency_prefix": "Abhängigkeit",
+      "stats": {
+        "maturity": "Reifegrad",
+        "live": "Aktiv",
+        "ready": "Bereit",
+        "external": "Integration"
+      },
+      "statuses": {
+        "live": "Jetzt aktiv",
+        "ready": "Bereit",
+        "external": "Benötigt Integration"
+      },
+      "modules": {
+        "dashboard": {
+          "title": "Dashboard",
+          "summary": "Die Kommandozentrale muss schnell, handlungsorientiert und filterbar bleiben."
+        },
+        "patients": {
+          "title": "Patienten und Akten",
+          "summary": "Segmentierung und Massendaten sind nützlich, müssen aber Datenschutz und Auditierbarkeit wahren."
+        },
+        "agenda": {
+          "title": "Terminplan",
+          "summary": "Der Terminplan ist stabil; der nächste Wert liegt in Konfliktvermeidung und automatisierten Geschäftsregeln."
+        },
+        "clinical": {
+          "title": "Verordnungen, Lebensmittel und Laborwerte",
+          "summary": "Der klinische Kern wird stärker, wenn er Tipparbeit reduziert und menschliche Prüfung beibehält."
+        },
+        "growth": {
+          "title": "Einnahmen, Marketplace und Rewards",
+          "summary": "Diese Säule macht den Spezialisten zu einem wiederkehrenden Geschäft, nicht nur zu einer Patientenakte."
+        },
+        "automation": {
+          "title": "Apex KI, Agenten-Store und Studio",
+          "summary": "Der Wettbewerbsvorteil liegt in nützlicher, prüfbarer Automatisierung, die leicht auszulösen ist."
+        }
+      },
+      "capabilities": {
+        "dashboard": {
+          "quick-actions": {
+            "title": "Schnellaktionen und handlungsfähige Karten",
+            "description": "Karten und Ziele funktionieren bereits. Der nächste Zyklus kann persönliches Anheften ergänzen, ohne Routen zu ändern."
+          },
+          "filters": {
+            "title": "Globale Zeitraum- und Leistungsfilter",
+            "description": "Sinnvoll für Wochen-/Monatsansichten, muss aber mit echten Termin-, Einnahmen- und Patientendaten verbunden sein."
+          }
+        },
+        "patients": {
+          "segments": {
+            "title": "Klinische Tags und erweiterte Filter",
+            "description": "Hohe Priorität: Hypertrophie, Athlet, Gewichtsverlust, Risiko und Adhärenz sollten persistente Filter werden."
+          },
+          "csv": {
+            "title": "CSV-Import/-Export",
+            "description": "Sinnvoll mit Validierung, Importvorschau und Auditprotokoll.",
+            "dependency": "Dateivorlage, Datenschutzkontrollen und Exportfreigabe."
+          }
+        },
+        "agenda": {
+          "calendar-sync": {
+            "title": "Bidirektionale Google-/Outlook-Synchronisierung",
+            "description": "Wichtig für Skalierung, hängt aber von OAuth und echten Kalender-Webhooks ab.",
+            "dependency": "Google Calendar, Outlook Calendar und OAuth-Zustimmung."
+          },
+          "no-show": {
+            "title": "Automatische Storno- und No-show-Regeln",
+            "description": "Sollte als konfigurierbare Regel mit Checkout und Rückerstattungspolitik verbunden sein."
+          }
+        },
+        "clinical": {
+          "supplements": {
+            "title": "Rechner für Rezepturen und Supplemente",
+            "description": "Nützlich für Ernährungsfachkräfte, mit Tagesgrenzen, Dosierung und Hinweisen zur beruflichen Verantwortung."
+          },
+          "lab-ocr": {
+            "title": "Automatische Laborwert-Erfassung",
+            "description": "Der KI-Analysepfad existiert bereits; die Ansicht sollte zu Upload, Extraktion und Biomarkern ausgebaut werden."
+          },
+          "icp": {
+            "title": "ICP-Brasil-Digitalsignatur",
+            "description": "Nur mit zertifiziertem Signaturanbieter, Audit-Trail und unveränderlichem PDF freigeben.",
+            "dependency": "Zertifizierter ICP-Brasil-Anbieter."
+          }
+        },
+        "growth": {
+          "wallet": {
+            "title": "Apexy Wallet und automatische Auszahlung",
+            "description": "Das Hybridmodell ist strukturiert: sichtbarer Saldo, konfiguriertes Minimum und Auszahlungszyklus."
+          },
+          "coupons": {
+            "title": "Marketplace-Coupons und Aktionen",
+            "description": "Starker Kampagnenhebel, solange er mit Checkout und Conversion-Metriken verbunden ist."
+          },
+          "invoices": {
+            "title": "Automatische Rechnungen und Belege",
+            "description": "Hoher Wert, hängt aber von Steuer-/Kommunalanbietern ab. Darf keine visuelle Simulation werden.",
+            "dependency": "Steueranbieter je Kommune oder Rechnungs-Gateway."
+          }
+        },
+        "automation": {
+          "agent-store": {
+            "title": "Operative Agenten mit Prüfung",
+            "description": "Rückkehr-Erinnerung, Morgenbriefing, Adhärenz, höfliche Zahlungserinnerung und Planentwurf folgen bereits einem operativen Muster."
+          },
+          "whatsapp-agent": {
+            "title": "WhatsApp-Zahlungserinnerung und Support",
+            "description": "Sehr gut für Retention, benötigt aber Opt-in, genehmigte Templates und Einwilligungslogs.",
+            "dependency": "WhatsApp Business API oder konfigurierte Evolution-Instanz."
+          },
+          "studio-ai": {
+            "title": "Studio mit Teleprompter und KI-Schnitt",
+            "description": "Der Beta-Flow existiert; Sprach-Teleprompter, Overlays und Pausenschnitt sollten als assistierte Bearbeitung folgen."
+          }
+        }
+      }
+    }
+  }
+}

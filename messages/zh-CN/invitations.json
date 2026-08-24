@@ -1,0 +1,42 @@
+{
+  "landing": {
+    "ready_title": "{name}，你的计划准备好了。",
+    "empty_title": "{name}，你的旅程从这里开始。",
+    "feature_nutrition": "营养计划 · {days} 天",
+    "feature_workout": "训练计划 · 每周 {freq} 次",
+    "feature_anamnese": "问诊记录已登记",
+    "primary_cta": "30 秒创建我的密码",
+    "google_cta": "使用 Google 继续",
+    "terms_notice": "继续即表示你同意条款和隐私政策。",
+    "form_email": "邮箱",
+    "form_password": "密码",
+    "form_submit": "激活账户",
+    "form_password_short": "密码至少需要 12 个字符"
+  },
+  "invalid": {
+    "title": "邀请已过期",
+    "subtitle": "此邀请已过期或已被使用。请向你的专业人士索取新链接。",
+    "login_link": "我已有账户 — 登录"
+  },
+  "claim": {
+    "email_exists_title": "邮箱已注册",
+    "email_exists_body": "此邮箱已有 Apexy 账户。请登录以关联到此邀请。",
+    "email_exists_btn": "登录",
+    "user_already_linked": "你的账户已关联到另一个资料。"
+  },
+  "whatsapp_template": "你好 {patient_name}！我是 {doctor_name}（{specialty}）。我已在 Apexy 上为你准备好计划 🎯 用这个链接 30 秒创建你的账户：{url}",
+  "email_template": {
+    "subject": "{doctor_name} 已在 Apexy 上为你准备好计划",
+    "preheader": "30 秒创建你的账户，查看你的个性化计划",
+    "heading": "你好 {patient_name}，",
+    "body": "{doctor_name}（{specialty}）已在 Apexy 上为你准备好营养和训练计划。只需创建你的账户即可查看：",
+    "cta": "激活我的账户",
+    "footer": "如果你并未预期收到此邮件，请忽略。"
+  },
+  "post_claim": {
+    "welcome_title": "你的计划准备好了",
+    "welcome_body": "{doctor_name} 为你准备好了营养和训练计划。",
+    "welcome_cta": "查看我的计划",
+    "welcome_dismiss": "关闭"
+  }
+}

@@ -1,0 +1,1396 @@
+{
+  "shell": {
+    "roles": {
+      "general": "Apexy · 专业人士",
+      "nutricionista": "Apexy · 营养师",
+      "personal_trainer": "Apexy · 私教",
+      "medico": "Apexy · 医生",
+      "psicologo": "Apexy · 心理咨询师",
+      "fisioterapeuta": "Apexy · 物理治疗师"
+    },
+    "apps": {
+      "general": "专业人士专区",
+      "nutricionista": "临床营养",
+      "personal_trainer": "训练与表现",
+      "medico": "医疗护理",
+      "psicologo": "心理与行为",
+      "fisioterapeuta": "物理治疗与运动"
+    }
+  },
+  "topbar": {
+    "open_command_palette": "打开命令面板",
+    "search_placeholder": "搜索或执行...",
+    "search": "搜索",
+    "notifications": "通知",
+    "notifications_soon": "通知",
+    "profile_menu": "个人资料菜单"
+  },
+  "profile_menu": {
+    "my_profile": "我的资料",
+    "public_profile": "公开资料",
+    "marketplace_setup": "启用展示页",
+    "settings": "设置",
+    "sign_out": "退出登录"
+  },
+  "mobile": {
+    "nav_aria": "专业人士导航",
+    "quick_aria": "快捷入口"
+  },
+  "command": {
+    "placeholder": "搜索页面和操作...",
+    "empty": "没有找到“{query}”的结果",
+    "sections": {
+      "navigate": "前往",
+      "quick_actions": "快捷操作"
+    },
+    "actions": {
+      "add_slot": "添加时间",
+      "view_patients": "查看患者"
+    },
+    "descriptions": {
+      "add_slot": "日程中新增可用时间",
+      "new_nutrition_plan": "创建营养计划",
+      "new_workout_plan": "创建训练计划",
+      "view_patients": "带筛选和搜索的列表"
+    },
+    "footer": {
+      "navigate": "导航",
+      "select": "选择",
+      "chord": "+ 按键导航"
+    }
+  },
+  "nav": {
+    "groups": {
+      "operacao": "运营",
+      "clinico": "临床",
+      "crescimento": "增长"
+    },
+    "badges": {
+      "ia": "AI",
+      "novo": "新",
+      "live": "直播",
+      "beta": "测试"
+    },
+    "items": {
+      "dashboard": "仪表盘",
+      "patients": "患者",
+      "schedule": "日程",
+      "prescriptions": "处方",
+      "foods": "食物",
+      "exercises": "训练",
+      "medical": "医疗区",
+      "apex": "Apex",
+      "pulse": "Pulse Live",
+      "earnings": "收入",
+      "plan": "套餐",
+      "rewards": "奖励",
+      "marketplace": "市场",
+      "agent_store": "智能体商店",
+      "studio": "Apex Studio"
+    },
+    "descriptions": {
+      "dashboard": "诊所概览和计划器",
+      "patients": "患者库和档案",
+      "schedule": "时间、咨询和屏蔽",
+      "prescriptions": "营养和训练计划",
+      "foods": "食物库",
+      "exercises": "训练库",
+      "medical": "辅助问诊、临床安全与照护计划",
+      "apex": "带人工审核的 AI 助手",
+      "pulse": "患者实时生物指标流",
+      "earnings": "收入、佣金和详细账单",
+      "plan": "你的订阅 — Free、Pro 或 Master",
+      "rewards": "积分、等级和推荐",
+      "marketplace": "你的展示页、内容和数据分析",
+      "agent_store": "处理重复任务的主动智能体",
+      "studio": "录制 30 秒并生成可发布内容"
+    }
+  },
+  "settings": {
+    "sidebar": {
+      "groups": {
+        "profile": "资料",
+        "business": "业务",
+        "platform": "平台",
+        "account": "账号"
+      },
+      "items": {
+        "identity": "身份与公开资料",
+        "marketplace": "市场",
+        "areas": "执业领域",
+        "prices": "价格",
+        "payouts": "收款",
+        "plan": "套餐",
+        "notifications": "通知",
+        "appearance": "外观",
+        "integrations": "集成",
+        "connect": "Apexy Connect",
+        "security": "安全",
+        "privacy": "隐私"
+      },
+      "badges": {
+        "coming_soon": "路线图"
+      },
+      "navigate_section": "导航到分区",
+      "logout": {
+        "title": "退出登录？",
+        "body": "再次访问时需要重新登录。",
+        "confirm": "退出",
+        "cancel": "取消"
+      }
+    },
+    "save": {
+      "saving": "正在保存...",
+      "saved_at": "已在 {time} 保存",
+      "error": "错误",
+      "retry": "重试"
+    },
+    "hero": {
+      "fallback_name": "专业人士",
+      "edit_identity": "编辑身份",
+      "years_experience": "{count} 年",
+      "errors": {
+        "copy_link": "无法复制链接",
+        "upload_failed": "上传失败",
+        "save_position": "无法保存位置"
+      },
+      "cover": {
+        "view_aria": "查看封面（或拖拽图片替换）",
+        "add_aria": "添加封面（点击或拖拽图片）",
+        "expand": "展开",
+        "drop_to_replace": "松开以替换封面",
+        "change": "更换封面",
+        "add": "添加封面",
+        "alt": "{name} 的封面"
+      },
+      "photo": {
+        "view_aria": "查看头像（或拖拽图片替换）",
+        "add_aria": "添加头像（点击或拖拽图片）"
+      },
+      "copy": {
+        "title": "复制公开链接",
+        "aria": "复制公开链接",
+        "label": "复制链接",
+        "copied": "已复制",
+        "copied_title": "链接已复制！",
+        "copied_aria": "链接已复制"
+      },
+      "public_profile": {
+        "view": "查看公开资料",
+        "disabled_title": "在 Marketplace 启用你的公开资料"
+      }
+    },
+    "integrations": {
+      "page": {
+        "title": "集成",
+        "subtitle_short": "将 Apexy 连接到你的生态系统",
+        "subtitle": "将 Apexy 连接到你的生态系统 — 日历、自动化、营销、开发"
+      },
+      "admin": {
+        "title": "管理员访问",
+        "body": "集成是针对每位专业人士的。你的管理员账号没有关联的专业人士资料 — 请以 doctor 身份登录来管理 tokens、webhooks、pixels 和 iCal feed。"
+      },
+      "hero": {
+        "title": "连接一切",
+        "badge": "Hub",
+        "body": "五个原生集成 + 持续增长的目录。连接越多，手动任务越少。"
+      },
+      "stats": {
+        "connected": "已连接",
+        "available": "可用",
+        "catalog": "目录中"
+      },
+      "search_placeholder": "搜索集成...",
+      "empty": "没有符合筛选条件的集成。",
+      "categories": {
+        "all": "全部",
+        "calendario": "日历",
+        "comunicacao": "沟通",
+        "marketing": "营销",
+        "automacao": "自动化",
+        "dev": "开发",
+        "wearables": "可穿戴设备"
+      },
+      "card": {
+        "statuses": {
+          "connected": "已连接",
+          "available": "可用",
+          "waitlist": "路线图",
+          "requires_marketplace": "需要公开资料"
+        },
+        "ctas": {
+          "manage": "管理",
+          "configure": "配置",
+          "notify_me": "加入队列",
+          "activate_marketplace": "启用 Marketplace"
+        }
+      },
+      "items": {
+        "ical": {
+          "description": "无需登录即可在 Google Calendar、Apple Calendar 或 Outlook 订阅你的日程。"
+        },
+        "embed": {
+          "name": "预约按钮",
+          "description": "把预约按钮放到你的网站、博客或简介中。客户无需离开页面即可预约。"
+        },
+        "pixels": {
+          "name": "营销 Pixel",
+          "description": "Meta Pixel、GA4 和 TikTok Pixel 会在你的 marketplace 事件中触发。"
+        },
+        "webhooks": {
+          "description": "在任意 URL 接收 Apexy 事件 — n8n、Make、Zapier 或你的后端。"
+        },
+        "tokens": {
+          "description": "用于自定义集成的个人访问令牌。支持读写权限范围。"
+        },
+        "google_calendar": {
+          "description": "双向同步 — Apexy 事件显示在 Google 中，反之亦然。"
+        },
+        "outlook": {
+          "description": "与 Outlook / Microsoft 365 日历同步。"
+        },
+        "zoom": {
+          "description": "每次确认咨询时自动创建 Zoom 会议。"
+        },
+        "meet": {
+          "description": "每次咨询自动生成 Meet 链接。"
+        },
+        "whatsapp_business": {
+          "description": "用于营销活动和已批准模板的 WhatsApp 官方 API。"
+        },
+        "slack": {
+          "description": "在 Slack 频道中接收新患者、咨询和付款通知。"
+        },
+        "mailchimp": {
+          "description": "将患者列表同步到 Mailchimp 用于邮件营销。"
+        },
+        "brevo": {
+          "description": "用于邮件和 WhatsApp 自动化的 Brevo 集成。"
+        },
+        "zapier": {
+          "description": "通过 Zapier 将 Apexy 连接到 5000+ 应用。"
+        },
+        "make": {
+          "description": "用可视化场景将 Apexy 连接到数百个应用。"
+        },
+        "junction": {
+          "description": "导入 Apple Watch、Garmin、Whoop、Oura 和 300+ 设备的数据。"
+        },
+        "notion": {
+          "description": "将计划和患者笔记导出到 Notion 数据库。"
+        }
+      },
+      "suggest": {
+        "title": "没找到需要的集成？",
+        "body": "发送建议，我们会评估。复杂 OAuth 集成会进入队列 — Master 客户优先。",
+        "cta": "建议集成"
+      }
+    }
+  },
+  "dashboard": {
+    "fallback": {
+      "patient": "患者"
+    },
+    "hero": {
+      "greetings": {
+        "morning": "早上好",
+        "afternoon": "下午好",
+        "evening": "晚上好"
+      },
+      "doctor_prefix_male": "医生",
+      "doctor_prefix_female": "医生",
+      "headline": "{greeting}，{name}{prefix}",
+      "consultations_today": "今天 {count} 个咨询",
+      "attention": "{count} 位患者需要关注。Apex Clinical 已准备好简报。",
+      "all_clear": "一切正常",
+      "day_briefing": "今日简报",
+      "full_agenda": "完整日程",
+      "weekly_adherence": "每周依从率"
+    },
+    "next_consultation": {
+      "empty": "今天没有更多咨询",
+      "title": "— 下一次咨询",
+      "focus_label": "咨询重点",
+      "no_goal": "— 尚未设置目标",
+      "open_profile": "打开档案",
+      "types": {
+        "primeira_consulta": "初次咨询",
+        "retorno": "复诊",
+        "reagendamento": "重新预约"
+      },
+      "statuses": {
+        "confirmed": "已确认",
+        "aguardando_pagamento": "待付款",
+        "pre_reservado": "预留",
+        "cancelled": "已取消"
+      }
+    },
+    "briefing": {
+      "title": "今日简报",
+      "summary": "{count} 位患者需要关注",
+      "close": "关闭",
+      "apex_clinical": "Apex Clinical",
+      "profile": "档案",
+      "reasons": {
+        "no_checkin": "无打卡",
+        "stale_checkin": "打卡逾期",
+        "plan_expiring": "计划即将到期",
+        "overdue_payment": "付款逾期"
+      },
+      "details": {
+        "no_checkin": "从未打卡",
+        "stale_checkin": "{days} 天未打卡",
+        "plan_expiring": "计划将于 {date} 到期"
+      }
+    },
+    "today_agenda": {
+      "title": "今日日程",
+      "count": "{count} 个咨询",
+      "view_full": "查看完整日程",
+      "empty": "今天没有安排咨询。",
+      "release_slots": "开放时间段 →",
+      "types": {
+        "primeira_consulta": "初次咨询",
+        "retorno": "复诊",
+        "reagendamento": "重新预约"
+      },
+      "statuses": {
+        "pre_reservado": "已预留",
+        "aguardando_pagamento": "等待付款",
+        "confirmed": "已确认",
+        "cancelled": "已取消"
+      }
+    },
+    "alerts": {
+      "title": "临床提醒",
+      "item_count": "{count} 项",
+      "empty": "没有提醒。一切正常",
+      "stale_title": "5 天以上未打卡",
+      "all_active": "全部活跃",
+      "never": "从未",
+      "days_short": "{days}天",
+      "expiring_title": "7 天内到期的计划",
+      "no_expiring": "没有即将到期的计划",
+      "today": "今天",
+      "tomorrow": "明天",
+      "in_days_short": "{days}天后"
+    },
+    "financial": {
+      "title": "本月财务",
+      "payment_count": "{count} 笔收费",
+      "received": "已收款",
+      "pending": "+ R$ {amount} 待付款",
+      "projected": "预计（已付 + 待付）",
+      "platform_commission": "平台佣金",
+      "estimate_title": "估算。",
+      "net_received": "净收款",
+      "view_statement": "查看完整账单 →"
+    },
+    "quick_actions": {
+      "title": "快捷操作",
+      "release_slot": "开放时间",
+      "new_nutrition_plan": "新建营养计划",
+      "new_workout_plan": "新建训练计划",
+      "medical_workspace": "医疗区",
+      "open_apex": "打开 Apex",
+      "foods": "食物",
+      "patients": "患者",
+      "exercises": "训练动作"
+    },
+    "reply_form": {
+      "placeholder": "你的回复...",
+      "delete": "删除",
+      "cancel": "取消",
+      "save": "保存",
+      "send": "发送",
+      "errors": {
+        "empty": "文本为空",
+        "send": "发送失败",
+        "remove": "移除失败"
+      }
+    },
+    "recent_reviews": {
+      "title": "近期评价",
+      "empty": "暂无评价。患者评价后会显示在这里。",
+      "your_reply": "你的回复",
+      "reply": "回复",
+      "edit_reply": "编辑回复",
+      "reply_locked": "回复已发送（已超出编辑窗口）"
+    },
+    "marketplace_stats": {
+      "title": "Marketplace",
+      "views": "浏览量",
+      "views_7d": "最近 7 天 +{count}",
+      "conversion": "转化率",
+      "confirmed_ratio": "{confirmed} 已确认 / {views}",
+      "reviews": "评价",
+      "reviews_count": "{count} 条评价",
+      "first_review": "第一条评价会显示在这里",
+      "completeness": "完整度",
+      "profile_complete": "资料已完整"
+    },
+    "percentile": {
+      "label": "专业排名",
+      "specialty_fallback": "你的专业",
+      "top": "{specialty} 前 {top}%",
+      "details": "{count} 条评价 · 平均 {average}★ · 共 {professionals} 位专业人士"
+    },
+    "stats": {
+      "active_patients": "活跃患者",
+      "month_revenue": "本月收入",
+      "average_nps": "平均 NPS",
+      "marketplace_views": "市场浏览量",
+      "hints": {
+        "new_patients_week": "本周 +{count}",
+        "linked_to_you": "已关联到你",
+        "pending_revenue": "R$ {amount} 待收",
+        "no_previous_comparison": "无历史对比",
+        "revenue_delta": "较上月 {value}%",
+        "reviews": "{count} 条评价",
+        "no_reviews": "暂无评价",
+        "views_last_7d": "最近 7 天 +{count}"
+      }
+    },
+    "planner": {
+      "title": "计划器 — 7 天",
+      "event_count": "{count} 个事件",
+      "add_task": "+ 添加任务 / 提醒",
+      "title_placeholder": "任务标题",
+      "description_placeholder": "描述（可选）",
+      "cancel": "取消",
+      "save": "保存",
+      "saving": "正在保存...",
+      "empty": "接下来几天没有事件。添加一个任务吧。",
+      "remove": "移除",
+      "priorities": {
+        "low": "低",
+        "normal": "普通",
+        "high": "高",
+        "urgent": "紧急"
+      },
+      "types": {
+        "task": "任务",
+        "consultation": "咨询",
+        "followup": "跟进",
+        "reminder": "提醒"
+      },
+      "errors": {
+        "create": "无法创建事件。请重试。",
+        "update": "无法更新事件。",
+        "remove": "无法移除事件。"
+      }
+    }
+  },
+  "marketplace": {
+    "layout": {
+      "title": "Marketplace",
+      "subtitle": "你的公开展示"
+    },
+    "tabs": {
+      "aria": "Marketplace",
+      "storefront": "我的橱窗",
+      "content": "我的内容",
+      "performance": "客户与表现"
+    },
+    "kpi": {
+      "loading": "正在加载指标...",
+      "views_30d": "Views 30d",
+      "views_7d": "+{count} 近7天",
+      "conversion": "转化率",
+      "nps": "NPS",
+      "reviews_count": "{count} 条评价",
+      "no_reviews": "暂无评价",
+      "completeness": "完整度",
+      "profile_complete": "资料完整",
+      "criteria": {
+        "has-photo": "头像",
+        "has-bio": "简介（≥100字符）",
+        "has-tagline": "标语",
+        "has-price": "首次咨询价格",
+        "has-cover": "资料封面",
+        "has-formation-250": "详细教育经历（≥250字符）",
+        "has-3-tags": "至少3个服务领域",
+        "has-instagram": "Instagram",
+        "has-experience": "经验年限",
+        "is-listed": "已上架 Marketplace",
+        "has-pix": "已登记 PIX 密钥",
+        "has-5-reviews": "至少5条评价",
+        "has-public-bookings": "至少3个 Marketplace 预约"
+      },
+      "tooltips": {
+        "views_30d": "过去30天公开橱窗浏览量",
+        "conversion": "30天内确认预约数除以橱窗浏览量",
+        "nps": "患者评价平均分",
+        "completeness": "资料完善到可在 Marketplace 展示的程度"
+      }
+    },
+    "overview": {
+      "missing_doctor": "发布橱窗前请先设置专业资料。",
+      "sections": {
+        "content_eyebrow": "我的内容",
+        "content_title": "按真实需求引导发布"
+      },
+      "suggestions": {
+        "breakfast": {
+          "source": "Trending searches",
+          "title": "Egg-free hypertrophy breakfast",
+          "description": "Patients want practical, protein-rich options without repeating the same breakfast.",
+          "angle": "Recipe with macros, substitutions, and a variation for morning training."
+        },
+        "case": {
+          "source": "Adherence",
+          "title": "Progress case with photos and consistent check-ins",
+          "description": "Turn an engaged patient into social proof with consent.",
+          "angle": "Before/after, context, allowed actions, and next steps without exaggerated promises."
+        },
+        "video": {
+          "source": "Apex Vision",
+          "title": "How to build a lunch plate that hits macros",
+          "description": "Short script based on meal photos received in the platform.",
+          "angle": "Visual hook, plate example, macro estimate, and assessment call-to-action."
+        }
+      },
+      "signals": {
+        "published_profile": {
+          "label": "资料已发布",
+          "detail_done": "公开链接已启用",
+          "detail_missing": "启用公开展示"
+        },
+        "positioning": {
+          "label": "强简介",
+          "detail": "{count}/200 字符"
+        },
+        "content_engine": {
+          "label": "活跃内容",
+          "detail": "{count} 个发布"
+        },
+        "social_proof": {
+          "label": "社会证明",
+          "detail": "{count} 条评价"
+        },
+        "checkout_ready": {
+          "label": "结账与分账",
+          "detail_done": "价格 + PIX 已就绪",
+          "detail_missing": "完善价格和 PIX"
+        },
+        "lead_magnet": {
+          "label": "宏量营养工具",
+          "detail_done": "在公开页捕获线索",
+          "detail_missing": "发布后可用"
+        }
+      },
+      "presence": {
+        "eyebrow": "公开展示",
+        "title": "你的橱窗已完成 {percent}%，可以吸引客户。",
+        "start": "从 Apex AI 引导发布开始。",
+        "last_post": "上次发布在 {days} 天前。",
+        "view_profile": "查看资料",
+        "adjust": "调整橱窗",
+        "next_action": "下一步最佳操作："
+      },
+      "content_counts": {
+        "articles": "文章",
+        "cases": "案例",
+        "recipes": "食谱",
+        "workouts": "训练",
+        "videos": "视频"
+      },
+      "snapshot": {
+        "eyebrow": "我的橱窗",
+        "listed_title": "公开资料已上线",
+        "ready_title": "资料可发布",
+        "content_label": "内容",
+        "reviews_label": "评价",
+        "open_public": "打开公开页",
+        "reviews": "评价"
+      },
+      "funnel": {
+        "eyebrow": "客户与表现",
+        "title": "转化漏斗",
+        "views": "浏览",
+        "conversion": "转化",
+        "bookings": "预约",
+        "paid": "已付款",
+        "open_analysis": "打开完整分析"
+      },
+      "empty_leads": {
+        "eyebrow": "线索",
+        "title": "暂无新线索",
+        "body": "当访客互动时，宏量营养工具和先试后买流程会把线索送到这里。",
+        "cta": "查看线索中心"
+      },
+      "growth": {
+        "eyebrow": "销售引擎",
+        "title": "按正确顺序执行路线图",
+        "rows": {
+          "checkout": "公开预约流程内支持 PIX 和银行卡结账。",
+          "club": "持续跟进会员连接到收入。",
+          "content": "在获得同意后，从食谱、案例和餐食照片生成内容。"
+        }
+      }
+    },
+    "publication_assistant": {
+      "create": "创建发布",
+      "helper": "Apex AI 准备草稿并打开正确编辑器。",
+      "create_in_2min": "2分钟创建",
+      "badge": "Apex AI",
+      "title": "发布助手",
+      "close": "关闭助手",
+      "steps": {
+        "format": "格式",
+        "draft": "草稿",
+        "editor": "编辑器"
+      },
+      "topic": "主题",
+      "angle": "角度",
+      "switch_format": "切换格式",
+      "generate_draft": "生成草稿",
+      "draft_ready": "{format} 编辑器草稿已就绪。",
+      "draft_ready_body": "编辑器会带着主题、来源和角度打开，继续下一步内容。",
+      "open_editor": "打开编辑器",
+      "formats": {
+        "article": {
+          "label": "文章",
+          "description": "用于搜索和权威感的文字"
+        },
+        "recipe": {
+          "label": "食谱",
+          "description": "在目录中发布宏量营养和做法"
+        },
+        "video": {
+          "label": "视频",
+          "description": "短视频、课程或竖屏脚本"
+        },
+        "case": {
+          "label": "案例",
+          "description": "获得患者同意的进展故事"
+        },
+        "workout": {
+          "label": "训练",
+          "description": "可分享的专业训练课"
+        }
+      },
+      "drafts": {
+        "article": {
+          "title": "How to adjust your eating routine without losing performance",
+          "angle": "Open with a common pain point, explain 3 practical adjustments, and close with an assessment invite."
+        },
+        "case": {
+          "title": "Progress case with gradual adherence",
+          "angle": "Highlight context, behavior change, permitted evidence, and consent before/after."
+        },
+        "recipe": {
+          "title": "High-protein egg-free breakfast",
+          "angle": "Use macros, simple substitutions, and a callout for people who train early."
+        },
+        "workout": {
+          "title": "Base workout to regain consistency",
+          "angle": "Organize warm-up, main block, effort scale, and weekly progression."
+        },
+        "video": {
+          "title": "3 signs your plan needs an adjustment",
+          "angle": "Short script: hook, clinical proof, patient example, and booking CTA."
+        }
+      }
+    },
+    "macro_widget": {
+      "eyebrow": "公开工具",
+      "title": "和 {name} 计算你的宏量营养",
+      "badge": "Lead magnet",
+      "fields": {
+        "goal": "目标",
+        "activity": "活动量",
+        "sex": "性别",
+        "age": "年龄",
+        "weight": "体重 (kg)",
+        "height": "身高 (cm)",
+        "name": "姓名",
+        "city": "城市",
+        "email": "Email",
+        "whatsapp": "WhatsApp"
+      },
+      "goals": {
+        "fat_loss": "减脂",
+        "hypertrophy": "增肌",
+        "performance": "表现",
+        "health": "整体健康"
+      },
+      "activities": {
+        "sedentary": "较少活动",
+        "light": "轻度",
+        "moderate": "中等",
+        "high": "高"
+      },
+      "sex": {
+        "female": "女性",
+        "male": "男性"
+      },
+      "placeholders": {
+        "name": "Your name",
+        "city": "New York",
+        "email": "you@email.com",
+        "whatsapp": "+1 555 000 0000"
+      },
+      "estimate": {
+        "kcal": "Kcal",
+        "protein": "Protein",
+        "carbs": "Carbs",
+        "fat": "Fat"
+      },
+      "errors": {
+        "contact": "请输入姓名和一种联系方式以接收回复。",
+        "send": "发送失败"
+      },
+      "success": {
+        "preview": "预览已验证。真实线索会在公开页面生成。",
+        "capture": "兴趣已发送给专家。"
+      },
+      "buttons": {
+        "preview": "测试工具",
+        "capture": "获取完整分析"
+      },
+      "summary": "目标：{goal} | 估算：{calories} kcal | 宏量：{protein}g 蛋白质，{carbs}g 碳水，{fat}g 脂肪 | 基础：{weight} kg，{height} cm，{age} 岁"
+    },
+    "reviews_shortcuts": {
+      "eyebrow": "评价",
+      "title": "快捷回复",
+      "view_all": "查看全部",
+      "empty": "下一条已验证评价会显示在这里，并附带回复模板。",
+      "templates": {
+        "thank": {
+          "label": "感谢",
+          "body": "感谢你的评价，{name}。很高兴能持续陪伴你的进步。"
+        },
+        "next_step": {
+          "label": "强化下一步",
+          "body": "{name}，我们继续执行约定的下一步，并根据你的反馈调整。"
+        },
+        "celebrate": {
+          "label": "庆祝进步",
+          "body": "祝贺你的坚持，{name}。这些进步来自每天的执行。"
+        }
+      }
+    },
+    "recent_leads": {
+      "title": "Apex AI 新线索",
+      "last_30d": "近30天 {count} 条",
+      "anonymous_named": "{name}（匿名）",
+      "anonymous": "匿名线索",
+      "today": "今天",
+      "yesterday": "昨天",
+      "days_ago": "{count}天前",
+      "weeks_ago": "{count}周前"
+    },
+    "leads_page": {
+      "missing_doctor": "请设置专业资料。",
+      "title": "线索与公开诊断",
+      "subtitle": "宏量营养工具、匹配和 Apex AI 对话会带着行动摘要来到这里。",
+      "view_conversion": "查看转化",
+      "review_title": "待审核对话",
+      "review_subtitle": "患者预约前与 Apex AI 对话。你审核摘要并决定批准或拒绝。",
+      "empty": "当前没有待审核线索。当有人请求完整分析时，公开工具会创建审核。",
+      "anonymous": "匿名线索",
+      "messages_count": "{count} 条消息",
+      "today": "今天",
+      "yesterday": "昨天",
+      "days_ago": "{count}天前",
+      "weeks_ago": "{count}周前"
+    },
+    "reviews_page": {
+      "missing_doctor": "请设置专业资料。",
+      "title": "评价",
+      "subtitle": "所有来自已确认预约患者的已验证评价。"
+    },
+    "trust_summary": {
+      "reviews_count": "{count} 条评价",
+      "verified_all": "100% 已验证"
+    },
+    "report_review": {
+      "title": "举报评价",
+      "close": "关闭",
+      "description": "举报违反规则的评价，例如垃圾内容、攻击性内容或与专业服务无关的内容。团队会在48小时内审核并决定。",
+      "placeholder": "举报原因（至少10个字符）",
+      "cancel": "取消",
+      "sending": "发送中...",
+      "submit": "提交举报",
+      "errors": {
+        "min_reason": "原因至少需要10个字符",
+        "send": "无法提交举报。"
+      }
+    },
+    "public_review_report": {
+      "title": "????",
+      "success": "????????????",
+      "description": "???????????",
+      "placeholder": "???????10????",
+      "cancel": "??",
+      "sending": "???...",
+      "submit": "????",
+      "errors": {
+        "send": "????"
+      },
+      "reasons": {
+        "spam": "???????",
+        "offensive": "?????",
+        "personal_info": "???????/??/???",
+        "fake": "?????",
+        "other": "??"
+      }
+    },
+    "review_card": {
+      "report": "????",
+      "photo_alt": "????",
+      "reply_from": "{name} ???"
+    },
+    "session_status": {
+      "active": "对话进行中",
+      "review": "等待专业人士审核",
+      "approved": "已批准，可预约",
+      "rejected": "这次不适合",
+      "expired": "会话已过期"
+    },
+    "trust_badge": {
+      "label": "已验证",
+      "title": "来自已确认预约患者的评价"
+    },
+    "reviews_list": {
+      "empty": "暂无评价。患者评价后会显示在这里。",
+      "reported": "已举报",
+      "hidden": "已隐藏",
+      "your_reply": "你的回复",
+      "placeholder": "写下你的回复...",
+      "cancel": "取消",
+      "sending": "发送中...",
+      "reply": "回复",
+      "report": "举报",
+      "errors": {
+        "empty": "回复不能为空。",
+        "max": "回复超过 1000 个字符。",
+        "send": "发送失败"
+      }
+    },
+    "lead_review_form": {
+      "title": "你的决定",
+      "approve": "批准",
+      "reject": "拒绝",
+      "approve_placeholder": "给患者的可选消息（例如：“我愿意接待你，哪个时间最合适？”）",
+      "reject_placeholder": "可选原因（例如：“我目前不接儿科案例”）",
+      "sending": "发送中...",
+      "submit": "确认决定",
+      "errors": {
+        "send": "无法发送决定。"
+      }
+    },
+    "lead_detail": {
+      "back": "← 返回线索",
+      "summary": "Apex AI 摘要",
+      "transcript": "{count, plural, one {对话记录（# 条消息）} other {对话记录（# 条消息）}}",
+      "roles": {
+        "patient": "患者",
+        "apex": "Apex",
+        "system": "系统"
+      }
+    },
+    "post_row": {
+      "views_30d": "30 天独立浏览",
+      "saves": "保存",
+      "conversion": "归因转化",
+      "status": {
+        "draft": "草稿",
+        "published": "已发布",
+        "archived": "已归档"
+      }
+    },
+    "publish_shortcut": {
+      "new": "新建",
+      "apex_title": "审核流程启用后，Apex AI 会进入此编辑器"
+    },
+    "vitrine_chip": {
+      "define_link": "在 /preferences 设置你的公开链接",
+      "copy": "复制链接",
+      "copy_aria": "复制展示页链接",
+      "open_new_tab": "在新标签打开",
+      "public_title": "公开展示页（点击隐藏）",
+      "hidden_title": "隐藏展示页（点击发布）",
+      "public_aria": "公开展示页",
+      "hidden_aria": "隐藏展示页"
+    },
+    "content_page": {
+      "tabs_aria": "内容类型",
+      "tabs": {
+        "portfolio": "作品集",
+        "recipes": "食谱",
+        "workouts": "训练",
+        "videos": "视频"
+      },
+      "sections": {
+        "portfolio": "作品集",
+        "recipes": "专业食谱",
+        "workouts": "专业训练",
+        "videos": "专业视频"
+      },
+      "actions": {
+        "new_post": "新建文章",
+        "new_case": "新建案例",
+        "new_recipe": "新建食谱",
+        "new_workout": "新建训练",
+        "new_video": "新建视频"
+      },
+      "empty": {
+        "blog": "还没有文章。创建第一篇。",
+        "portfolio": "添加真实案例或经患者同意的转化记录。",
+        "recipes": "还没有发布食谱。",
+        "workouts": "还没有发布训练。",
+        "videos": "还没有发布视频。课程、演示或教程会显示在这里。"
+      },
+      "meta": {
+        "published_views": "已发布 · {count} 次浏览"
+      },
+      "status": {
+        "draft": "草稿",
+        "archived": "已归档"
+      }
+    },
+    "public_page": {
+      "missing_doctor": "请先设置你的资料。",
+      "approach": {
+        "title": "方法",
+        "description": "描述你的方法论、理念或差异化优势。它会显示在公开页面中。",
+        "placeholder": "例如：我专注于行为营养和可持续习惯...",
+        "save": "保存",
+        "saving": "保存中...",
+        "saved": "✓ 已保存"
+      },
+      "plans": {
+        "title": "方案和套餐",
+        "description": "分层价格会以卡片形式显示在公开页面。",
+        "new_plan": "新建方案",
+        "featured": "标记为“最多人选择”",
+        "saving": "保存中...",
+        "save_changes": "保存更改",
+        "create_plan": "创建方案",
+        "cancel": "取消",
+        "empty": "暂无方案。",
+        "edit": "编辑",
+        "deactivate": "停用",
+        "confirm_deactivate": "停用此方案？患者将不再看到它。",
+        "placeholders": {
+          "title": "标题（如：首次咨询）",
+          "description": "描述（可选）",
+          "price": "价格",
+          "duration": "时长（分钟）"
+        },
+        "errors": {
+          "invalid_price": "价格无效",
+          "generic": "错误",
+          "failure": "失败"
+        }
+      },
+      "faqs": {
+        "title": "常见问题",
+        "description": "它们会以折叠面板显示在公开页面。",
+        "new_question": "新建问题",
+        "saving": "保存中...",
+        "save": "保存",
+        "create": "创建",
+        "cancel": "取消",
+        "edit": "编辑",
+        "remove": "移除",
+        "confirm_remove": "移除此问题？",
+        "placeholders": {
+          "question": "问题",
+          "answer": "回答"
+        },
+        "errors": {
+          "generic": "错误"
+        }
+      }
+    },
+    "insights_page": {
+      "missing_doctor": "请先设置专业资料以查看洞察。",
+      "range_aria": "周期",
+      "all": "全部",
+      "empty": "该周期暂无浏览记录。患者访问你的展示页或内容后会开始出现数据。",
+      "funnel": {
+        "title": "漏斗",
+        "storefront": "展示页",
+        "content": "内容",
+        "bookings": "预约",
+        "confirmed": "已确认"
+      },
+      "heatmap": {
+        "title": "最佳发布时间（平均浏览）",
+        "days": {
+          "sun": "周日",
+          "mon": "周一",
+          "tue": "周二",
+          "wed": "周三",
+          "thu": "周四",
+          "fri": "周五",
+          "sat": "周六"
+        },
+        "cell_title": "{day} {hour}点：{count} 次/天"
+      },
+      "share_distribution": {
+        "title": "分布（30天）",
+        "empty": "暂无分享。请在帖子中使用分享按钮。",
+        "channels": {
+          "instagram": "Instagram",
+          "whatsapp": "WhatsApp",
+          "linkedin": "LinkedIn",
+          "x": "X",
+          "copy_link": "链接",
+          "native": "系统",
+          "download_image": "图片"
+        }
+      }
+    },
+    "share": {
+      "title": "分享",
+      "close": "关闭",
+      "generating": "正在生成链接...",
+      "copy": "复制",
+      "copied": "已复制",
+      "instagram_copied": "文案已复制，请粘贴到 Instagram",
+      "download_story": "下载图片（Story）",
+      "native_share": "通过设备分享"
+    },
+    "og_preview": {
+      "feed": "Feed（1200×630）",
+      "story": "Story（1080×1920）",
+      "alt": "分享图片预览"
+    },
+    "ai_draft": {
+      "trigger": "用 Apex 编写",
+      "close": "关闭",
+      "briefing_label": "告诉 Apex 你想要什么（{kind}）：",
+      "generate": "生成草稿",
+      "writing": "Apex 正在编写...",
+      "draft_ready": "草稿已生成",
+      "apply": "应用",
+      "try_again": "重试",
+      "error_title": "Apex 出现问题：",
+      "kinds": {
+        "blog": "文章",
+        "recipe": "食谱",
+        "workout": "训练"
+      },
+      "placeholders": {
+        "recipe": "例如：30g 蛋白的训练前食谱，简单，适合减脂",
+        "workout": "例如：下肢增肌训练 45 分钟，中级，使用重量",
+        "blog": "例如：面向焦虑患者的可持续减脂文章"
+      }
+    },
+    "new_content": {
+      "source_line": "来源：{source}",
+      "blog": {
+        "default_title": "Marketplace 草稿"
+      },
+      "case": {
+        "default_title": "已同意案例"
+      },
+      "video": {
+        "title": "新建专业视频",
+        "description": "短课、动作演示或教程。它们会显示在公开资料和患者目录中。",
+        "studio_package_title": "来自 Apex Studio 的包",
+        "studio_package_body": "脚本、说明、标签和推荐渠道已准备好。上传最终视频即可发布到 Marketplace。",
+        "export_ready": "导出已准备：{platforms}"
+      },
+      "recipe": {
+        "title": "新建专业食谱",
+        "publish_error": "发布失败"
+      },
+      "workout": {
+        "title": "新建专业训练",
+        "publish_error": "发布失败"
+      }
+    },
+    "edit_video": {
+      "title": "编辑视频发布",
+      "description": "为保留历史、指标和审计，请创建新视频版本并在需要时归档旧版本。",
+      "back": "返回视频"
+    },
+    "edit_content": {
+      "description": "更新标题、描述、封面或状态。原始 slug 和互动历史会保留。",
+      "recipe": {
+        "title": "编辑食谱"
+      },
+      "workout": {
+        "title": "编辑训练"
+      },
+      "form": {
+        "back": "返回",
+        "cancel": "取消",
+        "saving": "保存中...",
+        "save_changes": "保存更改",
+        "updated": "已更新！",
+        "labels": {
+          "title": "标题",
+          "description": "描述",
+          "cover_url": "封面 URL",
+          "tags": "标签（逗号分隔，最多20个）",
+          "status": "状态"
+        },
+        "placeholders": {
+          "title": "至少 3 个字符",
+          "description": "专业发布至少 50 个字符"
+        },
+        "status": {
+          "draft": "草稿",
+          "published": "已发布",
+          "archived": "已归档"
+        },
+        "errors": {
+          "generic": "错误",
+          "network": "网络错误"
+        }
+      }
+    },
+    "catalog_recipe_editor": {
+      "placeholders": {
+        "title": "标题（如：3个鸡蛋健身蛋饼）",
+        "description": "简短描述（可选）",
+        "steps": "1. 打散鸡蛋...\n2. 放入锅中..."
+      },
+      "meal_type": "餐食类型",
+      "at_least_one": "（至少1项）",
+      "macros": "宏量营养（每份）",
+      "labels": {
+        "protein": "蛋白质 (g)",
+        "carbs": "碳水 (g)",
+        "fat": "脂肪 (g)"
+      },
+      "ingredients": "食材",
+      "steps": "做法",
+      "audience_label": "适合人群",
+      "warnings": {
+        "description": "专业发布的描述至少需要 50 个字符。",
+        "cover": "专业发布必须添加封面。"
+      },
+      "publishing": "发布中...",
+      "publish": "发布",
+      "meals": {
+        "cafe": "早餐",
+        "almoco": "午餐",
+        "jantar": "晚餐",
+        "lanche": "加餐",
+        "pre_treino": "训练前",
+        "pos_treino": "训练后",
+        "sobremesa": "甜点",
+        "shake": "奶昔"
+      },
+      "audience": {
+        "hipertrofia": "增肌",
+        "cutting": "减脂",
+        "gestantes": "孕期",
+        "diabetes": "糖尿病",
+        "idosos": "老年人",
+        "post_cirurgico": "术后"
+      },
+      "ingredient": {
+        "placeholder": "鸡蛋，2个",
+        "remove": "移除食材",
+        "add": "添加食材"
+      }
+    },
+    "catalog_workout_editor": {
+      "placeholders": {
+        "title": "标题（如：爆发胸肌和肱三头）",
+        "description": "简短描述（可选）"
+      },
+      "duration": "时长（分钟）",
+      "difficulty": "难度",
+      "difficulty_options": {
+        "iniciante": "初级",
+        "intermediario": "中级",
+        "avancado": "高级"
+      },
+      "muscle_groups": "肌群",
+      "at_least_one": "（至少1项）",
+      "exercises": "动作",
+      "audience_label": "适合人群",
+      "warnings": {
+        "description": "专业发布的描述至少需要 50 个字符。",
+        "cover": "专业发布必须添加封面。"
+      },
+      "publishing": "发布中...",
+      "publish": "发布",
+      "muscles": {
+        "peito": "胸部",
+        "costas": "背部",
+        "ombro": "肩部",
+        "perna": "腿部",
+        "core": "核心",
+        "braco": "手臂",
+        "triceps": "肱三头",
+        "biceps": "肱二头",
+        "gluteos": "臀部",
+        "cardio": "有氧"
+      },
+      "audience": {
+        "hipertrofia": "增肌",
+        "cutting": "减脂",
+        "gestantes": "孕期",
+        "diabetes": "糖尿病",
+        "idosos": "老年人",
+        "post_cirurgico": "术后"
+      },
+      "exercise": {
+        "name_placeholder": "卧推",
+        "remove": "移除动作",
+        "add": "添加动作",
+        "labels": {
+          "sets": "组数",
+          "reps": "次数",
+          "rest": "休息（秒）"
+        }
+      }
+    },
+    "video_uploader": {
+      "select_title": "选择视频或拖到这里",
+      "select_hint": "MP4、WebM 或 MOV，最大 500MB",
+      "preparing": "正在准备视频...",
+      "uploading": "上传中... {progress}%",
+      "thumbnail": "已提取缩略图",
+      "use_studio_recording": "使用 Apex Studio 录制",
+      "publishing": "发布中...",
+      "publish": "发布视频",
+      "restart": "重新开始",
+      "try_again": "重试",
+      "error_label": "错误：{error}",
+      "placeholders": {
+        "title": "视频标题",
+        "description": "描述（可选）"
+      },
+      "errors": {
+        "invalid_type": "文件必须是视频（mp4/webm/mov）",
+        "too_large": "文件大于 500MB"
+      }
+    }
+  },
+  "apex_os": {
+    "readiness": {
+      "eyebrow": "专家最终审计",
+      "title": "营养师运营就绪度",
+      "subtitle": "清单已转换为运营地图：哪些已经可用，哪些可以在 Apexy 内继续演进，哪些必须等待真实外部服务商后再发布。",
+      "open_module": "打开 {module}",
+      "dependency_prefix": "依赖",
+      "stats": {
+        "maturity": "成熟度",
+        "live": "已上线",
+        "ready": "已准备",
+        "external": "集成"
+      },
+      "statuses": {
+        "live": "当前可用",
+        "ready": "已准备",
+        "external": "需要集成"
+      },
+      "modules": {
+        "dashboard": {
+          "title": "仪表盘",
+          "summary": "指挥中心必须保持快速、可行动且可筛选。"
+        },
+        "patients": {
+          "title": "患者与档案",
+          "summary": "分群和批量数据很有价值，但必须保留隐私保护和审计能力。"
+        },
+        "agenda": {
+          "title": "日程",
+          "summary": "日程已经稳定；下一步价值在于避免冲突并自动化商业规则。"
+        },
+        "clinical": {
+          "title": "处方、食物和检查",
+          "summary": "临床引擎在减少手动输入并保持人工复核时最有竞争力。"
+        },
+        "growth": {
+          "title": "收入、Marketplace 和奖励",
+          "summary": "这一部分让专家拥有持续业务，而不仅仅是病历工具。"
+        },
+        "automation": {
+          "title": "Apex AI、Agent Store 和 Studio",
+          "summary": "竞争优势来自有用、可复核、易触发的自动化。"
+        }
+      },
+      "capabilities": {
+        "dashboard": {
+          "quick-actions": {
+            "title": "快捷操作和可行动卡片",
+            "description": "卡片和目标路径已经可用。下一轮可以加入个性化固定，而不改变路由。"
+          },
+          "filters": {
+            "title": "全局时间段和服务方式筛选",
+            "description": "适合周/月视图，但必须连接真实的日程、收入和患者查询。"
+          }
+        },
+        "patients": {
+          "segments": {
+            "title": "临床标签和高级筛选",
+            "description": "高优先级：增肌、运动员、减脂、风险和依从性应成为持久筛选项。"
+          },
+          "csv": {
+            "title": "CSV 导入/导出",
+            "description": "有意义，但需要验证、导入预览和审计日志。",
+            "dependency": "文件模板、隐私控制和导出授权。"
+          }
+        },
+        "agenda": {
+          "calendar-sync": {
+            "title": "Google/Outlook 双向同步",
+            "description": "规模化必需，但依赖 OAuth 和真实日历 webhook。",
+            "dependency": "Google Calendar、Outlook Calendar 和 OAuth 同意。"
+          },
+          "no-show": {
+            "title": "自动取消和爽约规则",
+            "description": "应作为可配置规则，与结账和退款政策绑定。"
+          }
+        },
+        "clinical": {
+          "supplements": {
+            "title": "复方制剂和补剂计算器",
+            "description": "适合营养师使用，包含每日上限、用法用量和专业责任提示。"
+          },
+          "lab-ocr": {
+            "title": "检查报告自动读取",
+            "description": "AI 检查分析路径已经存在；界面应演进为上传、提取和生物标志物。"
+          },
+          "icp": {
+            "title": "ICP-Brasil 数字签名",
+            "description": "只能在接入认证签名服务商、审计链和不可变 PDF 后发布。",
+            "dependency": "认证 ICP-Brasil 服务商。"
+          }
+        },
+        "growth": {
+          "wallet": {
+            "title": "Apexy 钱包和自动打款",
+            "description": "混合模型已成型：可见余额、配置最低额和打款周期。"
+          },
+          "coupons": {
+            "title": "Marketplace 优惠券和促销",
+            "description": "强大的活动杠杆，但必须连接结账和转化指标。"
+          },
+          "invoices": {
+            "title": "自动发票和收据",
+            "description": "价值很高，但依赖税务/市政服务商，不能做成视觉模拟。",
+            "dependency": "按城市接入税务服务商或发票网关。"
+          }
+        },
+        "automation": {
+          "agent-store": {
+            "title": "带复核的运营 Agent",
+            "description": "复诊提醒、早间摘要、依从性、礼貌催款和计划草稿已经有运营模式。"
+          },
+          "whatsapp-agent": {
+            "title": "WhatsApp 催款和客服",
+            "description": "对留存非常好，但需要 opt-in、批准模板和同意日志。",
+            "dependency": "WhatsApp Business API 或已配置的 Evolution 实例。"
+          },
+          "studio-ai": {
+            "title": "带提词器和 AI 编辑的 Studio",
+            "description": "Beta 流程已存在；语音提词器、覆盖层和静音剪辑应作为辅助编辑加入。"
+          }
+        }
+      }
+    }
+  }
+}

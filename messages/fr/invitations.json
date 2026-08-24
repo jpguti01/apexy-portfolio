@@ -1,0 +1,42 @@
+{
+  "landing": {
+    "ready_title": "{name}, votre plan est prêt.",
+    "empty_title": "{name}, votre parcours commence ici.",
+    "feature_nutrition": "Plan nutritionnel · {days} jours",
+    "feature_workout": "Programme d'entraînement · {freq}x/semaine",
+    "feature_anamnese": "Anamnèse enregistrée",
+    "primary_cta": "Créer mon mot de passe en 30 s",
+    "google_cta": "Continuer avec Google",
+    "terms_notice": "En continuant, vous acceptez les Conditions et la Politique de confidentialité.",
+    "form_email": "E-mail",
+    "form_password": "Mot de passe",
+    "form_submit": "Activer le compte",
+    "form_password_short": "Le mot de passe doit contenir au moins 12 caractères"
+  },
+  "invalid": {
+    "title": "Invitation expirée",
+    "subtitle": "Cette invitation a expiré ou a déjà été utilisée. Demandez un nouveau lien à votre professionnel.",
+    "login_link": "J'ai déjà un compte — se connecter"
+  },
+  "claim": {
+    "email_exists_title": "E-mail déjà enregistré",
+    "email_exists_body": "Cet e-mail est déjà associé à un compte Apexy. Connectez-vous pour le relier à l'invitation.",
+    "email_exists_btn": "Se connecter",
+    "user_already_linked": "Votre compte est déjà relié à un autre profil."
+  },
+  "whatsapp_template": "Bonjour {patient_name} ! Ici {doctor_name} ({specialty}). J'ai préparé votre plan sur Apexy 🎯 Créez votre compte en 30 secondes : {url}",
+  "email_template": {
+    "subject": "{doctor_name} a préparé votre plan sur Apexy",
+    "preheader": "Créez votre compte en 30 secondes et accédez à votre plan personnalisé",
+    "heading": "Bonjour {patient_name},",
+    "body": "{doctor_name} ({specialty}) a préparé votre plan de nutrition et d'entraînement sur Apexy. Pour y accéder, il suffit de créer votre compte :",
+    "cta": "Activer mon compte",
+    "footer": "Si vous n'attendiez pas cet e-mail, ignorez-le."
+  },
+  "post_claim": {
+    "welcome_title": "Votre plan est prêt",
+    "welcome_body": "{doctor_name} a préparé votre plan de nutrition et d'entraînement.",
+    "welcome_cta": "Voir mon plan",
+    "welcome_dismiss": "Ignorer"
+  }
+}

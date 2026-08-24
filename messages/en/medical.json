@@ -1,0 +1,269 @@
+{
+  "page": {
+    "title": "Medical area",
+    "subtitle": "Assisted encounter, clinical safety, care plan, and interoperability in a review-first workflow.",
+    "patient_records": "Open records"
+  },
+  "access": {
+    "title": "Medical area",
+    "subtitle": "Restricted to physicians and authorized administrators.",
+    "card_title": "Protected clinical access",
+    "card_body": "This module organizes sensitive health data and clinical decision support. To unlock it, validate the professional profile and keep the specialty as Physician.",
+    "cta": "Review professional profile"
+  },
+  "empty": {
+    "title": "No linked patients",
+    "body": "The medical center appears as soon as patients are linked to the physician. Add or invite a patient to start assisted encounters, timeline, and care planning.",
+    "cta": "Go to patients"
+  },
+  "fallback": {
+    "patient": "Patient"
+  },
+  "patients": {
+    "search": "Search patient...",
+    "no_goal": "No goal recorded",
+    "completeness": "{value}% complete",
+    "alerts": "{count, plural, one {# alert} other {# alerts}}"
+  },
+  "cohort": {
+    "title": "Clinical cohort",
+    "patients": "Patients",
+    "high_risk": "High risk",
+    "completeness": "Completeness",
+    "reconciliation": "Reconciliation"
+  },
+  "patient_meta": {
+    "age": "{value} years",
+    "sex": "Sex: {value}",
+    "last_activity": "Last activity: {date}",
+    "sex_values": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    }
+  },
+  "actions": {
+    "copied": "Copied",
+    "copy_packet": "Copy clinical packet",
+    "open_record": "Open record"
+  },
+  "tabs": {
+    "encounter": "Encounter",
+    "timeline": "Timeline",
+    "safety": "Safety",
+    "carePlan": "CarePlan",
+    "interoperability": "FHIR/RNDS",
+    "outcomes": "Outcomes"
+  },
+  "encounter": {
+    "kicker": "Assisted encounter",
+    "title": "Reviewable encounter draft",
+    "body": "AI supports documentation. Nothing enters the record without professional review and approval.",
+    "consent": {
+      "title": "Consent recorded",
+      "body": "Patient informed about care use, sensitive data, and human review."
+    },
+    "minimum": {
+      "title": "Minimum necessary",
+      "body": "Only data useful for this encounter enters the clinical packet."
+    },
+    "free_note_label": "Free encounter note",
+    "free_note_placeholder": "Paste observations, summary transcript, or points the physician wants to consider..."
+  },
+  "soap": {
+    "sections": {
+      "subjective": "Subjective",
+      "objective": "Objective",
+      "assessment": "Assessment",
+      "plan": "Plan"
+    },
+    "reviewed": "Reviewed",
+    "generated": {
+      "goal": "Declared goal: {goal}",
+      "no_goal": "Goal not recorded yet.",
+      "free_note": "Encounter note: {note}",
+      "no_free_note": "No free note added.",
+      "weight": "Recent weight: {value} kg.",
+      "no_weight": "Recent weight missing.",
+      "height": "Recorded height: {value} cm.",
+      "no_height": "Height missing.",
+      "latest_exam": "Latest lab on {date}, with {count, plural, one {# marker} other {# markers}}.",
+      "no_exam": "No lab exam recorded.",
+      "alerts": "{count, plural, one {# clinical alert needs} other {# clinical alerts need}} review before signing.",
+      "no_alerts": "No deterministic alert generated from available data.",
+      "completeness_low": "Clinical completeness is {value}%; confirm gaps before closing.",
+      "completeness_ok": "Clinical completeness is {value}%; keep professional review.",
+      "plan_reconcile": "Confirm medications, allergies, recent symptoms, and data source.",
+      "plan_alerts": "Approve or dismiss each alert with clinical rationale.",
+      "plan_care": "Update the shared plan with owners, due dates, and patient-visible instructions.",
+      "plan_summary": "Export only the minimum necessary summary when interoperability is needed."
+    }
+  },
+  "signoff": {
+    "title": "Pre-sign",
+    "consent": "Consent and purpose checked",
+    "minimum": "Data minimization checked",
+    "review": "SOAP fully reviewed",
+    "alerts": "Alerts assessed",
+    "password_label": "Current password",
+    "password_placeholder": "Enter your password to sign",
+    "ready_button": "Sign and register",
+    "signing": "Signing...",
+    "ready_state": "Encounter signed. Record #{id} · hash {hash}.",
+    "errors": {
+      "invalid_password": "Current password is incorrect. The signature was not registered.",
+      "medical_specialty_required": "Only medical profiles can sign clinical encounters.",
+      "patient_not_found": "Patient not found or not linked to this physician.",
+      "invalid_body": "Review consent, SOAP, and password before signing.",
+      "sign_failed": "Could not sign right now. Try again."
+    }
+  },
+  "signed_history": {
+    "title": "Clinical signatures",
+    "empty": "No signed encounter yet.",
+    "status": {
+      "signed": "Signed",
+      "other": "Other"
+    }
+  },
+  "guardrails": {
+    "title": "Clinical guardrails",
+    "human_review": "No AI output becomes part of the record without explicit professional approval.",
+    "no_training": "Identifiable data is not used for training by default.",
+    "provenance": "Inputs, rules, version, and source are preserved for audit.",
+    "reauth": "Signing, export, and bulk access should require reauthentication."
+  },
+  "severity": {
+    "critical": "Critical",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "timeline": {
+    "title": "Clinical timeline",
+    "body": "Events keep source, verification, and review separate so patient-reported data is not mixed with professional facts.",
+    "types": {
+      "encounter": "Encounter",
+      "lab": "Lab",
+      "measurement": "Measurement",
+      "hormone": "Hormone",
+      "safety": "Safety"
+    },
+    "sources": {
+      "professional": "Professional",
+      "patient": "Patient",
+      "device": "Device",
+      "system": "System"
+    },
+    "verified": "Verified",
+    "needs_review": "Review",
+    "titles": {
+      "anamnese": "History intake",
+      "lab_exam": "Lab exam",
+      "checkin": "Check-in",
+      "signed_encounter": "Signed clinical encounter",
+      "no_hormone_use": "No declared hormone use",
+      "trt_prescribed": "Prescribed TRT",
+      "aas_harm_reduction": "Declared anabolic use",
+      "missingMedicationReconciliation": "Medication reconciliation pending",
+      "missingAllergyReview": "Allergy review pending",
+      "hormoneMonitoringOverdue": "Hormone monitoring overdue",
+      "labUnitReview": "Lab units to review",
+      "rapidWeightShift": "Rapid weight shift",
+      "elevatedRestingHeartRate": "Elevated resting heart rate",
+      "lowSleepPattern": "Low sleep pattern"
+    }
+  },
+  "safety": {
+    "title": "Reconciliation and safety",
+    "body": "Deterministic alerts expose inputs, rule version, and reason for review. They are not diagnoses or prescriptions.",
+    "empty": "No active alert for available data. Still confirm medications, allergies, and clinical context.",
+    "inputs": "Inputs used"
+  },
+  "alerts": {
+    "missingMedicationReconciliation": {
+      "title": "Medications not reconciled",
+      "body": "Medication list is missing or incomplete. Confirm active use, indication, prescriber, start, adherence, and adverse events."
+    },
+    "missingAllergyReview": {
+      "title": "Allergies not reviewed",
+      "body": "Allergy information is missing. Confirm allergies, intolerances, and relevant reactions before any plan."
+    },
+    "hormoneMonitoringOverdue": {
+      "title": "Hormone monitoring pending",
+      "body": "Declared hormone follow-up exists without sufficiently recent labs in the record. Review safety, symptoms, and need for medical assessment."
+    },
+    "labUnitReview": {
+      "title": "Units or references incomplete",
+      "body": "One or more lab markers lack unit or reference range. Correct before interpreting trends."
+    },
+    "rapidWeightShift": {
+      "title": "Rapid weight variation",
+      "body": "Weight changed meaningfully in the recent interval. Check hydration, adherence, symptoms, and record context."
+    },
+    "elevatedRestingHeartRate": {
+      "title": "Elevated resting HR",
+      "body": "Latest check-in had elevated resting heart rate. Confirm measure, symptoms, and need for assessment."
+    },
+    "lowSleepPattern": {
+      "title": "Recurring low sleep",
+      "body": "Recent average sleep is low. Review recovery, stress, adherence, and clinical impact."
+    }
+  },
+  "carePlan": {
+    "title": "Shared care plan",
+    "body": "Draft model inspired by FHIR CarePlan, with explicit scope per professional.",
+    "tasks": {
+      "clinical-review": "Medical review",
+      "nutrition-scope": "Nutrition scope",
+      "training-scope": "Training scope",
+      "patient-summary": "Patient summary"
+    },
+    "taskBodies": {
+      "clinical-review": "Check alerts, critical data, medications, allergies, and need for referral.",
+      "nutrition-scope": "Define what the nutritionist can view and adjust without exposing unnecessary data.",
+      "training-scope": "Limit training by contraindications, symptoms, and approved clinical guidance.",
+      "patient-summary": "Send an understandable version without internal terms or unnecessary data."
+    },
+    "owners": {
+      "physician": "Physician",
+      "nutritionist": "Nutritionist",
+      "trainer": "Trainer",
+      "patient": "Patient",
+      "team": "Team"
+    },
+    "status": {
+      "draft": "Draft",
+      "planned": "Planned",
+      "active": "Active",
+      "blocked": "Blocked"
+    },
+    "goals": {
+      "no_goal": "Clinical goal not recorded yet",
+      "provenance": "Maintain longitudinal record with data origin.",
+      "scope": "Coordinate team access by minimum necessary data."
+    }
+  },
+  "fhir": {
+    "title": "Apexy CarePlan - {name}",
+    "title_short": "FHIR preview",
+    "body": "Internal preview for future export. The RNDS connector must validate profiles, consent, provenance, and homologation before real submission."
+  },
+  "rnds": {
+    "title": "RNDS checklist",
+    "items": {
+      "fhir_boundary": "Internal FHIR boundary before external integration",
+      "provenance": "Provenance and author preserved",
+      "minimum": "Minimum necessary summary",
+      "homologation": "RNDS homologation pending"
+    }
+  },
+  "outcomes": {
+    "title": "Outcomes and quality",
+    "body": "Aggregated indicators for clinical management, with data minimization and without exposing individual details.",
+    "patients": "Patients followed",
+    "high_risk": "High-risk cases",
+    "avg_completeness": "Average completeness",
+    "hormone_monitoring": "Hormone monitoring"
+  }
+}

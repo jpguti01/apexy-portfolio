@@ -1,0 +1,118 @@
+{
+  "page_title": "My Account",
+  "subtitle": "Manage your profile, preferences, and plan.",
+  "help_section": "Help",
+  "avatar": {
+    "default_name": "Your Name",
+    "uploading": "Uploading photo…",
+    "upload_failed": "Failed to upload photo. Try again.",
+    "upload_save_failed": "Photo uploaded, but couldn't save it to your profile.",
+    "alt": "Avatar"
+  },
+  "plan_label": {
+    "free": "FREE PLAN",
+    "pro": "PRO",
+    "master": "MASTER"
+  },
+  "personal": {
+    "section": "Personal Information",
+    "name_label": "Full name",
+    "name_placeholder": "Your name",
+    "email_label": "Email",
+    "phone_label": "Phone",
+    "phone_placeholder": "(11) 99999-9999",
+    "birth_label": "Date of birth",
+    "goal_label": "Goal",
+    "goal_placeholder": "Ex: Hypertrophy"
+  },
+  "plans": {
+    "section": "Plan & Subscription",
+    "current": "CURRENT PLAN",
+    "included_in_master": "INCLUDED IN MASTER",
+    "upgrade_cta": "Upgrade",
+    "free": {
+      "title": "Free",
+      "tagline": "Basic check-in, diet, and workout. Build your own plans.",
+      "perks": {
+        "checkin": "Daily check-in",
+        "diet_auto": "Auto-generated diet plan",
+        "workout_auto": "Auto-generated workout plan",
+        "chat_ai": "Apex AI chat"
+      }
+    },
+    "pro": {
+      "title": "Pro",
+      "tagline": "Specialist-built plan with professional follow-up.",
+      "perks": {
+        "all_free": "Everything in Free",
+        "diet_pro": "Professional nutrition plan",
+        "workout_pro": "Professional workout plan",
+        "export_html": "Export plan as HTML",
+        "priority_support": "Priority support"
+      }
+    },
+    "master": {
+      "title": "Master",
+      "tagline": "Direct human care and in-person consulting.",
+      "perks": {
+        "all_pro": "Everything in Pro",
+        "in_person": "In-person consulting",
+        "whatsapp_group": "Exclusive WhatsApp group",
+        "direct_specialist": "Direct specialist support",
+        "chat_unlimited": "Unlimited Apex AI chat"
+      }
+    }
+  },
+  "notifications": {
+    "section": "Notifications & Communication",
+    "push_title": "Push notifications",
+    "push_subtitle": "Check-in and workout reminders in your browser",
+    "email_title": "Email",
+    "email_subtitle": "Weekly progress recap and updates",
+    "whatsapp_title": "WhatsApp (Apex)",
+    "whatsapp_subtitle": "Get check-ins and replies via WhatsApp"
+  },
+  "haptics": {
+    "section": "Sounds & Haptic Feedback",
+    "sound_title": "Achievement sounds",
+    "sound_subtitle": "Play a sound when you unlock achievements",
+    "vibration_title": "Vibration",
+    "vibration_subtitle": "Vibrate when you unlock achievements"
+  },
+  "privacy": {
+    "section": "Privacy & Security",
+    "policy_title": "Privacy policy",
+    "policy_subtitle": "How we handle your data (LGPD)",
+    "memory_title": "Apex Memory",
+    "memory_subtitle": "See and clear what Apex knows about you",
+    "consents_title": "Privacy & Consents",
+    "consents_subtitle": "Manage and revoke your consents (LGPD)",
+    "export_title": "Export my data",
+    "export_subtitle": "Download a file with your full history (LGPD)",
+    "export_failed": "Couldn't generate the export. Try again.",
+    "export_error": "Connection error. Try again.",
+    "delete_title": "Delete my account",
+    "delete_subtitle": "Permanently removed after 30 days (LGPD)"
+  },
+  "delete_modal": {
+    "title": "Delete account",
+    "body": "Your account will enter a <strong>30-day waiting period</strong> before permanent removal. During this time you won't be able to sign in and your personal data (name, phone, CPF) will be anonymized immediately.",
+    "active_subscription_title": "You have an active {tier} plan",
+    "active_subscription_body": "Your subscription remains valid until {date}. There's no refund if you delete your account now.",
+    "revert_hint": "To revert within 30 days, contact <a>privacidade@apexy.app</a>.",
+    "confirm_label": "Type <b>DELETE</b> to confirm:",
+    "confirm_keyword": "DELETE",
+    "cancel": "Cancel",
+    "confirm": "Permanently delete",
+    "deleting": "Deleting…",
+    "default_error": "Failed to delete account.",
+    "connection_error": "Connection error. Try again."
+  },
+  "actions": {
+    "save": "Save changes",
+    "saving": "Saving...",
+    "saved": "Saved!",
+    "save_error": "Error saving. Try again.",
+    "logout": "Log out"
+  }
+}

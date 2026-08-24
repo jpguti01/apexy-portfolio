@@ -1,0 +1,15 @@
+{
+  "tabs": {
+    "summary": "Übersicht",
+    "diet": "Ernährung",
+    "workout": "Training"
+  },
+  "diet": {
+    "empty_title": "Ihr Ernährungsplan wurde noch nicht eingerichtet",
+    "empty_hint": "Warten Sie, bis Ihre Ernährungsfachkraft den Plan nach dem nächsten Termin erstellt."
+  },
+  "workout": {
+    "empty_title": "Sie haben noch keinen Trainingsplan",
+    "empty_hint": "Ihr Personal Trainer oder Arzt hinterlegt hier die wöchentliche Aufteilung."
+  }
+}

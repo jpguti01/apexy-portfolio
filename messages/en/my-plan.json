@@ -1,0 +1,15 @@
+{
+  "tabs": {
+    "summary": "Summary",
+    "diet": "Diet",
+    "workout": "Workout"
+  },
+  "diet": {
+    "empty_title": "Your meal plan hasn't been set up yet",
+    "empty_hint": "Wait for the nutritionist to build your plan after the next appointment."
+  },
+  "workout": {
+    "empty_title": "You don't have a workout plan yet",
+    "empty_hint": "Your personal trainer or doctor will register the weekly split here."
+  }
+}

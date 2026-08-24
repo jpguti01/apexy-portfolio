@@ -1,0 +1,38 @@
+{
+  "nav": "Hormonal",
+  "page": { "eyebrow": "SANTÉ ET SÉCURITÉ", "title": "Suivi hormonal", "subtitle": "Suivi spécialisé pour culturistes, autres sportifs et patients utilisant ou non des hormones." },
+  "loading": "Chargement du suivi...",
+  "errors": { "generic": "Action impossible. Réessayez.", "adult_only": "Cette première version est réservée aux personnes de 18 ans et plus.", "profile_required": "Activez le suivi avant d'enregistrer des données.", "future_checkin": "Le suivi ne peut pas avoir une date future.", "hormone_use_required": "Mettez à jour le profil vers un suivi d'utilisation avant d'enregistrer des traitements ou suivis." },
+  "activation": {
+    "title": "Activer le suivi", "edit_title": "Mettre à jour le suivi", "body": "Cet espace organise les informations déclarées et ne remplace ni consultation, ni prescription, ni soins d'urgence.",
+    "pathway_label": "Type de suivi", "no_hormone_use_title": "N'utilise pas d'hormones", "no_hormone_use_desc": "Enregistre l'absence d'usage actuel sans conclure à un besoin ou une indication clinique.", "trt_prescribed_title": "TRT prescrite", "trt_prescribed_desc": "Substitution indiquée et suivie par un professionnel habilité.", "aas_harm_reduction_title": "Usage déclaré d'anabolisants", "aas_harm_reduction_desc": "Suivi sans jugement et réduction des risques. Apex ne crée ni cycles ni doses.", "trt_title": "TRT prescrite", "trt_desc": "Substitution indiquée et suivie par un professionnel habilité.",
+    "aas_title": "Usage déclaré d'anabolisants", "aas_desc": "Suivi sans jugement et réduction des risques. Apex ne crée ni cycles ni doses.", "sports_context_label": "Profil sportif", "sports_context_desc": "Le suivi est spécialisé en culturisme tout en accueillant les autres sportifs et non-sportifs.", "sports_bodybuilding_competitive": "Culturiste de compétition", "sports_bodybuilding_recreational": "Culturiste amateur", "sports_other_athlete": "Autre sportif", "sports_non_athlete": "Non-sportif", "no_use_notice_title": "Absence d'usage enregistrée", "no_use_notice_body": "Cette option ne détermine pas si le patient a besoin d'hormones. Elle indique seulement qu'aucun usage actuel n'est déclaré.",
+    "supervision": "Je suis suivi médicalement", "prescriber": "Professionnel responsable", "prescriber_placeholder": "Nom du professionnel ou de la clinique",
+    "indication": "Indication ou contexte", "indication_placeholder": "Décrivez uniquement les informations du professionnel", "started_on": "Début",
+    "fertility_label": "Projet de fertilité", "fertility_now": "Maintenant", "fertility_future": "Plus tard", "fertility_none": "Pas un objectif", "fertility_unsure": "Je ne sais pas encore",
+    "athlete": "Je participe à un sport soumis aux règles antidopage", "consent": "Je comprends que cet outil enregistre et organise des données; il ne prescrit pas d'hormones et ne remplace pas une évaluation clinique.", "activate": "Activer le suivi", "update": "Mettre à jour le profil"
+  },
+  "profile": {"current_status":"Statut hormonal déclaré","supervised":"Avec suivi médical","not_supervised":"Sans suivi médical déclaré","edit":"Modifier le profil","no_use_title":"Aucun usage hormonal déclaré","no_use_body":"Le dossier reste clair et n'affiche pas de suivi de traitement ou de symptômes hormonaux. Modifiez le profil si la situation change."},
+  "overview": { "safety": "Radar de sécurité", "latest_checkin": "Dernier suivi", "active_therapies": "Traitements actifs", "tracked_days": "Jours enregistrés", "no_checkin": "Aucun suivi enregistré", "stable": "Stable", "attention": "Attention", "urgent": "Évaluation rapide", "emergency": "Urgence" },
+  "safety": {
+    "stable_title": "Aucune alerte au dernier relevé", "stable_body": "Continuez à suivre les tendances et le plan du professionnel responsable.",
+    "attention_title": "Certains signes méritent un suivi", "attention_body": "Répétez les mesures au repos et contactez votre professionnel si elles persistent.",
+    "urgent_title": "Consultez rapidement un professionnel", "urgent_body": "N'utilisez pas ces données pour modifier vous-même une dose.",
+    "emergency_title": "Consultez les urgences maintenant", "emergency_body": "N'attendez pas une réponse d'Apex ou du spécialiste sur la plateforme.",
+    "bp_attention": "Pression au-dessus de la plage de suivi", "bp_urgent": "Pression artérielle très élevée", "bp_emergency": "Pression en zone de crise", "emergency_symptom": "Symptôme potentiellement grave", "urgent_symptom": "Symptôme nécessitant une évaluation rapide", "low_wellbeing": "Baisse combinée de l'énergie, de l'humeur ou de la récupération"
+  },
+  "therapy": {
+    "title": "Passeport hormonal", "add": "Ajouter un traitement", "empty": "Aucun traitement enregistré.", "name": "Substance ou médicament", "name_placeholder": "Ex. : testostérone prescrite", "category": "Catégorie",
+    "category_testosterone": "Testostérone", "category_anabolic_androgenic_steroid": "Stéroïde anabolisant androgène", "category_supporting_medication": "Médicament associé", "category_other": "Autre",
+    "route": "Voie", "route_injectable": "Injectable", "route_transdermal": "Transdermique", "route_oral": "Orale", "route_implant": "Implant", "route_nasal": "Nasale", "route_other": "Autre",
+    "dose": "Dose déclarée", "unit": "Unité", "frequency": "Fréquence prescrite ou déclarée", "frequency_placeholder": "Ex. : selon l'ordonnance", "prescribed": "Prescrit par un professionnel habilité", "started_on": "Début", "notes": "Notes", "save": "Enregistrer le traitement", "archive": "Terminer l'enregistrement", "record_disclaimer": "Les valeurs sont uniquement déclaratives. Apex ne calcule ni ne recommande de doses."
+  },
+  "checkin": {
+    "title": "Suivi de sécurité", "subtitle": "Moins d'une minute pour repérer les changements importants.", "date": "Date", "energy": "Énergie", "mood": "Humeur", "libido": "Libido", "sleep": "Qualité du sommeil", "recovery": "Récupération", "scale_low": "Très faible", "scale_high": "Très bon", "bp": "Pression artérielle", "systolic": "Systolique", "diastolic": "Diastolique", "symptoms": "Symptômes observés",
+    "symptom_chest_pain": "Douleur thoracique", "symptom_shortness_of_breath": "Essoufflement", "symptom_fainting": "Évanouissement", "symptom_neurological_symptoms": "Trouble neurologique", "symptom_severe_headache": "Céphalée intense", "symptom_unilateral_leg_swelling": "Gonflement d'une jambe", "symptom_jaundice": "Peau ou yeux jaunes", "symptom_injection_site_infection": "Possible infection du site", "symptom_severe_mood_change": "Changement sévère d'humeur", "symptom_acne": "Acné", "symptom_edema": "Rétention ou œdème", "symptom_gynecomastia": "Modification mammaire", "symptom_sexual_dysfunction": "Modification de la fonction sexuelle",
+    "notes": "Notes pour le professionnel", "notes_placeholder": "Qu'est-ce qui a changé depuis le dernier relevé ?", "save": "Enregistrer le suivi"
+  },
+  "timeline": { "title": "Chronologie", "empty": "Les suivis apparaîtront ici.", "patient": "Patient", "doctor": "Professionnel", "bp": "Pression", "symptoms": "Symptômes" },
+  "doctor": { "intro": "Données déclarées par le patient et relevés cliniques dans une même chronologie.", "not_active": "Le patient n'a pas encore activé le suivi. Vous pouvez commencer avec un consentement documenté." },
+  "common": { "saving": "Enregistrement...", "saved": "Enregistré", "cancel": "Annuler", "not_informed": "Non renseigné" }
+}

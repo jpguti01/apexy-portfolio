@@ -1,0 +1,14 @@
+.git
+.next
+.tmp
+.worktrees
+.claude
+coverage
+node_modules
+out
+playwright-report
+test-results
+tmp
+Design 2.0 Apexy
+*.log
+*.stackdump

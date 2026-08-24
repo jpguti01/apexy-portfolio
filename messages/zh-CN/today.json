@@ -1,0 +1,46 @@
+{
+  "welcome": {
+    "greetings": {
+      "early_morning": "凌晨好",
+      "morning": "早上好",
+      "afternoon": "下午好",
+      "evening": "晚上好"
+    },
+    "fallback_name": "你好",
+    "goal_label": "目标",
+    "motivational_0": "坚持，才能带来改变。",
+    "motivational_1": "小步前进，成就大成果。",
+    "motivational_2": "今天是个坚持计划的好日子。",
+    "motivational_3": "一次只做一个选择。",
+    "motivational_4": "进步就是进步，再小也算数。"
+  },
+  "streak": {
+    "current_label": "当前连续记录",
+    "day_singular": "天",
+    "day_plural": "天",
+    "record_badge": "纪录",
+    "record_label": "最佳：{count} {unit}",
+    "msg_zero": "完成今天的打卡，开启新的连续记录。",
+    "msg_record": "新纪录。继续突破极限。",
+    "msg_one_to_record": "还差 1 天就能打破你的最佳连续记录。",
+    "msg_few_to_record": "还差 {diff} 天就能打破你的最佳连续记录。",
+    "msg_streak_singular": "你已坚持计划 1 天。",
+    "msg_streak_plural": "你已坚持计划 {count} 天。"
+  },
+  "hydration": {
+    "label": "补水",
+    "goal_reached": "目标",
+    "saved": "已保存",
+    "undo_title": "撤销 +{ml}ml"
+  },
+  "daily_progress": {
+    "label": "今日进度",
+    "subtitle": "训练、饮食、饮水和打卡",
+    "rows": {
+      "workoutPct": "训练",
+      "mealsPct": "饮食",
+      "waterPct": "饮水",
+      "checkinPct": "打卡"
+    }
+  }
+}

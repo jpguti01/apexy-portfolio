@@ -1,0 +1,48 @@
+{
+  "list": {
+    "new_patient_btn": "Nuevo paciente",
+    "chip_drafts": "Borradores",
+    "badge_draft": "Borrador",
+    "badge_draft_expired": "Borrador ⚠",
+    "card_invite_sent": "Invitación enviada",
+    "card_invite_expired": "Invitación expirada"
+  },
+  "modal_create": {
+    "title": "Nuevo paciente",
+    "section_required": "Datos obligatorios",
+    "section_invite": "¿Cómo vas a invitar?",
+    "section_optional": "Detalles (opcional)",
+    "name_label": "Nombre completo",
+    "cpf_label": "CPF",
+    "cpf_invalid": "CPF inválido",
+    "phone_label": "WhatsApp (recomendado)",
+    "email_label": "Correo",
+    "rg_label": "RG",
+    "birth_date_label": "Fecha de nacimiento",
+    "goal_label": "Objetivo",
+    "observations_label": "Notas",
+    "submit": "Crear paciente",
+    "cancel": "Cancelar",
+    "error_need_invite_channel": "Completa WhatsApp o correo para enviar la invitación",
+    "error_cpf_already_active": "Este CPF ya tiene una cuenta activa. Pídele que te invite desde la app.",
+    "error_cpf_drafted_by_other": "Este paciente fue pre-registrado por otro profesional.",
+    "error_quota_exceeded": "Alcanzaste el límite de {limit} borradores por día."
+  },
+  "banner": {
+    "title_active": "Borrador — invitación enviada",
+    "title_expired": "Borrador — invitación expirada",
+    "title_claimed": "Cuenta activada el {date}",
+    "btn_copy": "Copiar",
+    "btn_whatsapp": "WhatsApp",
+    "btn_email": "Correo",
+    "btn_regenerate": "Generar nuevo enlace",
+    "copied": "Enlace copiado"
+  },
+  "delete": {
+    "menu_label": "Eliminar borrador",
+    "confirm_title": "¿Eliminar a {name}?",
+    "confirm_body": "Se eliminarán todos los datos (anamnesis, plan, entrenamiento). Esta acción no se puede deshacer.",
+    "confirm_btn": "Eliminar",
+    "cancel_btn": "Cancelar"
+  }
+}

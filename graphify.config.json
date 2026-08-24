@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "corpus": {
+    "mode": "code-only",
+    "semanticDocs": "deferred",
+    "fingerprintExcludePrefixes": [
+      ".git/",
+      ".next/",
+      ".claude/",
+      ".codex/",
+      ".vercel/",
+      "assets/",
+      "coverage/",
+      "graphify-out/",
+      "graphify.config.json",
+      "messages/",
+      "node_modules/",
+      "playwright-report/",
+      "public/",
+      "scripts/apex-knowledge-eval-cases.json",
+      "scripts/graphify-",
+      "supabase/.temp/",
+      "test-results/",
+      "tmp/"
+    ]
+  },
+  "targetCommunities": {
+    "min": 450,
+    "ideal": 600,
+    "max": 700
+  },
+  "resolutionCandidates": [0.35, 0.4, 0.5, 0.65, 0.8, 1.0],
+  "visualization": {
+    "aggregateNodeLimit": 5000,
+    "mapNodeLimit": 5000,
+    "planetAtlasNodeLimit": 5000,
+    "fullNodeLimit": 20000
+  },
+  "performanceBudgets": {
+    "hubLoadMs": 5000,
+    "aggregateInteractiveMs": 12000,
+    "mapInteractiveMs": 20000,
+    "fullInteractiveMs": 45000,
+    "eventLoopProbeMs": 2000,
+    "maxBrowserErrors": 0,
+    "maxHeapMb": 900
+  },
+  "vendor": {
+    "visNetworkUrl": "https://unpkg.com/vis-network@9.1.6/standalone/umd/vis-network.min.js"
+  }
+}

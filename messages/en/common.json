@@ -1,0 +1,28 @@
+{
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "loading": "Loading..."
+  },
+  "errors": {
+    "generic": "Something went wrong. Try again.",
+    "network": "No connection. Check your internet.",
+    "session_expired": "Your session expired. Please log in again.",
+    "validation_required": "Required field.",
+    "validation_email": "Invalid email."
+  },
+  "cookie_consent": {
+    "aria_label": "Cookie preferences",
+    "title": "Cookies under your control",
+    "description": "We use necessary cookies for login and preferences. Optional analytics are enabled only with your permission.",
+    "necessary_only": "Necessary only",
+    "allow_analytics": "Allow analytics"
+  }
+}

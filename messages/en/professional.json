@@ -1,0 +1,51 @@
+{
+  "plans": {
+    "page_title": "My plan",
+    "page_intro": "Compare plans, calculate your price and discover the Apex Rewards loyalty program.",
+    "current_plan": "Current plan",
+    "current_plan_admin": "Current plan (admin)",
+    "since": "Since {date}",
+    "valid_until": "Valid until {date}",
+    "history": "History",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "free_months": "2 months free",
+    "guarantee": "7-day guarantee",
+    "cancel_anytime": "Cancel in one click, no penalty",
+    "rewards_all_plans": "Apex Rewards on every plan",
+    "payment_note": "Pay by PIX, bank slip or card. Cancel anytime, with no commitment.",
+    "current_badge": "Current plan",
+    "per_month": "/month",
+    "forever": "forever",
+    "billed_yearly": "{price} billed yearly",
+    "billed_monthly": "billed monthly",
+    "saving_yearly": "Save {amount}/year vs. monthly",
+    "checkout_brazil": "Brazil checkout: {price}",
+    "per_seat": "+ {price}/month per {label} above {included}",
+    "open": "open",
+    "you_are_here": "You are here",
+    "upgrade": "Upgrade",
+    "included": "Already included",
+    "catalog": {
+      "free": {
+        "tagline": "Start at no cost",
+        "description": "See your first patients without a monthly fee. Everything you need to get started.",
+        "features": {
+          "patients": "Up to 5 active patients", "appointments": "Up to 20 appointments per month", "schedule": "Basic calendar", "prescriptions": "Nutrition and workout prescriptions", "taco": "TACO library (generic foods)", "apex": "Apex Clinical (basic access)", "payment": "Manual PIX payments", "rewards": "Apex Rewards: 1x points"
+        },
+        "actions": { "patients": "view patients", "appointments": "open calendar", "rewards": "open rewards" },
+        "limitations": { "brands": "No Brazilian brand catalog", "csv": "No bulk CSV import", "branding": "No custom branding", "team": "No multiple professionals" }
+      },
+      "pro": {
+        "tagline": "For solo dietitians", "description": "Everything in Free with scale and productivity. It pays for itself in 1-2 extra appointments a month.", "badge": "Most popular",
+        "features": { "patients": "Unlimited patients", "appointments": "Unlimited appointments", "schedule": "Calendar with blocks and rules", "brands": "Brazilian brand catalog", "own_brands": "Unlimited custom brands", "csv": "CSV import (up to 500 foods at a time)", "apex": "Apex Clinical (expanded access)", "reports": "Patient progress reports", "payment": "AbacatePay integrated payments (automatic PIX)", "rewards": "Apex Rewards: 1.5x points" },
+        "actions": { "reports": "view progress", "rewards": "open rewards" }
+      },
+      "master": {
+        "tagline": "For clinics and teams", "description": "Everything in Pro with complete automation, branding and multiple professionals.", "seat_label": "additional professional",
+        "features": { "professionals": "Up to 3 professionals included", "branding": "Custom branding in plans", "apex": "Apex Clinical (full access)", "whatsapp": "Dedicated WhatsApp (Evolution API)", "crm": "Full CRM and Apex CRM mode", "support": "Priority support (up to 4h)", "webhooks": "Webhooks for custom integrations", "onboarding": "Guided onboarding", "rewards": "Apex Rewards: 2x points and Platinum perks" },
+        "actions": { "branding": "edit brand", "whatsapp": "configure", "webhooks": "open webhooks", "rewards": "open rewards" }
+      }
+    }
+  }
+}

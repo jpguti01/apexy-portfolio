@@ -1,0 +1,37 @@
+# Generated outputs and dependency trees
+graphify-out/
+.claude/
+.codex/
+.vercel/
+node_modules/
+.next/
+coverage/
+playwright-report/
+test-results/
+blob-report/
+tmp/
+
+# Binary and presentation assets do not add useful code relationships
+public/
+assets/
+messages/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.ico
+*.mp3
+*.mp4
+*.glb
+
+# Large generated or operational datasets
+package-lock.json
+graphify.config.json
+scripts/_enrich-logs/
+scripts/graphify-*
+scripts/apex-knowledge-eval-cases.json
+scripts/exercises/exercises-catalog.csv
+supabase/.temp/
+supabase/migrations/_chunks/
+docs/superpowers/

@@ -1,0 +1,5 @@
+export const APPOINTMENT_REMINDER_NOTIFICATION_TYPE = 'appointment_reminder' as const;
+
+export const APPOINTMENT_REMINDER_NOTIFICATION_TYPES = [
+  APPOINTMENT_REMINDER_NOTIFICATION_TYPE,
+] as const;

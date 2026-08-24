@@ -1,0 +1,22 @@
+{
+  "modes": {
+    "header": "智能体模式",
+    "patient": {
+      "label": "用户",
+      "description": "营养计划、训练、问诊记录、身体成分"
+    },
+    "lead": {
+      "label": "潜在客户",
+      "description": "获客、资质评估、WhatsApp 触达"
+    },
+    "cfo": {
+      "label": "财务",
+      "description": "账单、收入概览、退款建议"
+    },
+    "autofill": {
+      "label": "快速录入",
+      "description": "从原始文本创建用户或预约"
+    }
+  },
+  "coming_soon": "敬请期待"
+}

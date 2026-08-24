@@ -1,0 +1,118 @@
+{
+  "page_title": "Mon Compte",
+  "subtitle": "Gérez votre profil, vos préférences et votre plan.",
+  "help_section": "Aide",
+  "avatar": {
+    "default_name": "Votre Nom",
+    "uploading": "Envoi de la photo…",
+    "upload_failed": "Échec de l'envoi de la photo. Réessayez.",
+    "upload_save_failed": "Photo envoyée, mais impossible de l'enregistrer sur votre profil.",
+    "alt": "Avatar"
+  },
+  "plan_label": {
+    "free": "PLAN FREE",
+    "pro": "PRO",
+    "master": "MASTER"
+  },
+  "personal": {
+    "section": "Informations personnelles",
+    "name_label": "Nom complet",
+    "name_placeholder": "Votre nom",
+    "email_label": "E-mail",
+    "phone_label": "Téléphone",
+    "phone_placeholder": "(11) 99999-9999",
+    "birth_label": "Date de naissance",
+    "goal_label": "Objectif",
+    "goal_placeholder": "Ex : Hypertrophie"
+  },
+  "plans": {
+    "section": "Plan & Abonnement",
+    "current": "PLAN ACTUEL",
+    "included_in_master": "INCLUS DANS MASTER",
+    "upgrade_cta": "Passer à un plan supérieur",
+    "free": {
+      "title": "Free",
+      "tagline": "Check-in, alimentation et entraînement de base. Créez vos propres plans.",
+      "perks": {
+        "checkin": "Check-in quotidien",
+        "diet_auto": "Plan alimentaire généré automatiquement",
+        "workout_auto": "Programme d'entraînement généré automatiquement",
+        "chat_ai": "Chat avec l'IA Apex"
+      }
+    },
+    "pro": {
+      "title": "Pro",
+      "tagline": "Plan élaboré par un spécialiste avec un suivi professionnel.",
+      "perks": {
+        "all_free": "Tout ce qui est inclus dans Free",
+        "diet_pro": "Plan nutritionnel professionnel",
+        "workout_pro": "Programme d'entraînement professionnel",
+        "export_html": "Exporter le plan en HTML",
+        "priority_support": "Assistance prioritaire"
+      }
+    },
+    "master": {
+      "title": "Master",
+      "tagline": "Accompagnement humain direct et consultation en présentiel.",
+      "perks": {
+        "all_pro": "Tout ce qui est inclus dans Pro",
+        "in_person": "Consultation en présentiel",
+        "whatsapp_group": "Groupe WhatsApp exclusif",
+        "direct_specialist": "Assistance directe d'un spécialiste",
+        "chat_unlimited": "Chat avec l'IA Apex illimité"
+      }
+    }
+  },
+  "notifications": {
+    "section": "Notifications & Communication",
+    "push_title": "Notifications push",
+    "push_subtitle": "Rappels de check-in et d'entraînement dans votre navigateur",
+    "email_title": "E-mail",
+    "email_subtitle": "Récapitulatif hebdomadaire des progrès et actualités",
+    "whatsapp_title": "WhatsApp (Apex)",
+    "whatsapp_subtitle": "Recevez les check-ins et les réponses par WhatsApp"
+  },
+  "haptics": {
+    "section": "Sons & Retour haptique",
+    "sound_title": "Sons de réussite",
+    "sound_subtitle": "Jouer un son lorsque vous débloquez des réussites",
+    "vibration_title": "Vibration",
+    "vibration_subtitle": "Vibrer lorsque vous débloquez des réussites"
+  },
+  "privacy": {
+    "section": "Confidentialité & Sécurité",
+    "policy_title": "Politique de confidentialité",
+    "policy_subtitle": "Comment nous traitons vos données (LGPD)",
+    "memory_title": "Mémoire d'Apex",
+    "memory_subtitle": "Consultez et effacez ce qu'Apex sait sur vous",
+    "consents_title": "Confidentialité & Consentements",
+    "consents_subtitle": "Gérez et révoquez vos consentements (LGPD)",
+    "export_title": "Exporter mes données",
+    "export_subtitle": "Téléchargez un fichier contenant tout votre historique (LGPD)",
+    "export_failed": "Impossible de générer l'export. Réessayez.",
+    "export_error": "Erreur de connexion. Réessayez.",
+    "delete_title": "Supprimer mon compte",
+    "delete_subtitle": "Supprimé définitivement après 30 jours (LGPD)"
+  },
+  "delete_modal": {
+    "title": "Supprimer le compte",
+    "body": "Votre compte entrera dans une <strong>période d'attente de 30 jours</strong> avant sa suppression définitive. Pendant ce temps, vous ne pourrez pas vous connecter et vos données personnelles (nom, téléphone, CPF) seront anonymisées immédiatement.",
+    "active_subscription_title": "Vous avez un plan {tier} actif",
+    "active_subscription_body": "Votre abonnement reste valide jusqu'au {date}. Aucun remboursement n'est prévu si vous supprimez votre compte maintenant.",
+    "revert_hint": "Pour annuler dans les 30 jours, contactez <a>privacidade@apexy.app</a>.",
+    "confirm_label": "Tapez <b>SUPPRIMER</b> pour confirmer :",
+    "confirm_keyword": "SUPPRIMER",
+    "cancel": "Annuler",
+    "confirm": "Supprimer définitivement",
+    "deleting": "Suppression…",
+    "default_error": "Échec de la suppression du compte.",
+    "connection_error": "Erreur de connexion. Réessayez."
+  },
+  "actions": {
+    "save": "Enregistrer les modifications",
+    "saving": "Enregistrement...",
+    "saved": "Enregistré !",
+    "save_error": "Erreur lors de l'enregistrement. Réessayez.",
+    "logout": "Se déconnecter"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "page": {
+    "title": "Medizinbereich",
+    "subtitle": "Assistierte Begegnung, klinische Sicherheit, Behandlungsplan und Interoperabilität in einem prüfbaren Ablauf.",
+    "patient_records": "Akten öffnen"
+  },
+  "access": {
+    "title": "Medizinbereich",
+    "subtitle": "Modul nur für Ärzte und autorisierte Administratoren.",
+    "card_title": "Geschützter klinischer Zugriff",
+    "card_body": "Dieses Modul organisiert sensible Gesundheitsdaten und klinische Entscheidungsunterstützung. Validieren Sie zur Freigabe das Berufsprofil und legen Sie die Fachrichtung Arzt fest.",
+    "cta": "Berufsprofil prüfen"
+  },
+  "empty": {
+    "title": "Keine Patienten verknüpft",
+    "body": "Die medizinische Zentrale erscheint, sobald Patienten mit dem Arzt verknüpft sind. Legen Sie einen Patienten an oder laden Sie ihn ein, um Begegnung, Timeline und Behandlungsplan zu starten.",
+    "cta": "Zu Patienten"
+  },
+  "fallback": {
+    "patient": "Patient"
+  },
+  "patients": {
+    "search": "Patient suchen...",
+    "no_goal": "Kein Ziel erfasst",
+    "completeness": "{value}% vollständig",
+    "alerts": "{count, plural, one {# Warnung} other {# Warnungen}}"
+  },
+  "cohort": {
+    "title": "Klinische Kohorte",
+    "patients": "Patienten",
+    "high_risk": "Hohes Risiko",
+    "completeness": "Vollständigkeit",
+    "reconciliation": "Abgleich"
+  },
+  "patient_meta": {
+    "age": "{value} Jahre",
+    "sex": "Geschlecht: {value}",
+    "last_activity": "Letzte Aktivität: {date}",
+    "sex_values": {
+      "male": "Männlich",
+      "female": "Weiblich",
+      "other": "Andere"
+    }
+  },
+  "actions": {
+    "copied": "Kopiert",
+    "copy_packet": "Klinisches Paket kopieren",
+    "open_record": "Akte öffnen"
+  },
+  "tabs": {
+    "encounter": "Begegnung",
+    "timeline": "Timeline",
+    "safety": "Sicherheit",
+    "carePlan": "CarePlan",
+    "interoperability": "FHIR/RNDS",
+    "outcomes": "Outcomes"
+  },
+  "encounter": {
+    "kicker": "Assistierte Begegnung",
+    "title": "Prüfbarer Behandlungsentwurf",
+    "body": "KI unterstützt die Dokumentation. Nichts wird ohne ärztliche Prüfung und Freigabe übernommen.",
+    "consent": {
+      "title": "Einwilligung erfasst",
+      "body": "Patient über Behandlungszweck, sensible Daten und menschliche Prüfung informiert."
+    },
+    "minimum": {
+      "title": "Erforderliches Minimum",
+      "body": "Nur für diese Begegnung nützliche Daten gelangen in das klinische Paket."
+    },
+    "free_note_label": "Freie Notiz",
+    "free_note_placeholder": "Beobachtungen, Zusammenfassung oder Punkte einfügen, die der Arzt berücksichtigen möchte..."
+  },
+  "soap": {
+    "sections": {
+      "subjective": "Subjektiv",
+      "objective": "Objektiv",
+      "assessment": "Beurteilung",
+      "plan": "Plan"
+    },
+    "reviewed": "Geprüft",
+    "generated": {
+      "goal": "Angegebenes Ziel: {goal}",
+      "no_goal": "Ziel noch nicht erfasst.",
+      "free_note": "Begegnungsnotiz: {note}",
+      "no_free_note": "Keine freie Notiz hinzugefügt.",
+      "weight": "Aktuelles Gewicht: {value} kg.",
+      "no_weight": "Aktuelles Gewicht fehlt.",
+      "height": "Erfasste Größe: {value} cm.",
+      "no_height": "Größe fehlt.",
+      "latest_exam": "Letztes Labor am {date}, mit {count, plural, one {# Marker} other {# Markern}}.",
+      "no_exam": "Kein Labor erfasst.",
+      "alerts": "{count, plural, one {# klinische Warnung braucht} other {# klinische Warnungen brauchen}} Prüfung vor Signatur.",
+      "no_alerts": "Keine deterministische Warnung aus verfügbaren Daten.",
+      "completeness_low": "Klinische Vollständigkeit {value}%; Lücken vor Abschluss prüfen.",
+      "completeness_ok": "Klinische Vollständigkeit {value}%; ärztliche Prüfung beibehalten.",
+      "plan_reconcile": "Medikamente, Allergien, neue Symptome und Datenquelle bestätigen.",
+      "plan_alerts": "Jede Warnung mit klinischer Begründung freigeben oder verwerfen.",
+      "plan_care": "Gemeinsamen Plan mit Verantwortlichen, Fristen und patientensichtbaren Anweisungen aktualisieren.",
+      "plan_summary": "Bei Interoperabilität nur die minimal nötige Zusammenfassung exportieren."
+    }
+  },
+  "signoff": {
+    "title": "Vor Signatur",
+    "consent": "Einwilligung und Zweck geprüft",
+    "minimum": "Datenminimierung geprüft",
+    "review": "SOAP vollständig geprüft",
+    "alerts": "Warnungen bewertet",
+    "password_label": "Aktuelles Passwort",
+    "password_placeholder": "Passwort zum Signieren eingeben",
+    "ready_button": "Signieren und erfassen",
+    "signing": "Signieren...",
+    "ready_state": "Begegnung signiert. Eintrag #{id} · Hash {hash}.",
+    "errors": {
+      "invalid_password": "Das aktuelle Passwort ist falsch. Die Signatur wurde nicht erfasst.",
+      "medical_specialty_required": "Nur medizinische Profile können klinische Begegnungen signieren.",
+      "patient_not_found": "Patient nicht gefunden oder nicht diesem Arzt zugeordnet.",
+      "invalid_body": "Prüfen Sie Einwilligung, SOAP und Passwort vor dem Signieren.",
+      "sign_failed": "Signieren ist derzeit nicht möglich. Bitte erneut versuchen."
+    }
+  },
+  "signed_history": {
+    "title": "Klinische Signaturen",
+    "empty": "Noch keine signierte Begegnung.",
+    "status": {
+      "signed": "Signiert",
+      "other": "Andere"
+    }
+  },
+  "guardrails": {
+    "title": "Klinische Leitplanken",
+    "human_review": "Keine KI-Ausgabe wird ohne ausdrückliche ärztliche Freigabe Teil der Akte.",
+    "no_training": "Identifizierbare Daten werden standardmäßig nicht zum Training genutzt.",
+    "provenance": "Eingaben, Regeln, Version und Quelle bleiben auditierbar.",
+    "reauth": "Signatur, Export und Massenzugriff sollten erneute Authentifizierung erfordern."
+  },
+  "severity": {
+    "critical": "Kritisch",
+    "high": "Hoch",
+    "medium": "Mittel",
+    "low": "Niedrig"
+  },
+  "timeline": {
+    "title": "Klinische Timeline",
+    "body": "Ereignisse trennen Quelle, Verifikation und Prüfung, damit Patientendaten nicht mit Fachbefunden vermischt werden.",
+    "types": {
+      "encounter": "Begegnung",
+      "lab": "Labor",
+      "measurement": "Messung",
+      "hormone": "Hormonal",
+      "safety": "Sicherheit"
+    },
+    "sources": {
+      "professional": "Fachperson",
+      "patient": "Patient",
+      "device": "Gerät",
+      "system": "System"
+    },
+    "verified": "Verifiziert",
+    "needs_review": "Prüfen",
+    "titles": {
+      "anamnese": "Anamnese",
+      "lab_exam": "Laborbefund",
+      "checkin": "Check-in",
+      "signed_encounter": "Signierte klinische Begegnung",
+      "no_hormone_use": "Keine Hormonverwendung erklärt",
+      "trt_prescribed": "Verordnete TRT",
+      "aas_harm_reduction": "Erklärte Anabolika-Nutzung",
+      "missingMedicationReconciliation": "Medikationsabgleich ausstehend",
+      "missingAllergyReview": "Allergieprüfung ausstehend",
+      "hormoneMonitoringOverdue": "Hormonmonitoring überfällig",
+      "labUnitReview": "Laboreinheiten prüfen",
+      "rapidWeightShift": "Schnelle Gewichtsänderung",
+      "elevatedRestingHeartRate": "Erhöhter Ruhepuls",
+      "lowSleepPattern": "Niedriges Schlafmuster"
+    }
+  },
+  "safety": {
+    "title": "Abgleich und Sicherheit",
+    "body": "Deterministische Warnungen zeigen Eingaben, Regelversion und Prüfgrund. Sie sind weder Diagnose noch Verordnung.",
+    "empty": "Keine aktive Warnung für verfügbare Daten. Medikamente, Allergien und klinischen Kontext dennoch bestätigen.",
+    "inputs": "Genutzte Eingaben"
+  },
+  "alerts": {
+    "missingMedicationReconciliation": {
+      "title": "Medikamente nicht abgeglichen",
+      "body": "Die Medikamentenliste fehlt oder ist unvollständig. Aktive Nutzung, Indikation, Verordner, Beginn, Adhärenz und Nebenwirkungen bestätigen."
+    },
+    "missingAllergyReview": {
+      "title": "Allergien nicht geprüft",
+      "body": "Allergieinformationen fehlen. Allergien, Unverträglichkeiten und relevante Reaktionen vor jeder Maßnahme bestätigen."
+    },
+    "hormoneMonitoringOverdue": {
+      "title": "Hormonmonitoring ausstehend",
+      "body": "Es besteht eine erklärte Hormonbegleitung ohne ausreichend aktuelle Laborwerte. Sicherheit, Symptome und ärztlichen Bewertungsbedarf prüfen."
+    },
+    "labUnitReview": {
+      "title": "Einheiten oder Referenzen unvollständig",
+      "body": "Mindestens ein Labormarker hat keine Einheit oder Referenzspanne. Vor Trendinterpretation korrigieren."
+    },
+    "rapidWeightShift": {
+      "title": "Schnelle Gewichtsänderung",
+      "body": "Das Gewicht hat sich im letzten Zeitraum relevant verändert. Hydration, Adhärenz, Symptome und Kontext prüfen."
+    },
+    "elevatedRestingHeartRate": {
+      "title": "Erhöhter Ruhepuls",
+      "body": "Der letzte Check-in zeigte einen erhöhten Ruhepuls. Messung, Symptome und Bewertungsbedarf bestätigen."
+    },
+    "lowSleepPattern": {
+      "title": "Wiederholt wenig Schlaf",
+      "body": "Der aktuelle Schlafdurchschnitt ist niedrig. Erholung, Stress, Adhärenz und klinische Auswirkungen prüfen."
+    }
+  },
+  "carePlan": {
+    "title": "Gemeinsamer Behandlungsplan",
+    "body": "Entwurfsmodell nach FHIR CarePlan mit explizitem Umfang je Fachperson.",
+    "tasks": {
+      "clinical-review": "Ärztliche Prüfung",
+      "nutrition-scope": "Ernährungsumfang",
+      "training-scope": "Trainingsumfang",
+      "patient-summary": "Patientenzusammenfassung"
+    },
+    "taskBodies": {
+      "clinical-review": "Warnungen, kritische Daten, Medikamente, Allergien und Überweisungsbedarf prüfen.",
+      "nutrition-scope": "Festlegen, was die Ernährungsfachkraft sehen und anpassen darf, ohne unnötige Daten offenzulegen.",
+      "training-scope": "Training durch Kontraindikationen, Symptome und freigegebene klinische Hinweise begrenzen.",
+      "patient-summary": "Verständliche Version ohne interne Begriffe oder unnötige Daten senden."
+    },
+    "owners": {
+      "physician": "Arzt",
+      "nutritionist": "Ernährungsfachkraft",
+      "trainer": "Trainer",
+      "patient": "Patient",
+      "team": "Team"
+    },
+    "status": {
+      "draft": "Entwurf",
+      "planned": "Geplant",
+      "active": "Aktiv",
+      "blocked": "Blockiert"
+    },
+    "goals": {
+      "no_goal": "Klinisches Ziel noch nicht erfasst",
+      "provenance": "Längsschnittakte mit Datenherkunft pflegen.",
+      "scope": "Teamzugriff nach minimal nötigen Daten koordinieren."
+    }
+  },
+  "fhir": {
+    "title": "Apexy CarePlan - {name}",
+    "title_short": "FHIR-Vorschau",
+    "body": "Interne Vorschau für künftigen Export. Der RNDS-Konnektor muss Profile, Einwilligung, Provenienz und Homologation vor echter Übermittlung validieren."
+  },
+  "rnds": {
+    "title": "RNDS-Checkliste",
+    "items": {
+      "fhir_boundary": "Interne FHIR-Grenze vor externer Integration",
+      "provenance": "Provenienz und Autor erhalten",
+      "minimum": "Minimal notwendige Zusammenfassung",
+      "homologation": "RNDS-Homologation ausstehend"
+    }
+  },
+  "outcomes": {
+    "title": "Outcomes und Qualität",
+    "body": "Aggregierte Kennzahlen für klinisches Management, mit Datenminimierung und ohne individuelle Details.",
+    "patients": "Begleitete Patienten",
+    "high_risk": "Hochrisikofälle",
+    "avg_completeness": "Durchschnittliche Vollständigkeit",
+    "hormone_monitoring": "Hormonmonitoring"
+  }
+}

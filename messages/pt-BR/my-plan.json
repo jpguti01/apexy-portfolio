@@ -1,0 +1,15 @@
+{
+  "tabs": {
+    "summary": "Resumo",
+    "diet": "Dieta",
+    "workout": "Treino"
+  },
+  "diet": {
+    "empty_title": "Seu plano alimentar ainda não foi cadastrado",
+    "empty_hint": "Aguarde o nutricionista montar seu plano após a próxima consulta."
+  },
+  "workout": {
+    "empty_title": "Você ainda não tem um plano de treino",
+    "empty_hint": "Seu personal ou médico cadastra a divisão semanal aqui."
+  }
+}

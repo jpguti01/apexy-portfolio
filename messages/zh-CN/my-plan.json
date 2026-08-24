@@ -1,0 +1,15 @@
+{
+  "tabs": {
+    "summary": "概览",
+    "diet": "饮食",
+    "workout": "训练"
+  },
+  "diet": {
+    "empty_title": "你的饮食计划尚未设置",
+    "empty_hint": "请等待营养师在下次预约后为你制定计划。"
+  },
+  "workout": {
+    "empty_title": "你还没有训练计划",
+    "empty_hint": "你的私人教练或医生会在这里登记每周的训练安排。"
+  }
+}

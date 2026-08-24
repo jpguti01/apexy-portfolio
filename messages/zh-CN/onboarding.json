@@ -1,0 +1,447 @@
+{
+  "shell": {
+    "back_aria": "返回"
+  },
+  "consent": {
+    "title": "开始之前",
+    "subtitle": "我们需要你的同意才能收集健康数据",
+    "intro": "为了生成你的个性化饮食计划，我们将收集：",
+    "items": {
+      "physical": "身体数据：性别、体重、身高、年龄",
+      "activity": "活动水平和目标",
+      "restrictions": "饮食限制"
+    },
+    "lgpd_notice": "你的数据受巴西 LGPD 法律保护，仅用于个性化你的体验。",
+    "agree_prefix": "我已阅读并同意",
+    "privacy_link": "隐私政策",
+    "submit": "接受并继续",
+    "saving": "正在记录同意...",
+    "save_error": "无法记录你的同意，请重试。"
+  },
+  "nickname": {
+    "title": "我们该怎么称呼你？",
+    "subtitle": "我们想让你的体验更加个性化。",
+    "placeholder": "你的昵称",
+    "submit": "继续",
+    "skip": "跳过"
+  },
+  "age": {
+    "title": "你今年多大？",
+    "submit": "继续",
+    "suffix": "岁",
+    "picker_label": "选择年龄",
+    "tooltip_trigger": "我们如何使用你的年龄",
+    "tooltip_title": "为什么年龄很重要",
+    "tooltip_body": "年龄会影响热量和蛋白质需求的计算。30 岁之后，基础代谢平均每十年下降约 2%。你的营养师会用这个数据来根据你的人生阶段调整建议。",
+    "tooltip_close": "关闭"
+  },
+  "weight": {
+    "title": "你目前的体重是多少？",
+    "submit": "继续",
+    "picker_label": "选择当前体重",
+    "bmi_label": "你的 BMI"
+  },
+  "height": {
+    "title": "你的身高是多少？",
+    "submit": "继续",
+    "picker_label": "选择身高（厘米）"
+  },
+  "sex": {
+    "title": "你的生理性别是？",
+    "subtitle": "我们用它来计算你的能量需求。",
+    "male": "男性",
+    "female": "女性",
+    "tooltip_trigger": "为什么需要这个？",
+    "tooltip_title": "关于此项",
+    "tooltip_body": "生理性别用于更精确地计算你的热量需求。在身高、体重和年龄相同的成年人中，男性和女性的基础代谢平均相差约 10%。你之后可以在“我的账户 → 资料”中更新此项。Apex 尊重性别认同 — 此项仅用于代谢计算。",
+    "tooltip_close": "关闭"
+  },
+  "goal": {
+    "title": "你的主要目标",
+    "subtitle": "之后如有需要我们可以再做调整",
+    "submit": "继续",
+    "motivation_label": "是什么在激励你？（可选）",
+    "motivation_placeholder": "例如：我想穿上我的婚纱",
+    "options": {
+      "cutting": {
+        "label": "减脂",
+        "tagline": "减脂期",
+        "description": "在可控的热量缺口下减少体脂，同时保留肌肉量。"
+      },
+      "bulking": {
+        "label": "增肌",
+        "tagline": "增肌期",
+        "description": "在热量盈余下增长肌肉，注重蛋白质摄入和持续训练。"
+      },
+      "maintenance": {
+        "label": "保持体重",
+        "tagline": "维持期",
+        "description": "稳定当前体重，改善身体成分和整体健康。"
+      },
+      "recomposition": {
+        "label": "身体重塑",
+        "tagline": "重塑期",
+        "description": "在轻微缺口和高蛋白下同时减脂和增肌。"
+      },
+      "food_reeducation": {
+        "label": "饮食习惯重塑",
+        "tagline": "习惯",
+        "description": "建立可持续的饮食节奏，改善选择和份量，不采用极端限制。"
+      }
+    }
+  },
+  "activity": {
+    "title": "你的活动习惯如何？",
+    "subtitle": "这有助于校准你的每日目标",
+    "submit": "继续",
+    "options": {
+      "sedentary": {
+        "label": "久坐",
+        "context": "一天中大部分时间都坐着（如开发者、银行柜员、收银员）"
+      },
+      "light": {
+        "label": "轻度",
+        "context": "一天中大部分时间站立（如教师、销售员、牙医）"
+      },
+      "moderate": {
+        "label": "中度",
+        "context": "经常有身体活动（如服务员、快递员、护士）"
+      },
+      "intense": {
+        "label": "高强度",
+        "context": "繁重的体力劳动（如建筑、园艺）"
+      },
+      "athlete": {
+        "label": "运动员",
+        "context": "每天认真训练（业余/职业运动员）"
+      }
+    }
+  },
+  "restrictions": {
+    "title": "就快好了",
+    "subtitle": "构建你的计划前的最后几项信息",
+    "submit": "继续",
+    "info": "你可以选择任意多个选项。填写越完整，AI 越能精准调整你的饮食和训练，你的专家在审核计划时掌握的信息也越多。一切之后都可以修改。",
+    "search_placeholder": "搜索病症、过敏或偏好",
+    "summary_label": "你的健康档案",
+    "items_selected_singular": "项已选择",
+    "items_selected_plural": "项已选择",
+    "phone_label": "电话（WhatsApp）",
+    "phone_placeholder": "(11) 98765-4321",
+    "phone_hint": "用于 WhatsApp 打卡和重要提醒。可选。",
+    "whatsapp_opt_in": "通过 WhatsApp 发送两份计划",
+    "whatsapp_opt_in_hint": "你将收到一条消息和两份 Apexy PDF，之后可以关闭通知。"
+  },
+  "starter_profile": {
+    "title": "设定你的第一个月",
+    "subtitle": "请选择真实经验、每周可训练天数和训练地点。",
+    "submit": "继续",
+    "training_label": "训练经验",
+    "nutrition_label": "饮食规划经验",
+    "days_label": "每周训练天数",
+    "days_suffix": "天/周",
+    "days_decrease": "减少天数",
+    "days_increase": "增加天数",
+    "environment_label": "训练环境",
+    "environments": {
+      "bodyweight": "居家，无器械",
+      "home_basic": "居家，基础器械",
+      "gym": "健身房"
+    },
+    "training": {
+      "level_1": {
+        "name": "基础入门",
+        "description": "刚开始或重新开始。"
+      },
+      "level_2": {
+        "name": "基础阶段",
+        "description": "已经训练数月。"
+      },
+      "level_3": {
+        "name": "进阶阶段",
+        "description": "已有稳定训练习惯。"
+      },
+      "level_4": {
+        "name": "表现阶段",
+        "description": "会控制负重和强度。"
+      },
+      "level_5": {
+        "name": "高级阶段",
+        "description": "已有多年训练经验。"
+      }
+    },
+    "nutrition": {
+      "level_1": {
+        "name": "核心基础",
+        "description": "需要先整理基础习惯。"
+      },
+      "level_2": {
+        "name": "结构阶段",
+        "description": "有时会按时进餐。"
+      },
+      "level_3": {
+        "name": "稳定阶段",
+        "description": "会规划大部分一周饮食。"
+      },
+      "level_4": {
+        "name": "策略阶段",
+        "description": "了解份量和宏量营养。"
+      },
+      "level_5": {
+        "name": "精细阶段",
+        "description": "已经记录数据并做调整。"
+      }
+    }
+  },
+  "target": {
+    "title": "你的目标是什么？",
+    "subtitle": "我们会根据你的目标制定一个切合实际的预测。",
+    "submit": "继续",
+    "weight_label": "目标体重",
+    "weight_picker_label": "选择目标体重",
+    "in_label": "在",
+    "weeks_picker_label": "选择以周为单位的时间范围",
+    "weeks_suffix": "周"
+  },
+  "generating": {
+    "eyebrow": "正在创建你的第一个计划",
+    "title": "把你的回答变成可执行的起点。",
+    "subtitle": "我们正在将你的回答与切合实际的训练和营养目标进行比对。",
+    "signal_label": "计划信号",
+    "progress_label": "计划组装中",
+    "stages": {
+      "stage_0": "正在分析身体成分",
+      "stage_1": "正在校准目标和安全节奏",
+      "stage_2": "正在构建饮食计划",
+      "stage_3": "正在准备你的体验"
+    },
+    "error_title": "哎呀，出错了",
+    "error_body": "The plans could not finish now. Access can be unlocked and generation will be saved to retry inside the app.",
+    "access_error": "Access could not be unlocked now. Try again in a few seconds.",
+    "continue_app": "Enter app and generate later",
+    "continuing_app": "Unlocking access...",
+    "retry": "重试"
+  },
+  "body_focus": {
+    "title": "我们从哪里开始？",
+    "subtitle": "你想训练哪块肌肉？点击身体区域或选择全身。",
+    "submit": "继续"
+  },
+  "somatotype": {
+    "title": "你的体型是哪种？",
+    "subtitle": "选择最像你的那个。这不是诊断 — 只是帮助校准计划。",
+    "submit": "继续",
+    "options": {
+      "ectomorph": {
+        "label": "外胚型",
+        "tagline": "瘦长型",
+        "description": "天生偏瘦，骨架纤细，代谢快。线条容易显现，增量是难点。",
+        "trait_0": "肩膀较窄",
+        "trait_1": "腰围纤细",
+        "trait_2": "难以增重"
+      },
+      "mesomorph": {
+        "label": "中胚型",
+        "tagline": "运动型",
+        "description": "V 字形身材，容易增肌。对训练和饮食调整反应迅速。",
+        "trait_0": "肩膀宽阔",
+        "trait_1": "腰围纤细",
+        "trait_2": "容易增肌"
+      },
+      "endomorph": {
+        "label": "内胚型",
+        "tagline": "壮硕型",
+        "description": "体格更大、更圆润。力量增长快，需要留意体脂率。",
+        "trait_0": "躯干较宽",
+        "trait_1": "臀部宽阔",
+        "trait_2": "更容易堆积脂肪"
+      }
+    }
+  },
+  "yes_no": {
+    "yes": "是",
+    "no": "否"
+  },
+  "disclaimer": {
+    "title": "一个重要提示",
+    "submit": "明白了，生成我的计划",
+    "heading": "生成的计划是基于 AI 的建议",
+    "body_1": "此工具不能替代营养师或医生的跟踪。如果你有特定的健康状况（糖尿病、高血压、进食障碍、孕期、哺乳期）或竞技运动目标，请咨询合格的专业人士。",
+    "body_2_prefix": "在",
+    "body_2_pro": "Pro",
+    "body_2_suffix": "计划中，你可获得由真人专家制定的计划。",
+    "agree": "我明白这是一项自动化建议，不能替代专业人士。"
+  },
+  "clinical_redirect": {
+    "title": "我们把这件事处理妥当吧，{name}。",
+    "fallback_name": "你",
+    "subtitle": "我们发现了一项需要专业跟踪的内容。",
+    "cta_pro": "了解 Pro",
+    "continue_app": "Enter with review pending",
+    "continuing_app": "Unlocking access...",
+    "review_back": "查看我的选择",
+    "info_singular": "你标记了一项需要营养师跟踪的内容 — 这不是 AI 应该独自处理的。",
+    "info_plural": "你标记了若干需要营养师跟踪的内容 — 这不是 AI 应该独自处理的。",
+    "detected_label": "我们检测到的内容",
+    "pro_pitch_prefix": "在",
+    "pro_pitch_pro": "Pro",
+    "pro_pitch_suffix": "中，我们网络中的营养师会综合考虑这些因素为你制定饮食计划，并按月跟踪你。对这类情况而言，比通用 AI 更安全。"
+  },
+  "reveal_free": {
+    "header_with_name": "你的计划准备好了，{name}。",
+    "header_without_name": "你的计划准备好了。",
+    "badge": "计划已解锁",
+    "intro": "你的初始饮食与训练已经完整安排，可用于第一个月。",
+    "visual_active": "入门计划已启用",
+    "visual_title": "饮食与训练已开放 30 天",
+    "visual_breakfast": "完整饮食计划",
+    "visual_snack": "个性化训练",
+    "visual_no_charge": "包含一次生成",
+    "free_section_label": "你的入门计划",
+    "free_meals": {
+      "breakfast_title": "30 天饮食",
+      "breakfast_meals": "五餐、替代方案与每日目标",
+      "afternoon_title": "30 天训练",
+      "afternoon_meals": "按你的等级、天数和环境安排"
+    },
+    "divider": "升级 Pro，你的计划更完整",
+    "pro_section_label": "签约跟进服务",
+    "pro_meals": {
+      "lunch_title": "专业审核",
+      "lunch_promise": "营养师和教练审核你的记录",
+      "dinner_title": "持续调整",
+      "dinner_promise": "计划会根据照片、视频和测量持续更新"
+    },
+    "pro_meal_aria": "{title}在 Pro 计划中可用。点击了解更多。",
+    "upgrade_label": "智能升级",
+    "decision_label": "选择如何继续",
+    "decision_title": "先使用第一个月，再根据真实数据决定。",
+    "decision_body": "入门计划完整且仅生成一次。付费跟进会增加专业人员审核与持续进阶。",
+    "benefits": {
+      "personal": "通过照片和视频纠正动作",
+      "apex_unlimited": "由专家调整饮食",
+      "consultations": "集中管理照片、测量与进展"
+    },
+    "unlock_pro": "开始专业跟进",
+    "continue_free": "打开我的 30 天计划",
+    "continue_free_note": "一次入门生成，不会自动续费。",
+    "valid_until": "计划有效期至 {date}",
+    "whatsapp_sent": "两份 PDF 已通过 WhatsApp 发送",
+    "whatsapp_partial": "已发送一份 PDF；另一份仍可在应用中查看",
+    "whatsapp_skipped": "你的计划仍可在应用中查看",
+    "whatsapp_failed": "发送失败，但计划已保存在应用中",
+    "expired_title": "你的 30 天入门计划已结束",
+    "expired_body": "历史记录仍会保留。选择专业跟进后可获得调整、新周期以及照片、视频和测量审核。",
+    "expired_cta": "了解专业跟进",
+    "explore_free": "先体验我的免费版 →"
+  },
+  "plans": {
+    "title": "选择你的计划",
+    "subtitle": "Free 建立入门基础；Pro 连接 1 位专家；Master Duo 整合 2 位专家。",
+    "submit_free": "使用免费版继续",
+    "submit_paid": "使用{plan}继续",
+    "free_label": "免费",
+    "per_month": "/月",
+    "billed_annual": "按年收取 {amount}",
+    "billed_semestral": "每 6 个月收取 {amount}",
+    "cycles": {
+      "monthly": "按月",
+      "semestral": "6 个月",
+      "annual": "按年"
+    },
+    "annual_discount_badge": "-17%",
+    "badges": {
+      "most_chosen": "最多人选",
+      "one_to_one": "2 位专家"
+    },
+    "perks": {
+      "free_0": "AI 会根据入门问答选择 1 套基础饮食和 1 套基础训练",
+      "free_1": "每日打卡、饮水和进度数据保持联动",
+      "free_2": "有限 Apex AI 聊天，用于快速问题",
+      "pro_0": "Free 的全部功能",
+      "pro_1": "由你选择的 1 位专家跟进",
+      "pro_2": "主计划由该专家审核",
+      "pro_3": "按目标、日程和进展定期调整",
+      "pro_4": "日程、聊天和优先支持",
+      "master_0": "Pro 的全部功能",
+      "master_1": "营养师 + 私教在同一个计划中专属跟进",
+      "master_2": "包含每月咨询和整合复盘",
+      "master_3": "计划历史和进展由团队共享",
+      "master_4": "无限 Apex AI 聊天和高优先级"
+    },
+    "agree": "我明白生成的饮食计划是一项建议，在特定临床情况下不能替代营养师或医生的跟踪。"
+  },
+  "reveal_promaster": {
+    "fallback_name": "你",
+    "title": "欢迎，{name}！",
+    "subtitle": "你的专家正在准备你的个性化计划。",
+    "info": "你将在 48 小时内收到通知。在此期间，先逛逛这个 App 吧。",
+    "start_tour": "开始 App 导览",
+    "skip_tour": "跳过，直接进入"
+  },
+  "motivations": {
+    "title": "对你而言最重要的是什么？",
+    "subtitle": "选择最多 3 项目前在你生活中最重要的。",
+    "submit": "继续",
+    "selected_status": "已选择：{count} / {max}",
+    "cap_toast": "只选 3 项 — 现在对你最重要的那些。",
+    "options": {
+      "fat_loss": "减少体脂",
+      "muscle_gain": "增加肌肉量",
+      "maintain_weight": "保持当前体重",
+      "reduce_stress": "减轻压力",
+      "better_sleep": "睡得更好",
+      "sports_performance": "运动表现",
+      "injury_recovery": "从损伤中恢复",
+      "adopt_healthy_diet": "养成健康饮食",
+      "womens_health": "女性健康（孕期/更年期）",
+      "mental_health": "心理健康 + 营养"
+    }
+  },
+  "real_talk": {
+    "intro": "说句实话：",
+    "headline_cutting": "减肥从来都不是一条直线。",
+    "headline_bulking": "增肌需要耐心 — 以月计，而非以周计。",
+    "headline_maintenance": "保持体重听起来简单，却需要持续的关注。",
+    "headline_recomposition": "身体重塑是一场持久战 — 同时减脂和增肌。",
+    "headline_food_reeducation": "饮食习惯重塑靠的是持续稳定，而不是不现实的规则。",
+    "subtitle": "会有难熬的几周。会有想放弃的日子。这很正常。",
+    "envelope_label": "现实区间",
+    "trajectory_label": "预期轨迹",
+    "support_headline": "但你不会孤军奋战。",
+    "support_specialist": "一位真正的营养师会跟踪你的进度。",
+    "support_personal": "一位真正的私人教练会根据你的进展调整训练。",
+    "support_apex": "Apex AI 会记住你的完整历史 — 这样他们就不必反复询问。",
+    "ps": "你已经做完了最难的部分：开始 🥹",
+    "submit": "我们继续"
+  },
+  "body_regions": {
+    "peito": "胸部",
+    "costas": "背部",
+    "abdomen": "腹部",
+    "bracos": "手臂",
+    "biceps": "肱二头肌",
+    "triceps": "肱三头肌",
+    "antebraco": "前臂",
+    "pernas": "股四头肌",
+    "posteriores": "腘绳肌",
+    "gluteos": "臀部",
+    "ombros": "肩部",
+    "panturrilha": "小腿",
+    "trapezio": "斜方肌",
+    "core": "核心",
+    "corpo_todo": "全身"
+  },
+  "body_selector": {
+    "front": "正面",
+    "back": "背面",
+    "active_label": "当前选择",
+    "region_singular": "个区域",
+    "region_plural": "个区域",
+    "hint_empty": "点击肌肉或标签进行选择。",
+    "hint_all": "已为计划选择全身。",
+    "hint_some": "每个选择都对应你想训练的肌肉。",
+    "clear_all_aria": "清除全部选择",
+    "remove_aria": "移除{region}"
+  }
+}

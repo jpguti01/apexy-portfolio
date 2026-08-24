@@ -1,0 +1,22 @@
+{
+  "modes": {
+    "header": "Agentenmodus",
+    "patient": {
+      "label": "Patient",
+      "description": "Ernährungsplan, Training, Anamnese, Körperzusammensetzung"
+    },
+    "lead": {
+      "label": "Lead",
+      "description": "Akquise, Qualifizierung, WhatsApp-Kontakt"
+    },
+    "cfo": {
+      "label": "Finanzen",
+      "description": "Abrechnung, Umsatzübersicht, Erstattungsvorschlag"
+    },
+    "autofill": {
+      "label": "Schnellerfassung",
+      "description": "Patient oder Termin aus freiem Text erstellen"
+    }
+  },
+  "coming_soon": "Demnächst verfügbar"
+}

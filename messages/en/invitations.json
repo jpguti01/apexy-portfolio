@@ -1,0 +1,42 @@
+{
+  "landing": {
+    "ready_title": "{name}, your plan is ready.",
+    "empty_title": "{name}, your journey starts here.",
+    "feature_nutrition": "Nutrition plan · {days} days",
+    "feature_workout": "Workout plan · {freq}x/week",
+    "feature_anamnese": "Anamnesis recorded",
+    "primary_cta": "Create my password in 30s",
+    "google_cta": "Continue with Google",
+    "terms_notice": "By continuing, you agree to the Terms and Privacy Policy.",
+    "form_email": "Email",
+    "form_password": "Password",
+    "form_submit": "Activate account",
+    "form_password_short": "Password must be at least 12 characters"
+  },
+  "invalid": {
+    "title": "Invitation expired",
+    "subtitle": "This invitation has expired or already been used. Ask your professional for a new link.",
+    "login_link": "I already have an account — log in"
+  },
+  "claim": {
+    "email_exists_title": "Email already registered",
+    "email_exists_body": "This email already has an Apexy account. Log in to link to the invitation.",
+    "email_exists_btn": "Log in",
+    "user_already_linked": "Your account is already linked to another profile."
+  },
+  "whatsapp_template": "Hi {patient_name}! This is {doctor_name} ({specialty}). I've prepared your plan on Apexy 🎯 Create your account in 30 seconds: {url}",
+  "email_template": {
+    "subject": "{doctor_name} prepared your plan on Apexy",
+    "preheader": "Create your account in 30 seconds and access your personalized plan",
+    "heading": "Hello {patient_name},",
+    "body": "{doctor_name} ({specialty}) prepared your nutrition and workout plan on Apexy. To access, just create your account:",
+    "cta": "Activate my account",
+    "footer": "If you weren't expecting this email, ignore it."
+  },
+  "post_claim": {
+    "welcome_title": "Your plan is ready",
+    "welcome_body": "{doctor_name} prepared your nutrition and workout plan.",
+    "welcome_cta": "View my plan",
+    "welcome_dismiss": "Dismiss"
+  }
+}

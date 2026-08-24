@@ -1,0 +1,269 @@
+{
+  "page": {
+    "title": "Área médica",
+    "subtitle": "Consulta asistida, seguridad clínica, plan de cuidado e interoperabilidad en un flujo revisable.",
+    "patient_records": "Abrir historiales"
+  },
+  "access": {
+    "title": "Área médica",
+    "subtitle": "Módulo restringido a médicos y administradores autorizados.",
+    "card_title": "Acceso clínico protegido",
+    "card_body": "Este módulo organiza datos sensibles de salud y apoyo a la decisión clínica. Para liberarlo, valida el perfil profesional y mantén la especialidad como Médico(a).",
+    "cta": "Revisar perfil profesional"
+  },
+  "empty": {
+    "title": "Ningún paciente vinculado",
+    "body": "La central médica aparece cuando hay pacientes vinculados al médico. Crea o invita un paciente para iniciar consulta asistida, timeline y plan de cuidado.",
+    "cta": "Ir a pacientes"
+  },
+  "fallback": {
+    "patient": "Paciente"
+  },
+  "patients": {
+    "search": "Buscar paciente...",
+    "no_goal": "Sin objetivo registrado",
+    "completeness": "{value}% completo",
+    "alerts": "{count, plural, one {# alerta} other {# alertas}}"
+  },
+  "cohort": {
+    "title": "Cohorte clínica",
+    "patients": "Pacientes",
+    "high_risk": "Riesgo alto",
+    "completeness": "Completitud",
+    "reconciliation": "Reconciliación"
+  },
+  "patient_meta": {
+    "age": "{value} años",
+    "sex": "Sexo: {value}",
+    "last_activity": "Última actividad: {date}",
+    "sex_values": {
+      "male": "Masculino",
+      "female": "Femenino",
+      "other": "Otro"
+    }
+  },
+  "actions": {
+    "copied": "Copiado",
+    "copy_packet": "Copiar paquete clínico",
+    "open_record": "Abrir historial"
+  },
+  "tabs": {
+    "encounter": "Consulta",
+    "timeline": "Timeline",
+    "safety": "Seguridad",
+    "carePlan": "CarePlan",
+    "interoperability": "FHIR/RNDS",
+    "outcomes": "Resultados"
+  },
+  "encounter": {
+    "kicker": "Consulta asistida",
+    "title": "Borrador revisable de atención",
+    "body": "La IA apoya la documentación. Nada entra al historial sin revisión y aprobación profesional.",
+    "consent": {
+      "title": "Consentimiento registrado",
+      "body": "Paciente informado sobre uso asistencial, datos sensibles y revisión humana."
+    },
+    "minimum": {
+      "title": "Mínimo necesario",
+      "body": "Solo los datos útiles para esta atención entran al paquete clínico."
+    },
+    "free_note_label": "Nota libre de la consulta",
+    "free_note_placeholder": "Pega observaciones, transcripción resumida o puntos que el médico quiere considerar..."
+  },
+  "soap": {
+    "sections": {
+      "subjective": "Subjetivo",
+      "objective": "Objetivo",
+      "assessment": "Evaluación",
+      "plan": "Plan"
+    },
+    "reviewed": "Revisado",
+    "generated": {
+      "goal": "Objetivo declarado: {goal}",
+      "no_goal": "Objetivo aún no registrado.",
+      "free_note": "Nota de la atención: {note}",
+      "no_free_note": "Sin nota libre agregada.",
+      "weight": "Peso reciente: {value} kg.",
+      "no_weight": "Peso reciente ausente.",
+      "height": "Altura registrada: {value} cm.",
+      "no_height": "Altura ausente.",
+      "latest_exam": "Último examen el {date}, con {count, plural, one {# marcador} other {# marcadores}}.",
+      "no_exam": "Ningún examen registrado.",
+      "alerts": "{count, plural, one {# alerta clínica necesita} other {# alertas clínicas necesitan}} revisión antes de firmar.",
+      "no_alerts": "Ninguna alerta determinística generada con los datos disponibles.",
+      "completeness_low": "Completitud clínica en {value}%; confirma vacíos antes de cerrar.",
+      "completeness_ok": "Completitud clínica en {value}%; mantener revisión profesional.",
+      "plan_reconcile": "Confirmar medicamentos, alergias, síntomas recientes y origen de datos.",
+      "plan_alerts": "Aprobar o descartar cada alerta con justificación clínica.",
+      "plan_care": "Actualizar plan compartido con responsables, plazos e instrucciones visibles para el paciente.",
+      "plan_summary": "Exportar solo el resumen mínimo necesario cuando haya interoperabilidad."
+    }
+  },
+  "signoff": {
+    "title": "Pre-firma",
+    "consent": "Consentimiento y finalidad conferidos",
+    "minimum": "Minimización de datos conferida",
+    "review": "SOAP revisado por completo",
+    "alerts": "Alertas evaluadas",
+    "password_label": "Contraseña actual",
+    "password_placeholder": "Introduce tu contraseña para firmar",
+    "ready_button": "Firmar y registrar",
+    "signing": "Firmando...",
+    "ready_state": "Encuentro firmado. Registro #{id} · hash {hash}.",
+    "errors": {
+      "invalid_password": "La contraseña actual es incorrecta. La firma no fue registrada.",
+      "medical_specialty_required": "Solo perfiles médicos pueden firmar encuentros clínicos.",
+      "patient_not_found": "Paciente no encontrado o no vinculado a este médico.",
+      "invalid_body": "Revisa consentimiento, SOAP y contraseña antes de firmar.",
+      "sign_failed": "No fue posible firmar ahora. Inténtalo de nuevo."
+    }
+  },
+  "signed_history": {
+    "title": "Firmas clínicas",
+    "empty": "Aún no hay encuentros firmados.",
+    "status": {
+      "signed": "Firmado",
+      "other": "Otro"
+    }
+  },
+  "guardrails": {
+    "title": "Barreras clínicas",
+    "human_review": "Ninguna salida de IA entra al historial sin aprobación profesional explícita.",
+    "no_training": "Los datos identificables no se usan para entrenamiento por defecto.",
+    "provenance": "Entradas, reglas, versión y origen quedan preservados para auditoría.",
+    "reauth": "Firma, exportación y acceso masivo deben exigir nueva autenticación."
+  },
+  "severity": {
+    "critical": "Crítico",
+    "high": "Alto",
+    "medium": "Medio",
+    "low": "Bajo"
+  },
+  "timeline": {
+    "title": "Línea de tiempo clínica",
+    "body": "Eventos con origen, verificación y revisión separadas para no mezclar dato del paciente con hecho profesional.",
+    "types": {
+      "encounter": "Atención",
+      "lab": "Examen",
+      "measurement": "Medida",
+      "hormone": "Hormonal",
+      "safety": "Seguridad"
+    },
+    "sources": {
+      "professional": "Profesional",
+      "patient": "Paciente",
+      "device": "Dispositivo",
+      "system": "Sistema"
+    },
+    "verified": "Verificado",
+    "needs_review": "Revisar",
+    "titles": {
+      "anamnese": "Anamnesis",
+      "lab_exam": "Examen de laboratorio",
+      "checkin": "Check-in",
+      "signed_encounter": "Encuentro clínico firmado",
+      "no_hormone_use": "Sin uso hormonal declarado",
+      "trt_prescribed": "TRT prescrita",
+      "aas_harm_reduction": "Uso declarado de anabolizantes",
+      "missingMedicationReconciliation": "Reconciliación de medicamentos pendiente",
+      "missingAllergyReview": "Revisión de alergias pendiente",
+      "hormoneMonitoringOverdue": "Monitorización hormonal vencida",
+      "labUnitReview": "Unidades de examen para revisar",
+      "rapidWeightShift": "Cambio rápido de peso",
+      "elevatedRestingHeartRate": "Frecuencia cardiaca elevada",
+      "lowSleepPattern": "Patrón de sueño bajo"
+    }
+  },
+  "safety": {
+    "title": "Reconciliación y seguridad",
+    "body": "Alertas determinísticas exponen entradas, versión de regla y motivo de revisión. No son diagnóstico ni prescripción.",
+    "empty": "Ninguna alerta activa para los datos disponibles. Aun así, confirma medicamentos, alergias y contexto clínico.",
+    "inputs": "Entradas usadas"
+  },
+  "alerts": {
+    "missingMedicationReconciliation": {
+      "title": "Medicamentos sin reconciliar",
+      "body": "La lista de medicamentos está ausente o incompleta. Confirma uso activo, indicación, prescriptor, inicio, adherencia y eventos adversos."
+    },
+    "missingAllergyReview": {
+      "title": "Alergias sin revisar",
+      "body": "La información de alergias está ausente. Confirma alergias, intolerancias y reacciones relevantes antes de cualquier conducta."
+    },
+    "hormoneMonitoringOverdue": {
+      "title": "Monitorización hormonal pendiente",
+      "body": "Existe seguimiento hormonal declarado sin exámenes suficientemente recientes en el historial. Revisa seguridad, síntomas y necesidad de evaluación médica."
+    },
+    "labUnitReview": {
+      "title": "Unidades o referencias incompletas",
+      "body": "Uno o más marcadores no tienen unidad o rango de referencia. Corrige antes de interpretar tendencias."
+    },
+    "rapidWeightShift": {
+      "title": "Variación rápida de peso",
+      "body": "El peso cambió de forma relevante en el intervalo reciente. Verifica hidratación, adherencia, síntomas y contexto."
+    },
+    "elevatedRestingHeartRate": {
+      "title": "FC de reposo elevada",
+      "body": "El último check-in mostró frecuencia cardiaca de reposo elevada. Confirma medida, síntomas y necesidad de evaluación."
+    },
+    "lowSleepPattern": {
+      "title": "Sueño bajo recurrente",
+      "body": "El promedio reciente de sueño está bajo. Revisa recuperación, estrés, adherencia e impacto clínico."
+    }
+  },
+  "carePlan": {
+    "title": "Plan de cuidado compartido",
+    "body": "Modelo en borrador inspirado en FHIR CarePlan, con alcance explícito por profesional.",
+    "tasks": {
+      "clinical-review": "Revisión médica",
+      "nutrition-scope": "Alcance nutricional",
+      "training-scope": "Alcance de entrenamiento",
+      "patient-summary": "Resumen al paciente"
+    },
+    "taskBodies": {
+      "clinical-review": "Revisar alertas, datos críticos, medicamentos, alergias y necesidad de derivación.",
+      "nutrition-scope": "Definir qué puede ver y ajustar el nutricionista sin exponer datos innecesarios.",
+      "training-scope": "Limitar el entrenamiento por contraindicaciones, síntomas y orientaciones clínicas aprobadas.",
+      "patient-summary": "Enviar una versión comprensible sin términos internos ni datos innecesarios."
+    },
+    "owners": {
+      "physician": "Médico",
+      "nutritionist": "Nutricionista",
+      "trainer": "Entrenador",
+      "patient": "Paciente",
+      "team": "Equipo"
+    },
+    "status": {
+      "draft": "Borrador",
+      "planned": "Planificado",
+      "active": "Activo",
+      "blocked": "Bloqueado"
+    },
+    "goals": {
+      "no_goal": "Meta clínica aún no registrada",
+      "provenance": "Mantener historial longitudinal con origen de datos.",
+      "scope": "Coordinar equipo con acceso mínimo necesario."
+    }
+  },
+  "fhir": {
+    "title": "CarePlan Apexy - {name}",
+    "title_short": "Vista FHIR",
+    "body": "Vista interna para futura exportación. El conector RNDS debe validar perfiles, consentimiento, proveniencia y homologación antes del envío real."
+  },
+  "rnds": {
+    "title": "Lista RNDS",
+    "items": {
+      "fhir_boundary": "Límite interno FHIR antes de integración externa",
+      "provenance": "Proveniencia y autor preservados",
+      "minimum": "Resumen mínimo necesario",
+      "homologation": "Homologación RNDS pendiente"
+    }
+  },
+  "outcomes": {
+    "title": "Resultados y calidad",
+    "body": "Indicadores agregados para gestión clínica, con mínimo de datos y sin exponer detalles individuales.",
+    "patients": "Pacientes acompañados",
+    "high_risk": "Casos de riesgo alto",
+    "avg_completeness": "Completitud media",
+    "hormone_monitoring": "Monitorización hormonal"
+  }
+}

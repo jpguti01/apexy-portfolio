@@ -1,0 +1,48 @@
+{
+  "list": {
+    "new_patient_btn": "Nouveau patient",
+    "chip_drafts": "Brouillons",
+    "badge_draft": "Brouillon",
+    "badge_draft_expired": "Brouillon ⚠",
+    "card_invite_sent": "Invitation envoyée",
+    "card_invite_expired": "Invitation expirée"
+  },
+  "modal_create": {
+    "title": "Nouveau patient",
+    "section_required": "Obligatoire",
+    "section_invite": "Comment allez-vous inviter ?",
+    "section_optional": "Détails (facultatif)",
+    "name_label": "Nom complet",
+    "cpf_label": "CPF",
+    "cpf_invalid": "CPF invalide",
+    "phone_label": "WhatsApp (recommandé)",
+    "email_label": "E-mail",
+    "rg_label": "RG",
+    "birth_date_label": "Date de naissance",
+    "goal_label": "Objectif",
+    "observations_label": "Notes",
+    "submit": "Créer le patient",
+    "cancel": "Annuler",
+    "error_need_invite_channel": "Renseignez le WhatsApp ou l'e-mail pour envoyer l'invitation",
+    "error_cpf_already_active": "Ce CPF est déjà associé à un compte actif. Demandez à cette personne de vous inviter via l'application.",
+    "error_cpf_drafted_by_other": "Ce patient a été pré-enregistré par un autre professionnel.",
+    "error_quota_exceeded": "Vous avez atteint la limite de {limit} brouillons par jour."
+  },
+  "banner": {
+    "title_active": "Brouillon — invitation envoyée",
+    "title_expired": "Brouillon — invitation expirée",
+    "title_claimed": "Compte activé le {date}",
+    "btn_copy": "Copier",
+    "btn_whatsapp": "WhatsApp",
+    "btn_email": "E-mail",
+    "btn_regenerate": "Générer un nouveau lien",
+    "copied": "Lien copié"
+  },
+  "delete": {
+    "menu_label": "Supprimer le brouillon",
+    "confirm_title": "Supprimer {name} ?",
+    "confirm_body": "Toutes les données (anamnèse, plan, entraînement) seront supprimées. Cette action est irréversible.",
+    "confirm_btn": "Supprimer",
+    "cancel_btn": "Annuler"
+  }
+}

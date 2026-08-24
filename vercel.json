@@ -1,0 +1,31 @@
+{
+  "regions": ["gru1"],
+  "crons": [
+    { "path": "/api/cron/apex-briefing", "schedule": "0 8 * * *" },
+    { "path": "/api/cron/tokens-recalc-cap", "schedule": "0 6 * * *" },
+    { "path": "/api/cron/quest-rotate", "schedule": "0 10 * * *" },
+    { "path": "/api/cron/push-checkin-reminder", "schedule": "0 22 * * *" },
+    { "path": "/api/cron/push-streak-at-risk", "schedule": "0 0 * * *" },
+    { "path": "/api/cron/specialist-message-triggers", "schedule": "0 9 * * *" },
+    { "path": "/api/cron/weekly-recap", "schedule": "0 11 * * 0" },
+    { "path": "/api/cron/marketplace-weekly-recap", "schedule": "0 12 * * 0" },
+    { "path": "/api/cron/master-expired-cleanup", "schedule": "0 1 * * *" },
+    { "path": "/api/cron/gym-retention", "schedule": "0 4 * * *" },
+    { "path": "/api/cron/agents-run", "schedule": "0 10 * * *" },
+    { "path": "/api/cron/agents-expire", "schedule": "0 5 * * *" },
+    { "path": "/api/cron/subscriptions-renewal", "schedule": "0 3 * * *" },
+    { "path": "/api/cron/food-audit-agent", "schedule": "0 2 * * *" },
+    { "path": "/api/cron/vision-cleanup", "schedule": "0 7 * * *" },
+    { "path": "/api/cron/apex-streak-check", "schedule": "15 6 * * *" },
+    { "path": "/api/cron/apex-absence-sweep", "schedule": "0 12 * * *" },
+    { "path": "/api/cron/apex-weekly-recap", "schedule": "0 9 * * 0" },
+    { "path": "/api/cron/tokens-milestones", "schedule": "30 6 * * *" },
+    { "path": "/api/cron/tokens-coupon-expiry", "schedule": "0 7 * * *" },
+    { "path": "/api/cron/enrich-nutriments", "schedule": "20 2 * * *" },
+    { "path": "/api/cron/delete-accounts", "schedule": "30 2 * * *" },
+    { "path": "/api/cron/generate-monthly-payouts", "schedule": "0 1 1 * *" },
+    { "path": "/api/cron/purge-stale-drafts", "schedule": "15 3 1 * *" },
+    { "path": "/api/cron/ops-monitor", "schedule": "0 5 * * *" },
+    { "path": "/api/cron/intelligence-refresh", "schedule": "30 5 * * *" }
+  ]
+}

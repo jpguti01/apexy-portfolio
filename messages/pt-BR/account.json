@@ -1,0 +1,118 @@
+{
+  "page_title": "Minha Conta",
+  "subtitle": "Gerencie seu perfil, preferências e plano.",
+  "help_section": "Ajuda",
+  "avatar": {
+    "default_name": "Seu Nome",
+    "uploading": "Enviando foto…",
+    "upload_failed": "Falha ao enviar a foto. Tente novamente.",
+    "upload_save_failed": "Foto enviada, mas não foi possível salvar no perfil.",
+    "alt": "Avatar"
+  },
+  "plan_label": {
+    "free": "PLANO FREE",
+    "pro": "PRO",
+    "master": "MASTER"
+  },
+  "personal": {
+    "section": "Informações Pessoais",
+    "name_label": "Nome completo",
+    "name_placeholder": "Seu nome",
+    "email_label": "Email",
+    "phone_label": "Telefone",
+    "phone_placeholder": "(11) 99999-9999",
+    "birth_label": "Data de nascimento",
+    "goal_label": "Objetivo",
+    "goal_placeholder": "Ex: Hipertrofia"
+  },
+  "plans": {
+    "section": "Plano & Assinatura",
+    "current": "PLANO ATUAL",
+    "included_in_master": "INCLUSO NO MASTER",
+    "upgrade_cta": "Fazer Upgrade",
+    "free": {
+      "title": "Free",
+      "tagline": "Check-in, dieta e treino básicos. Crie seus próprios planos.",
+      "perks": {
+        "checkin": "Check-in diário",
+        "diet_auto": "Dieta personalizada (auto)",
+        "workout_auto": "Treino personalizado (auto)",
+        "chat_ai": "Chat Apex IA"
+      }
+    },
+    "pro": {
+      "title": "Pro",
+      "tagline": "Plano do especialista, acompanhamento profissional.",
+      "perks": {
+        "all_free": "Tudo do Free",
+        "diet_pro": "Plano nutricional profissional",
+        "workout_pro": "Plano de treino profissional",
+        "export_html": "Exportar plano em HTML",
+        "priority_support": "Suporte prioritário"
+      }
+    },
+    "master": {
+      "title": "Master",
+      "tagline": "Atendimento humano direto e consultoria presencial.",
+      "perks": {
+        "all_pro": "Tudo do Pro",
+        "in_person": "Consultoria presencial",
+        "whatsapp_group": "Grupo WhatsApp exclusivo",
+        "direct_specialist": "Atendimento direto com especialista",
+        "chat_unlimited": "Chat Apex IA ilimitado"
+      }
+    }
+  },
+  "notifications": {
+    "section": "Notificações & Comunicação",
+    "push_title": "Notificações push",
+    "push_subtitle": "Lembretes de check-in e treino no navegador",
+    "email_title": "E-mail",
+    "email_subtitle": "Resumo semanal de evolução e novidades",
+    "whatsapp_title": "WhatsApp (Apex)",
+    "whatsapp_subtitle": "Receba check-ins e respostas pelo WhatsApp"
+  },
+  "haptics": {
+    "section": "Sons & Feedback Tátil",
+    "sound_title": "Sons de conquista",
+    "sound_subtitle": "Tocar som ao desbloquear conquistas",
+    "vibration_title": "Vibração",
+    "vibration_subtitle": "Vibrar ao desbloquear conquistas"
+  },
+  "privacy": {
+    "section": "Privacidade & Segurança",
+    "policy_title": "Política de privacidade",
+    "policy_subtitle": "Como tratamos seus dados (LGPD)",
+    "memory_title": "Memória do Apex",
+    "memory_subtitle": "Veja e apague o que o Apex sabe sobre você",
+    "consents_title": "Privacidade & Consentimentos",
+    "consents_subtitle": "Gerencie e revogue seus consentimentos (LGPD)",
+    "export_title": "Exportar meus dados",
+    "export_subtitle": "Baixe um arquivo com todo o seu histórico (LGPD)",
+    "export_failed": "Não foi possível gerar a exportação. Tente novamente.",
+    "export_error": "Erro de conexão. Tente novamente.",
+    "delete_title": "Excluir minha conta",
+    "delete_subtitle": "Remove permanentemente em 30 dias (LGPD)"
+  },
+  "delete_modal": {
+    "title": "Excluir conta",
+    "body": "Sua conta entrará em <strong>período de 30 dias</strong> antes da remoção permanente. Durante esse prazo, você não conseguirá fazer login e seus dados pessoais (nome, telefone, CPF) serão anonimizados imediatamente.",
+    "active_subscription_title": "Você tem o plano {tier} ativo",
+    "active_subscription_body": "Sua assinatura segue válida até {date}. Não há reembolso ao excluir a conta agora.",
+    "revert_hint": "Para reverter dentro de 30 dias, contate <a>privacidade@apexy.app</a>.",
+    "confirm_label": "Digite <b>EXCLUIR</b> para confirmar:",
+    "confirm_keyword": "EXCLUIR",
+    "cancel": "Cancelar",
+    "confirm": "Excluir definitivamente",
+    "deleting": "Excluindo…",
+    "default_error": "Falha ao excluir conta.",
+    "connection_error": "Erro de conexão. Tente novamente."
+  },
+  "actions": {
+    "save": "Salvar alterações",
+    "saving": "Salvando...",
+    "saved": "Salvo!",
+    "save_error": "Erro ao salvar. Tente novamente.",
+    "logout": "Sair"
+  }
+}

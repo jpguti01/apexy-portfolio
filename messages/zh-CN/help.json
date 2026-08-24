@@ -1,0 +1,43 @@
+{
+  "aria": {
+    "menu": "帮助菜单",
+    "unseen_updates": "未查看的更新",
+    "unseen_updates_count": "{count} 条未查看的更新"
+  },
+  "sections": {
+    "updates": "更新",
+    "essentials": "常用",
+    "support": "支持"
+  },
+  "items": {
+    "help": "帮助",
+    "whats_new": "新功能",
+    "install_app": "安装应用",
+    "app_installed": "应用已安装",
+    "shortcuts": "快捷键",
+    "restart_tour": "重新开始引导",
+    "language": "语言",
+    "whatsapp": "在 WhatsApp 联系",
+    "help_center": "帮助中心"
+  },
+  "locale_modal": {
+    "title": "语言",
+    "close": "关闭",
+    "units_label": "单位",
+    "current": "当前",
+    "applying": "正在切换到 {language}",
+    "metric": "公制（kg, cm）",
+    "imperial": "英制（lb, ft）"
+  },
+  "whats_new_modal": {
+    "title": "新功能",
+    "subtitle": "快速了解 Apexy 的重要变化：更新了什么、影响谁、在哪里操作。",
+    "close": "关闭",
+    "empty": "这里暂时还没有内容，请稍后再来。",
+    "featured": "更新重点",
+    "timeline": "时间线",
+    "count": "{count} 条更新",
+    "latest": "最新",
+    "impact": "影响"
+  }
+}

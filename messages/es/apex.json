@@ -1,0 +1,22 @@
+{
+  "modes": {
+    "header": "Modo del agente",
+    "patient": {
+      "label": "Paciente",
+      "description": "Plan de alimentación, entrenamiento, anamnesis, composición corporal"
+    },
+    "lead": {
+      "label": "Lead",
+      "description": "Captación, calificación, contacto por WhatsApp"
+    },
+    "cfo": {
+      "label": "Finanzas",
+      "description": "Cobranza, resumen de ingresos, sugerencia de reembolso"
+    },
+    "autofill": {
+      "label": "Registro rápido",
+      "description": "Crear paciente o consulta a partir de texto"
+    }
+  },
+  "coming_soon": "Próximamente"
+}

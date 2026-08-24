@@ -1,0 +1,118 @@
+{
+  "page_title": "我的账户",
+  "subtitle": "管理你的资料、偏好和计划。",
+  "help_section": "帮助",
+  "avatar": {
+    "default_name": "你的名字",
+    "uploading": "正在上传照片…",
+    "upload_failed": "照片上传失败，请重试。",
+    "upload_save_failed": "照片已上传，但无法保存到你的资料中。",
+    "alt": "头像"
+  },
+  "plan_label": {
+    "free": "免费版",
+    "pro": "PRO",
+    "master": "MASTER"
+  },
+  "personal": {
+    "section": "个人信息",
+    "name_label": "全名",
+    "name_placeholder": "你的名字",
+    "email_label": "邮箱",
+    "phone_label": "电话",
+    "phone_placeholder": "(11) 99999-9999",
+    "birth_label": "出生日期",
+    "goal_label": "目标",
+    "goal_placeholder": "例如：增肌"
+  },
+  "plans": {
+    "section": "计划与订阅",
+    "current": "当前计划",
+    "included_in_master": "MASTER 已包含",
+    "upgrade_cta": "升级",
+    "free": {
+      "title": "免费版",
+      "tagline": "基础打卡、饮食和训练。自行制定你的计划。",
+      "perks": {
+        "checkin": "每日打卡",
+        "diet_auto": "自动生成的饮食计划",
+        "workout_auto": "自动生成的训练计划",
+        "chat_ai": "Apex AI 聊天"
+      }
+    },
+    "pro": {
+      "title": "Pro",
+      "tagline": "由专家制定的计划，配备专业跟踪。",
+      "perks": {
+        "all_free": "免费版的全部功能",
+        "diet_pro": "专业营养计划",
+        "workout_pro": "专业训练计划",
+        "export_html": "将计划导出为 HTML",
+        "priority_support": "优先支持"
+      }
+    },
+    "master": {
+      "title": "Master",
+      "tagline": "真人直接服务和线下咨询。",
+      "perks": {
+        "all_pro": "Pro 的全部功能",
+        "in_person": "线下咨询",
+        "whatsapp_group": "专属 WhatsApp 群组",
+        "direct_specialist": "专家直接支持",
+        "chat_unlimited": "无限 Apex AI 聊天"
+      }
+    }
+  },
+  "notifications": {
+    "section": "通知与沟通",
+    "push_title": "推送通知",
+    "push_subtitle": "在浏览器中接收打卡和训练提醒",
+    "email_title": "邮件",
+    "email_subtitle": "每周进度回顾和更新",
+    "whatsapp_title": "WhatsApp（Apex）",
+    "whatsapp_subtitle": "通过 WhatsApp 接收打卡和回复"
+  },
+  "haptics": {
+    "section": "声音与触觉反馈",
+    "sound_title": "成就音效",
+    "sound_subtitle": "解锁成就时播放音效",
+    "vibration_title": "震动",
+    "vibration_subtitle": "解锁成就时震动"
+  },
+  "privacy": {
+    "section": "隐私与安全",
+    "policy_title": "隐私政策",
+    "policy_subtitle": "我们如何处理你的数据（LGPD）",
+    "memory_title": "Apex 记忆",
+    "memory_subtitle": "查看并清除 Apex 对你的了解",
+    "consents_title": "隐私与授权",
+    "consents_subtitle": "管理并撤销你的授权（LGPD）",
+    "export_title": "导出我的数据",
+    "export_subtitle": "下载包含你全部历史记录的文件（LGPD）",
+    "export_failed": "无法生成导出文件，请重试。",
+    "export_error": "连接出错，请重试。",
+    "delete_title": "删除我的账户",
+    "delete_subtitle": "30 天后永久移除（LGPD）"
+  },
+  "delete_modal": {
+    "title": "删除账户",
+    "body": "你的账户将进入<strong>为期 30 天的等待期</strong>，之后才会永久移除。在此期间你将无法登录，且你的个人数据（姓名、电话、CPF）会被立即匿名化。",
+    "active_subscription_title": "你有一个有效的 {tier} 计划",
+    "active_subscription_body": "你的订阅在 {date} 之前仍然有效。现在删除账户不予退款。",
+    "revert_hint": "如需在 30 天内撤销，请联系 <a>privacidade@apexy.app</a>。",
+    "confirm_label": "输入 <b>DELETE</b> 确认：",
+    "confirm_keyword": "DELETE",
+    "cancel": "取消",
+    "confirm": "永久删除",
+    "deleting": "正在删除…",
+    "default_error": "删除账户失败。",
+    "connection_error": "连接出错，请重试。"
+  },
+  "actions": {
+    "save": "保存更改",
+    "saving": "保存中…",
+    "saved": "已保存！",
+    "save_error": "保存出错，请重试。",
+    "logout": "退出登录"
+  }
+}

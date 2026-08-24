@@ -1,0 +1,42 @@
+{
+  "landing": {
+    "ready_title": "{name}, Ihr Plan ist bereit.",
+    "empty_title": "{name}, Ihre Reise beginnt hier.",
+    "feature_nutrition": "Ernährungsplan · {days} Tage",
+    "feature_workout": "Trainingsplan · {freq}x/Woche",
+    "feature_anamnese": "Anamnese erfasst",
+    "primary_cta": "Passwort in 30 Sekunden erstellen",
+    "google_cta": "Mit Google fortfahren",
+    "terms_notice": "Wenn Sie fortfahren, stimmen Sie den Nutzungsbedingungen und der Datenschutzerklärung zu.",
+    "form_email": "E-Mail",
+    "form_password": "Passwort",
+    "form_submit": "Konto aktivieren",
+    "form_password_short": "Das Passwort muss mindestens 12 Zeichen haben"
+  },
+  "invalid": {
+    "title": "Einladung abgelaufen",
+    "subtitle": "Diese Einladung ist abgelaufen oder wurde bereits verwendet. Bitten Sie Ihre Fachperson um einen neuen Link.",
+    "login_link": "Ich habe bereits ein Konto — anmelden"
+  },
+  "claim": {
+    "email_exists_title": "E-Mail bereits registriert",
+    "email_exists_body": "Diese E-Mail hat bereits ein Apexy-Konto. Melden Sie sich an, um die Einladung zu verknüpfen.",
+    "email_exists_btn": "Anmelden",
+    "user_already_linked": "Ihr Konto ist bereits mit einem anderen Profil verknüpft."
+  },
+  "whatsapp_template": "Hallo {patient_name}! Hier ist {doctor_name} ({specialty}). Ich habe Ihren Plan auf Apexy vorbereitet 🎯 Erstellen Sie Ihr Konto in 30 Sekunden: {url}",
+  "email_template": {
+    "subject": "{doctor_name} hat Ihren Plan auf Apexy vorbereitet",
+    "preheader": "Erstellen Sie Ihr Konto in 30 Sekunden und greifen Sie auf Ihren personalisierten Plan zu",
+    "heading": "Hallo {patient_name},",
+    "body": "{doctor_name} ({specialty}) hat Ihren Ernährungs- und Trainingsplan auf Apexy vorbereitet. Um darauf zuzugreifen, erstellen Sie einfach Ihr Konto:",
+    "cta": "Mein Konto aktivieren",
+    "footer": "Wenn Sie diese E-Mail nicht erwartet haben, ignorieren Sie sie bitte."
+  },
+  "post_claim": {
+    "welcome_title": "Ihr Plan ist bereit",
+    "welcome_body": "{doctor_name} hat Ihren Ernährungs- und Trainingsplan vorbereitet.",
+    "welcome_cta": "Meinen Plan ansehen",
+    "welcome_dismiss": "Ausblenden"
+  }
+}

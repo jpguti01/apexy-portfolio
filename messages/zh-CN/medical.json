@@ -1,0 +1,269 @@
+{
+  "page": {
+    "title": "医疗区",
+    "subtitle": "以人工审核为先的辅助问诊、临床安全、照护计划与互操作流程。",
+    "patient_records": "打开病历"
+  },
+  "access": {
+    "title": "医疗区",
+    "subtitle": "仅限医生和授权管理员使用。",
+    "card_title": "受保护的临床访问",
+    "card_body": "此模块整理敏感健康数据和临床决策支持。若要启用，请先验证专业档案并将专业身份设为医生。",
+    "cta": "检查专业档案"
+  },
+  "empty": {
+    "title": "暂无关联患者",
+    "body": "当医生关联患者后，医疗中心会显示。添加或邀请患者即可开始辅助问诊、时间线和照护计划。",
+    "cta": "前往患者"
+  },
+  "fallback": {
+    "patient": "患者"
+  },
+  "patients": {
+    "search": "搜索患者...",
+    "no_goal": "未记录目标",
+    "completeness": "完整度 {value}%",
+    "alerts": "{count, plural, one {# 条警报} other {# 条警报}}"
+  },
+  "cohort": {
+    "title": "临床队列",
+    "patients": "患者",
+    "high_risk": "高风险",
+    "completeness": "完整度",
+    "reconciliation": "核对"
+  },
+  "patient_meta": {
+    "age": "{value} 岁",
+    "sex": "性别：{value}",
+    "last_activity": "最近活动：{date}",
+    "sex_values": {
+      "male": "男性",
+      "female": "女性",
+      "other": "其他"
+    }
+  },
+  "actions": {
+    "copied": "已复制",
+    "copy_packet": "复制临床包",
+    "open_record": "打开病历"
+  },
+  "tabs": {
+    "encounter": "问诊",
+    "timeline": "时间线",
+    "safety": "安全",
+    "carePlan": "CarePlan",
+    "interoperability": "FHIR/RNDS",
+    "outcomes": "结局"
+  },
+  "encounter": {
+    "kicker": "辅助问诊",
+    "title": "可审核的问诊草稿",
+    "body": "AI 仅辅助文档整理。未经专业人员审核和批准，任何内容都不会进入病历。",
+    "consent": {
+      "title": "已记录同意",
+      "body": "患者已知悉照护用途、敏感数据和人工审核。"
+    },
+    "minimum": {
+      "title": "最小必要",
+      "body": "仅将本次照护需要的数据纳入临床包。"
+    },
+    "free_note_label": "问诊自由备注",
+    "free_note_placeholder": "粘贴观察、转录摘要或医生希望考虑的要点..."
+  },
+  "soap": {
+    "sections": {
+      "subjective": "主观",
+      "objective": "客观",
+      "assessment": "评估",
+      "plan": "计划"
+    },
+    "reviewed": "已审核",
+    "generated": {
+      "goal": "声明目标：{goal}",
+      "no_goal": "尚未记录目标。",
+      "free_note": "问诊备注：{note}",
+      "no_free_note": "未添加自由备注。",
+      "weight": "近期体重：{value} kg。",
+      "no_weight": "缺少近期体重。",
+      "height": "记录身高：{value} cm。",
+      "no_height": "缺少身高。",
+      "latest_exam": "最近化验 {date}，共 {count, plural, one {# 个指标} other {# 个指标}}。",
+      "no_exam": "未记录化验。",
+      "alerts": "签名前需审核 {count, plural, one {# 条临床警报} other {# 条临床警报}}。",
+      "no_alerts": "基于现有数据未生成确定性警报。",
+      "completeness_low": "临床完整度 {value}%；结束前请确认缺口。",
+      "completeness_ok": "临床完整度 {value}%；仍需专业审核。",
+      "plan_reconcile": "确认药物、过敏、近期症状和数据来源。",
+      "plan_alerts": "逐条用临床理由批准或驳回警报。",
+      "plan_care": "更新共享计划，包含负责人、截止日期和患者可见说明。",
+      "plan_summary": "需要互操作时仅导出最小必要摘要。"
+    }
+  },
+  "signoff": {
+    "title": "签名前检查",
+    "consent": "已检查同意和用途",
+    "minimum": "已检查数据最小化",
+    "review": "SOAP 已完整审核",
+    "alerts": "警报已评估",
+    "password_label": "当前密码",
+    "password_placeholder": "输入密码以签署",
+    "ready_button": "签署并登记",
+    "signing": "正在签署...",
+    "ready_state": "临床记录已签署。记录 #{id} · 哈希 {hash}。",
+    "errors": {
+      "invalid_password": "当前密码不正确。签署未登记。",
+      "medical_specialty_required": "只有医生档案可以签署临床记录。",
+      "patient_not_found": "未找到患者，或患者未关联到该医生。",
+      "invalid_body": "签署前请检查同意、SOAP 和密码。",
+      "sign_failed": "现在无法签署。请重试。"
+    }
+  },
+  "signed_history": {
+    "title": "临床签署",
+    "empty": "尚无已签署的临床记录。",
+    "status": {
+      "signed": "已签署",
+      "other": "其他"
+    }
+  },
+  "guardrails": {
+    "title": "临床护栏",
+    "human_review": "没有明确专业批准，AI 输出不会成为病历内容。",
+    "no_training": "默认不使用可识别数据进行训练。",
+    "provenance": "输入、规则、版本和来源会保留以供审计。",
+    "reauth": "签署、导出和批量访问应要求重新认证。"
+  },
+  "severity": {
+    "critical": "危急",
+    "high": "高",
+    "medium": "中",
+    "low": "低"
+  },
+  "timeline": {
+    "title": "临床时间线",
+    "body": "事件会区分来源、验证和审核，避免把患者上报数据与专业事实混在一起。",
+    "types": {
+      "encounter": "就诊",
+      "lab": "化验",
+      "measurement": "测量",
+      "hormone": "激素",
+      "safety": "安全"
+    },
+    "sources": {
+      "professional": "专业人员",
+      "patient": "患者",
+      "device": "设备",
+      "system": "系统"
+    },
+    "verified": "已验证",
+    "needs_review": "待审核",
+    "titles": {
+      "anamnese": "病史采集",
+      "lab_exam": "实验室检查",
+      "checkin": "打卡",
+      "signed_encounter": "已签署临床记录",
+      "no_hormone_use": "未声明激素使用",
+      "trt_prescribed": "已处方 TRT",
+      "aas_harm_reduction": "声明使用合成代谢类药物",
+      "missingMedicationReconciliation": "药物核对待完成",
+      "missingAllergyReview": "过敏审核待完成",
+      "hormoneMonitoringOverdue": "激素监测逾期",
+      "labUnitReview": "需审核化验单位",
+      "rapidWeightShift": "体重快速变化",
+      "elevatedRestingHeartRate": "静息心率升高",
+      "lowSleepPattern": "睡眠偏低模式"
+    }
+  },
+  "safety": {
+    "title": "核对与安全",
+    "body": "确定性警报会显示输入、规则版本和审核原因。它们不是诊断或处方。",
+    "empty": "现有数据没有活动警报。仍需确认药物、过敏和临床背景。",
+    "inputs": "使用的输入"
+  },
+  "alerts": {
+    "missingMedicationReconciliation": {
+      "title": "药物尚未核对",
+      "body": "药物清单缺失或不完整。请确认当前使用、适应证、处方者、开始时间、依从性和不良事件。"
+    },
+    "missingAllergyReview": {
+      "title": "过敏尚未审核",
+      "body": "缺少过敏信息。任何方案前请确认过敏、不耐受和相关反应。"
+    },
+    "hormoneMonitoringOverdue": {
+      "title": "激素监测待完成",
+      "body": "已声明激素随访，但病历中缺少足够近期的化验。请审核安全性、症状和是否需要医疗评估。"
+    },
+    "labUnitReview": {
+      "title": "单位或参考范围不完整",
+      "body": "一个或多个化验指标缺少单位或参考范围。解释趋势前请先修正。"
+    },
+    "rapidWeightShift": {
+      "title": "体重快速变化",
+      "body": "近期体重发生显著变化。请检查水合状态、依从性、症状和记录背景。"
+    },
+    "elevatedRestingHeartRate": {
+      "title": "静息心率升高",
+      "body": "最近一次打卡显示静息心率升高。请确认测量、症状和是否需要评估。"
+    },
+    "lowSleepPattern": {
+      "title": "持续睡眠偏低",
+      "body": "近期平均睡眠较低。请审核恢复、压力、依从性和临床影响。"
+    }
+  },
+  "carePlan": {
+    "title": "共享照护计划",
+    "body": "受 FHIR CarePlan 启发的草稿模型，按专业人员明确范围。",
+    "tasks": {
+      "clinical-review": "医疗审核",
+      "nutrition-scope": "营养范围",
+      "training-scope": "训练范围",
+      "patient-summary": "患者摘要"
+    },
+    "taskBodies": {
+      "clinical-review": "检查警报、关键数据、药物、过敏和是否需要转诊。",
+      "nutrition-scope": "定义营养师可查看和调整的范围，避免暴露不必要数据。",
+      "training-scope": "按禁忌、症状和已批准临床指导限制训练。",
+      "patient-summary": "发送易懂版本，不含内部术语或非必要数据。"
+    },
+    "owners": {
+      "physician": "医生",
+      "nutritionist": "营养师",
+      "trainer": "教练",
+      "patient": "患者",
+      "team": "团队"
+    },
+    "status": {
+      "draft": "草稿",
+      "planned": "已计划",
+      "active": "进行中",
+      "blocked": "受阻"
+    },
+    "goals": {
+      "no_goal": "尚未记录临床目标",
+      "provenance": "维护带数据来源的纵向病历。",
+      "scope": "按最小必要原则协调团队访问。"
+    }
+  },
+  "fhir": {
+    "title": "Apexy CarePlan - {name}",
+    "title_short": "FHIR 预览",
+    "body": "用于未来导出的内部预览。RNDS 连接器在真实提交前必须验证档案、同意、来源和认证。"
+  },
+  "rnds": {
+    "title": "RNDS 清单",
+    "items": {
+      "fhir_boundary": "外部集成前的内部 FHIR 边界",
+      "provenance": "保留来源和作者",
+      "minimum": "最小必要摘要",
+      "homologation": "RNDS 认证待完成"
+    }
+  },
+  "outcomes": {
+    "title": "结局与质量",
+    "body": "用于临床管理的聚合指标，最小化数据且不暴露个人细节。",
+    "patients": "随访患者",
+    "high_risk": "高风险病例",
+    "avg_completeness": "平均完整度",
+    "hormone_monitoring": "激素监测"
+  }
+}

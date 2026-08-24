@@ -1,0 +1,28 @@
+{
+  "actions": {
+    "save": "保存",
+    "cancel": "取消",
+    "continue": "继续",
+    "confirm": "确认",
+    "delete": "删除",
+    "edit": "编辑",
+    "close": "关闭",
+    "back": "返回",
+    "next": "下一步",
+    "loading": "加载中…"
+  },
+  "errors": {
+    "generic": "出错了，请重试。",
+    "network": "无网络连接，请检查你的网络。",
+    "session_expired": "你的会话已过期，请重新登录。",
+    "validation_required": "此为必填项。",
+    "validation_email": "邮箱无效。"
+  },
+  "cookie_consent": {
+    "aria_label": "Cookie 偏好设置",
+    "title": "由你控制 Cookie",
+    "description": "我们使用登录和偏好设置所必需的 Cookie。只有在你授权后才会启用可选分析。",
+    "necessary_only": "仅必要 Cookie",
+    "allow_analytics": "允许分析"
+  }
+}

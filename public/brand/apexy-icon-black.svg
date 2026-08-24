@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" fill="none">
+  <!-- outer rounded triangle -->
+  <path d="M100 28 L168 158 C172 168 166 174 157 174 L43 174 C34 174 28 168 32 158 Z"
+        stroke="#0a1400" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- inner leaf / seed -->
+  <path d="M92 68 C122 94 136 128 124 162 C102 169 82 159 73 141 C69 114 79 90 92 68 Z"
+        stroke="#0a1400" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
