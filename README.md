@@ -1,147 +1,155 @@
-# Apexy Portfolio
+# 🚀 Apexy Portfolio
 
 [![Portfolio CI](https://github.com/jpguti01/apexy-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/jpguti01/apexy-portfolio/actions/workflows/ci.yml)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3FCF8E?logo=supabase&logoColor=white)
-![Portfolio Safe](https://img.shields.io/badge/Portfolio-sanitized-success)
+![Portfolio](https://img.shields.io/badge/Portfolio-sanitizado-success)
 
-Apexy is a public, portfolio-safe edition of a full-stack platform for health, fitness, nutrition, professional services, and marketplace workflows.
+Uma plataforma web full-stack focada em arquitetura moderna, fluxos inteligentes, experiência do usuário e integração de produto com IA.
 
-It demonstrates how I structure a real product surface with multi-role access, AI-assisted workflows, payments, notifications, Supabase-backed data modeling, tests, and security-conscious publication.
+Este repositório é uma versão pública e sanitizada da Apexy, preparada para portfólio profissional. O objetivo é mostrar a estrutura técnica, a organização do código e as decisões de engenharia sem expor credenciais, dados privados, documentos internos ou informações sensíveis.
 
-## Why This Project Matters
+---
 
-Recruiters and reviewers can use this repository to evaluate practical product engineering skills:
+## 🎯 Visão Geral
 
-- Full-stack application architecture with **Next.js App Router**, **React**, **TypeScript**, and **Supabase**.
-- Multi-role product surfaces for patients, professionals, admins, gyms, and marketplace visitors.
-- AI/LLM integration points designed around guardrails, memory, context, review flows, and automation gates.
-- Payment, subscription, payout, webhook, notification, and audit-log modules.
-- Public repository preparation with removed secrets, sanitized data, rewritten docs, and safer CI.
+A Apexy reúne fluxos de saúde, fitness, nutrição, marketplace profissional, automações, pagamentos, notificações e áreas administrativas em uma aplicação web moderna.
 
-This is not a toy CRUD app. It is a sanitized engineering snapshot of a larger real-world product system.
+Este projeto demonstra:
 
-## Technical Highlights
+- Construção de uma aplicação full-stack com **Next.js**, **TypeScript** e **Supabase**.
+- Organização de múltiplos perfis de usuário, como pacientes, profissionais, administradores e visitantes públicos.
+- Integração de módulos de IA, automações, assistentes, memória, revisão e aprovação de ações.
+- Cuidado com segurança, privacidade, variáveis de ambiente e publicação responsável no GitHub.
+- Uso de testes, documentação, migrations, CI e estrutura escalável de produto.
 
-| Area | Implementation |
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+| Área | Tecnologias e práticas |
 | --- | --- |
-| Frontend | Next.js 16, React 19, App Router, Server Components, Client Components |
-| Language | TypeScript, typed domain models, generated Supabase types |
-| Backend | Next.js Route Handlers, Server Actions, domain services under `src/lib` |
-| Database | Supabase/PostgreSQL migrations, auth-aware data access, RLS-oriented design |
-| UI | Tailwind CSS, Framer Motion, Lucide, Recharts, responsive product dashboards |
-| AI | Anthropic/OpenAI-ready modules, coach flows, memory, knowledge, content assistants |
-| Integrations | Payments, email, web push, messaging/webhooks, analytics, observability |
-| Testing | Vitest, Testing Library, Playwright, migration/security-focused tests |
-| Security | Env-only secrets, server-only privileged clients, webhook/cron verification |
+| Frontend | Next.js 16, React 19, TypeScript, App Router |
+| UI | Tailwind CSS, Framer Motion, Lucide, Recharts |
+| Backend | Route Handlers, Server Actions, serviços de domínio em `src/lib` |
+| Banco de dados | Supabase, PostgreSQL, Auth, Storage e migrations |
+| IA & automações | Integrações preparadas para Anthropic/OpenAI, agentes, memória e revisão |
+| Integrações | Pagamentos, webhooks, e-mail, push, mensageria, analytics e observabilidade |
+| Qualidade | Vitest, Testing Library, Playwright, ESLint e GitHub Actions |
+| Segurança | Sanitização de dados, variáveis de ambiente seguras e acesso server-only |
 
-## Core Features
+---
 
-- Patient portal with onboarding, daily cockpit, nutrition, workouts, progress, rewards, subscriptions, privacy, and specialist connections.
-- Professional portal with patient management, cockpit views, approvals, plan generation, marketplace publishing, earnings, and settings.
-- Admin surfaces for platform health, intelligence dashboards, specialists, clinics, verification, catalog review, and operational controls.
-- Marketplace flows for public specialist discovery, doctor profiles, plan bundles, checkout, attribution, reviews, and shareable pages.
-- Payment and revenue logic for checkout, subscription provisioning, split calculations, payouts, PIX/boleto/card-oriented flows, and webhooks.
-- Notification systems for email, push, reminders, onboarding, invitations, support, and lifecycle events.
-- Internationalized UI copy under `messages/`.
+## 🔑 Principais Funcionalidades
 
-## AI And Automation Features
+- **Autenticação & controle de acesso:** gestão de usuários, papéis e áreas protegidas via Supabase.
+- **Portal do paciente:** onboarding, visão diária, nutrição, treinos, progresso, recompensas, assinaturas e privacidade.
+- **Portal profissional:** gestão de pacientes, cockpit de acompanhamento, aprovações, geração de planos, marketplace e ganhos.
+- **Área administrativa:** dashboards internos, inteligência operacional, especialistas, clínicas, verificação, catálogos e métricas.
+- **Marketplace:** descoberta pública de profissionais, páginas de perfil, planos, checkout, avaliações e compartilhamento.
+- **Pagamentos & assinaturas:** lógica para checkout, provisionamento, split, repasses, PIX/boleto/cartão e webhooks.
+- **Notificações:** fluxos de e-mail, push, lembretes, convites, onboarding e eventos de ciclo de vida.
+- **Internacionalização:** textos organizados por idioma em `messages/`.
 
-The AI layer is designed around practical workflow support instead of generic chat:
+---
 
-- Nutrition/coach assistant with patient context, history, memory recall, and tool-use style actions.
-- Professional agent workflows for plan drafts, patient re-engagement, opportunity detection, campaigns, approvals, and weekly recaps.
-- Knowledge indexing and semantic retrieval structures for product and clinical context.
-- Content assistants for marketplace publication, recipes, workouts, media, chapters, and review queues.
-- Guardrails for billing failures, safety-sensitive prompts, approval-required actions, and conservative draft generation.
-- Audit trails for agent runs, approvals, memory changes, and automation outputs.
+## 🤖 Funcionalidades de IA e Automação
 
-## Architecture Overview
+A Apexy foi pensada para usar IA como suporte prático de produto, não apenas como chat genérico.
+
+- Assistente nutricional/coach com contexto do paciente, histórico, memória e ações guiadas.
+- Agentes para rascunhos de planos, reengajamento, campanhas, oportunidades e recaps semanais.
+- Estruturas de conhecimento e recuperação semântica para contexto clínico e operacional.
+- Assistentes de conteúdo para marketplace, receitas, treinos, mídia, capítulos e filas de revisão.
+- Guardrails para falhas de billing, prompts sensíveis, ações que exigem aprovação e geração conservadora.
+- Auditoria de execuções de agentes, aprovações, alterações de memória e saídas automatizadas.
+
+---
+
+## 🧱 Arquitetura
 
 ```txt
 Browser / PWA
   -> Next.js App Router
-  -> Server Components, Client Components, Server Actions
-  -> Route Handlers for APIs, webhooks, cron jobs, and callbacks
-  -> Supabase SSR client or server-only admin client
-  -> Domain services in src/lib
-  -> External providers: AI, payments, email, push, messaging, analytics
+  -> Server Components, Client Components e Server Actions
+  -> Route Handlers para APIs, webhooks, crons e callbacks
+  -> Supabase SSR client ou admin client server-only
+  -> Serviços de domínio em src/lib
+  -> Provedores externos: IA, pagamentos, e-mail, push, mensageria e analytics
 ```
 
-Repository layout:
+Estrutura principal:
 
 ```txt
-src/app/        Next.js routes, layouts, pages, APIs, webhooks, cron endpoints
-src/components/ Shared UI and domain components
-src/lib/        Domain logic, AI workflows, billing, integrations, security, tests
-src/types/      Generated and shared TypeScript types
-messages/       Localized UI messages
-supabase/       Public schema migrations for review
-tests/          Cross-cutting tests and e2e specs
-docs/           Portfolio-safe architecture, security, and audit notes
+src/app/        Rotas, layouts, páginas, APIs, webhooks e crons
+src/components/ Componentes compartilhados e componentes de domínio
+src/lib/        Regras de negócio, IA, billing, integrações, segurança e testes
+src/types/      Tipos TypeScript gerados e compartilhados
+messages/       Textos internacionalizados da interface
+supabase/       Migrations públicas para revisão da modelagem
+tests/          Testes unitários, integração e e2e
+docs/           Documentação segura de arquitetura, privacidade e auditoria
 ```
 
-More details:
+Documentação complementar:
 
-- [Architecture](docs/ARCHITECTURE.md)
-- [Security and Privacy](docs/SECURITY_AND_PRIVACY.md)
-- [Portfolio Audit](docs/PORTFOLIO_AUDIT.md)
+- [Arquitetura](docs/ARCHITECTURE.md)
+- [Segurança e Privacidade](docs/SECURITY_AND_PRIVACY.md)
+- [Auditoria de Portfólio](docs/PORTFOLIO_AUDIT.md)
 
-## Security And Sanitization
+---
 
-This public edition was reviewed before publication and intentionally excludes:
+## 💻 Como Executar o Projeto Localmente
 
-- `.env.local`, production environment files, provider tokens, webhook secrets, and service-role keys.
-- Original Git history and remotes from the private working project.
-- Internal planning, sales, pricing, recovery, execution, and operational documents.
-- Demo seed files and generated avatars with personal-looking synthetic fixtures.
-- Local assistant state, deployment state, build output, caches, and large local model artifacts.
-
-The goal is to keep the engineering surface visible while avoiding exposure of private operational material.
-
-## Running Locally
-
-### Requirements
-
-- Node.js 24+
-- npm
-- A new Supabase project if you want to exercise database-backed flows
-
-### Setup
+### 1. Clone o repositório
 
 ```bash
 git clone https://github.com/jpguti01/apexy-portfolio.git
 cd apexy-portfolio
+```
+
+### 2. Instale as dependências
+
+```bash
 npm install
+```
+
+### 3. Configure as variáveis de ambiente
+
+Crie um arquivo `.env.local` na raiz do projeto:
+
+```bash
 cp .env.example .env.local
 ```
 
-Fill only the providers you want to test in `.env.local`. The template uses empty values and non-sensitive placeholders.
-
-Minimum variables for Supabase-backed flows:
+Variáveis mínimas para fluxos com Supabase:
 
 ```bash
-NEXT_PUBLIC_SUPABASE_URL=
-NEXT_PUBLIC_SUPABASE_ANON_KEY=
-SUPABASE_SERVICE_ROLE_KEY=
+NEXT_PUBLIC_SUPABASE_URL=sua_url_aqui
+NEXT_PUBLIC_SUPABASE_ANON_KEY=sua_chave_publica_aqui
+SUPABASE_SERVICE_ROLE_KEY=sua_chave_server_only_aqui
 ```
 
-Optional integrations include AI providers, payments, email, push, messaging, analytics, Sentry, media, and cron/webhook secrets.
+As demais integrações são opcionais e estão documentadas como placeholders em `.env.example`.
 
-### Development
+### 4. Inicie o servidor de desenvolvimento
 
 ```bash
 npm run dev
 ```
 
-The app runs on:
+A aplicação ficará disponível em:
 
 ```txt
 http://localhost:3000
 ```
 
-### Verification
+---
+
+## ✅ Verificação e Qualidade
+
+Comandos úteis para revisar o projeto:
 
 ```bash
 npm run typecheck
@@ -149,41 +157,69 @@ npm test
 npm run check:migrations
 ```
 
-`npm run typecheck` generates the ignored derived files it needs before running `tsc`.
-
-For browser/e2e coverage:
+Para testes end-to-end:
 
 ```bash
 npm run test:e2e
 ```
 
-Some e2e tests require a configured Supabase project and service-role key.
+Alguns testes e2e exigem um projeto Supabase configurado e variáveis de ambiente válidas.
 
-## Useful Scripts
+---
 
-| Command | Purpose |
+## 🧪 Scripts Principais
+
+| Comando | Descrição |
 | --- | --- |
-| `npm run dev` | Start the local Next.js dev server |
-| `npm run build` | Build the production bundle |
-| `npm run lint` | Run ESLint |
-| `npm run typecheck` | Run TypeScript checks |
-| `npm test` | Run Vitest test suite |
-| `npm run test:e2e` | Run Playwright tests |
-| `npm run check:migrations` | Validate migration ordering and conventions |
+| `npm run dev` | Inicia o ambiente de desenvolvimento |
+| `npm run build` | Gera o build de produção |
+| `npm run lint` | Executa análise com ESLint |
+| `npm run typecheck` | Executa validação TypeScript |
+| `npm test` | Executa a suíte Vitest |
+| `npm run test:e2e` | Executa testes com Playwright |
+| `npm run check:migrations` | Valida organização das migrations |
 
-## Reviewer Notes
+---
 
-- This repository is intended for portfolio review, code reading, and technical discussion.
-- It is not meant to be deployed as-is without creating fresh provider accounts, rotating secrets, configuring webhooks, and performing an environment-specific security review.
-- Some tests contain synthetic emails, phone-like strings, document-number-like values, or fixture IDs to exercise validation logic.
+## 🛡️ Segurança & Privacidade
 
-## Author
+Esta versão passou por um processo de revisão técnica e sanitização antes da publicação.
 
-**Joao Pedro Gutierrez**
+Foram removidos ou substituídos:
+
+- Arquivos `.env.local`, chaves reais, tokens, segredos de webhook e service-role keys.
+- Histórico Git e remotes do projeto privado original.
+- Documentos internos de estratégia, vendas, operação, recuperação e execução.
+- Seeds e dados demo com aparência de dados pessoais.
+- Avatares gerados, caches, builds, estados locais de ferramentas e artefatos grandes.
+
+O objetivo é manter o valor técnico visível para avaliação profissional sem comprometer privacidade, segurança ou informações operacionais.
+
+---
+
+## 📌 Observações para Recrutadores
+
+Este repositório é recomendado para avaliar:
+
+- Capacidade de estruturar aplicações full-stack reais.
+- Experiência com Next.js, TypeScript, Supabase e arquitetura de produto.
+- Noções de segurança, privacidade, sanitização e publicação responsável.
+- Integração de IA e automações em fluxos práticos de aplicação.
+- Organização de testes, documentação, migrations e CI.
+
+Esta versão não deve ser implantada em produção sem criação de novos serviços, rotação de segredos, configuração de webhooks e revisão de segurança específica para o ambiente.
+
+---
+
+## 👤 Autor
+
+**João Pedro Gutierrez**
 
 - GitHub: [jpguti01](https://github.com/jpguti01)
 - LinkedIn: [joaogutierrez-ai](https://www.linkedin.com/in/joaogutierrez-ai)
 
-## License
+---
 
-Source available for portfolio review. See [LICENSE](LICENSE).
+## 📄 Licença
+
+Código disponibilizado para avaliação de portfólio. Consulte [LICENSE](LICENSE).
